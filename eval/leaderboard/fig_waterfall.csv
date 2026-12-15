@@ -1,0 +1,10 @@
+model,acc_O,acc_TCT,acc_RNM
+m1_gpt,90.5,63.5,9.5
+m2_claude,90.2,60.6,21.6
+m3_geminipro,92.2,73.6,41.7
+m4_geminiflash,91.4,66.1,45.1
+m5_qwen,89.9,51.4,9.8
+m6_internvl,83.0,41.1,6.6
+m7_llama,83.6,37.6,5.7
+m8_sealion,86.2,39.9,3.4
+m9_qwenvl,84.8,46.8,4.9

@@ -1,0 +1,981 @@
+item_id,pair_id,arm,spc_id,doc_name,corruption_type,orig_value,new_value,gold,human_touched
+i477e77e848,p9f64aae7f7,original,SPC_03_059_F001,SPC_03_059_F001_Gemini-3-Pro_V1lhl,year,1842,1793,SUPPORTED,True
+i574d557e60,p9f64aae7f7,corrupted,SPC_03_059_F001,SPC_03_059_F001_Gemini-3-Pro_V1lhl,year,1842,1793,CONTRADICTED,True
+i4bb3bdac4d,pb3dce582b4,original,SPC_03_027_F001,SPC_03_027_F001_Gemini-3.1-Pro_V1lhl,building,National Museum of Singapore,Hongkong and Shanghai Bank,SUPPORTED,False
+i3ac7919d3c,pb3dce582b4,corrupted,SPC_03_027_F001,SPC_03_027_F001_Gemini-3.1-Pro_V1lhl,building,National Museum of Singapore,Hongkong and Shanghai Bank,CONTRADICTED,False
+i6becf5dc13,p0c7c0d9141,original,SPC_06_077_F001,SPC_06_077_F001_Gemini-3.1-Pro_V1lhl,place,British Empire,Padang (Esplanade),SUPPORTED,True
+ia2f44bce46,p0c7c0d9141,corrupted,SPC_06_077_F001,SPC_06_077_F001_Gemini-3.1-Pro_V1lhl,place,British Empire,Padang (Esplanade),CONTRADICTED,True
+i80d5c04433,p0e458266ed,original,SPC_07_140_F001,SPC_07_140_F001_Gemini-3.1-Pro_V1lhl,style,Neoclassical,Brutalist,SUPPORTED,False
+i0508b3954c,p0e458266ed,corrupted,SPC_07_140_F001,SPC_07_140_F001_Gemini-3.1-Pro_V1lhl,style,Neoclassical,Brutalist,CONTRADICTED,False
+i13475e497e,p9fad82af5c,original,SPC_07_071_F002,SPC_07_071_F002_Gemini-3.1-Pro_V1lhl,year,1887,1931,SUPPORTED,False
+i8f65956873,p9fad82af5c,corrupted,SPC_07_071_F002,SPC_07_071_F002_Gemini-3.1-Pro_V1lhl,year,1887,1931,CONTRADICTED,False
+i8f41de26c4,pb2b34f6200,original,SPC_04_090_F001,SPC_04_090_F001_Gemini-3.1-Pro_V1lhl,building,Old Town Hall,HSBC building,SUPPORTED,False
+i620932dd51,pb2b34f6200,corrupted,SPC_04_090_F001,SPC_04_090_F001_Gemini-3.1-Pro_V1lhl,building,Old Town Hall,HSBC building,CONTRADICTED,False
+i3ca3175665,pb58677f4d3,original,SPC_06_094_F001,SPC_06_094_F001_Gemini-3-Pro_V1lhl,place,Collyer Quay,Brass Bassa Road,SUPPORTED,True
+i6608d1b3bc,pb58677f4d3,corrupted,SPC_06_094_F001,SPC_06_094_F001_Gemini-3-Pro_V1lhl,place,Collyer Quay,Brass Bassa Road,CONTRADICTED,True
+idb060af608,pe0d1a9afef,original,SPC_06_032_F001,SPC_06_032_F001_Gemini-3.1-Pro_V1lhl,style,Neoclassical,Brutalist,SUPPORTED,False
+i811eb45422,pe0d1a9afef,corrupted,SPC_06_032_F001,SPC_06_032_F001_Gemini-3.1-Pro_V1lhl,style,Neoclassical,Brutalist,CONTRADICTED,False
+i21b91afdf8,pfc890bbd3d,original,SPC_08_088_F001,SPC_08_088_F001_Gemini-3.1-Pro_V1lhl,year,1923,1892,SUPPORTED,False
+i42806ffef6,pfc890bbd3d,corrupted,SPC_08_088_F001,SPC_08_088_F001_Gemini-3.1-Pro_V1lhl,year,1923,1892,CONTRADICTED,False
+i801d272d2d,p04c01bc762,original,SPC_03_035_F001,SPC_03_035_F001_Gemini-3.1-Pro_V1lhl,building,Whiteaway Laidlaw building,Hotel de la Paix,SUPPORTED,False
+i127e74d1db,p04c01bc762,corrupted,SPC_03_035_F001,SPC_03_035_F001_Gemini-3.1-Pro_V1lhl,building,Whiteaway Laidlaw building,Hotel de la Paix,CONTRADICTED,False
+id998a6d515,p09c169a57a,original,SPC_06_041_F001,SPC_06_041_F001_Gemini-3.1-Pro_V1lhl,place,Southeast Asia,Nainital,SUPPORTED,False
+i17b7345329,p09c169a57a,corrupted,SPC_06_041_F001,SPC_06_041_F001_Gemini-3.1-Pro_V1lhl,place,Southeast Asia,Nainital,CONTRADICTED,False
+i96ac46cfb4,p6e58faf046,original,SPC_05_044_F001,SPC_05_044_F001_Gemini-3.1-Pro_V1lhl,style,Palladian,Googie,SUPPORTED,False
+i45d513fb67,p6e58faf046,corrupted,SPC_05_044_F001,SPC_05_044_F001_Gemini-3.1-Pro_V1lhl,style,Palladian,Googie,CONTRADICTED,False
+i4f6170935d,pd839f9b576,original,SPC_06_100_F001,SPC_06_100_F001_Gemini-3.1-Pro_V1lhl,year,1925,1953,SUPPORTED,True
+ib7ac001549,pd839f9b576,corrupted,SPC_06_100_F001,SPC_06_100_F001_Gemini-3.1-Pro_V1lhl,year,1925,1953,CONTRADICTED,True
+ia0ab590589,pc05a66ee21,original,SPC_04_107_F001,SPC_04_107_F001_Gemini-3.1-Pro_V1lhl,building,Edinburgh Market,Tiffin Rooms,SUPPORTED,False
+i6b1a48a76c,pc05a66ee21,corrupted,SPC_04_107_F001,SPC_04_107_F001_Gemini-3.1-Pro_V1lhl,building,Edinburgh Market,Tiffin Rooms,CONTRADICTED,False
+i845d1df494,p1bc24ead90,original,SPC_05_182_F001,SPC_05_182_F001_Gemini-3.1-Pro_V1lhl,place,southern islands,TALLI TAL,SUPPORTED,False
+i978e31efdf,p1bc24ead90,corrupted,SPC_05_182_F001,SPC_05_182_F001_Gemini-3.1-Pro_V1lhl,place,southern islands,TALLI TAL,CONTRADICTED,False
+i9db5193bed,pe78fdc71c4,original,SPC_06_091_F001,SPC_06_091_F001_Gemini-3.1-Pro_V1lhl,style,Palladian,Googie,SUPPORTED,True
+i5f4adc31a1,pe78fdc71c4,corrupted,SPC_06_091_F001,SPC_06_091_F001_Gemini-3.1-Pro_V1lhl,style,Palladian,Googie,CONTRADICTED,True
+i14c97cb1a7,pb4163d3512,original,SPC_07_158_F001,SPC_07_158_F001_Gemini-3.1-Pro_V1lhl,year,1861,1811,SUPPORTED,False
+i67c80b338f,pb4163d3512,corrupted,SPC_07_158_F001,SPC_07_158_F001_Gemini-3.1-Pro_V1lhl,year,1861,1811,CONTRADICTED,False
+i6a7f6bac0e,p2799a08568,original,SPC_06_006_F001,SPC_06_006_F001_Gemini-3-Pro_V1lhl,building,Victoria Theatre and Concert Hall,Anderson Bridge,SUPPORTED,True
+iedd559ace1,p2799a08568,corrupted,SPC_06_006_F001,SPC_06_006_F001_Gemini-3-Pro_V1lhl,building,Victoria Theatre and Concert Hall,Anderson Bridge,CONTRADICTED,True
+i99a42e26ec,p5088a67075,original,SPC_03_035_F001,SPC_03_035_F001_Gemini-3.1-Pro_V1lhl,place,Battery Road,River Valley,SUPPORTED,False
+i3132f99c58,p5088a67075,corrupted,SPC_03_035_F001,SPC_03_035_F001_Gemini-3.1-Pro_V1lhl,place,Battery Road,River Valley,CONTRADICTED,False
+ia538bee170,pe07a78609d,original,SPC_02_067_F001,SPC_02_067_F001_Gemini-3.1-Pro_V1lhl,style,Neoclassical,Brutalist,SUPPORTED,True
+i9d8e4f943f,pe07a78609d,corrupted,SPC_02_067_F001,SPC_02_067_F001_Gemini-3.1-Pro_V1lhl,style,Neoclassical,Brutalist,CONTRADICTED,True
+ie99f5f3845,pc6dfc75b71,original,SPC_05_149_F001,SPC_05_149_F001_Gemini-3.1-Pro_V1lhl,year,1911,1952,SUPPORTED,False
+i2cbb26a3f0,pc6dfc75b71,corrupted,SPC_05_149_F001,SPC_05_149_F001_Gemini-3.1-Pro_V1lhl,year,1911,1952,CONTRADICTED,False
+i0f8d2e35a6,p0139c6b35c,original,SPC_02_015_F001,SPC_02_015_F001_Gemini-3-Pro_V1lhl,building,Anderson Bridge,Sea View Hotel,SUPPORTED,False
+i117c7076e4,p0139c6b35c,corrupted,SPC_02_015_F001,SPC_02_015_F001_Gemini-3-Pro_V1lhl,building,Anderson Bridge,Sea View Hotel,CONTRADICTED,False
+ie9f8438972,pc83ba3fd49,original,SPC_03_057_F001,SPC_03_057_F001_Gemini-3.1-Pro_V1lhl,place,Singapore River,Marina Centre,SUPPORTED,False
+i2cf69c129c,pc83ba3fd49,corrupted,SPC_03_057_F001,SPC_03_057_F001_Gemini-3.1-Pro_V1lhl,place,Singapore River,Marina Centre,CONTRADICTED,False
+i0bbfed7c51,pfd89f4e6f1,original,SPC_08_022_F001,SPC_08_022_F001_Gemini-3.1-Pro_V1lhl,style,Palladian,Googie,SUPPORTED,True
+i26b7b35514,pfd89f4e6f1,corrupted,SPC_08_022_F001,SPC_08_022_F001_Gemini-3.1-Pro_V1lhl,style,Palladian,Googie,CONTRADICTED,True
+ic0e6864f36,p627986bc1d,original,SPC_05_187_F001,SPC_05_187_F001_Gemini-3.1-Pro_V1lhl,year,1926,1868,SUPPORTED,True
+i95e119a832,p627986bc1d,corrupted,SPC_05_187_F001,SPC_05_187_F001_Gemini-3.1-Pro_V1lhl,year,1926,1868,CONTRADICTED,True
+i7eb988a0cb,p9917009353,original,SPC_02_074_F001,SPC_02_074_F001_Gemini-3.1-Pro_V1lhl,building,E&O,Johnson Pier,SUPPORTED,False
+i13b0579afb,p9917009353,corrupted,SPC_02_074_F001,SPC_02_074_F001_Gemini-3.1-Pro_V1lhl,building,E&O,Johnson Pier,CONTRADICTED,False
+iddb2096a9b,pebf7aa27d5,original,SPC_04_144_F001,SPC_04_144_F001_Gemini-3.1-Pro_V1lhl,place,Kolkata,George Town,SUPPORTED,False
+ie35354ab22,pebf7aa27d5,corrupted,SPC_04_144_F001,SPC_04_144_F001_Gemini-3.1-Pro_V1lhl,place,Kolkata,George Town,CONTRADICTED,False
+i31ae978002,p312a06d561,original,SPC_07_148_F001,SPC_07_148_F001_Gemini-3.1-Pro_V1lhl,style,Neoclassical,Brutalist,SUPPORTED,False
+iddc169169f,p312a06d561,corrupted,SPC_07_148_F001,SPC_07_148_F001_Gemini-3.1-Pro_V1lhl,style,Neoclassical,Brutalist,CONTRADICTED,False
+i5f1ea35d67,p27e09a5049,original,SPC_02_024_F001,SPC_02_024_F001_Gemini-3.1-Pro_V1lhl,year,2003,1947,SUPPORTED,False
+i6ce81ff8b5,p27e09a5049,corrupted,SPC_02_024_F001,SPC_02_024_F001_Gemini-3.1-Pro_V1lhl,year,2003,1947,CONTRADICTED,False
+i38cf080a33,p7884b601da,original,SPC_04_003_F001,SPC_04_003_F001_Gemini-3.1-Pro_V1lhl,building,Singapore Grand Hotel,Kandy Temple,SUPPORTED,True
+idb54b9947f,p7884b601da,corrupted,SPC_04_003_F001,SPC_04_003_F001_Gemini-3.1-Pro_V1lhl,building,Singapore Grand Hotel,Kandy Temple,CONTRADICTED,True
+i436f237979,p4ceaa93256,original,SPC_04_065_F001,SPC_04_065_F001_Gemini-3.1-Pro_V1lhl,place,Indian Ocean,Malacca,SUPPORTED,False
+ia366bb24a3,p4ceaa93256,corrupted,SPC_04_065_F001,SPC_04_065_F001_Gemini-3.1-Pro_V1lhl,place,Indian Ocean,Malacca,CONTRADICTED,False
+ia602a6929c,p1048b9d8f3,original,SPC_02_141_F001,SPC_02_141_F001_Gemini-3.1-Pro_V1lhl,style,Neoclassical,Brutalist,SUPPORTED,False
+ie90561520c,p1048b9d8f3,corrupted,SPC_02_141_F001,SPC_02_141_F001_Gemini-3.1-Pro_V1lhl,style,Neoclassical,Brutalist,CONTRADICTED,False
+ibe6dc8e59b,p98820fedc3,original,SPC_06_037_F001,SPC_06_037_F001_Gemini-3-Pro_V1lhl,year,1869,1925,SUPPORTED,False
+i4904547ca3,p98820fedc3,corrupted,SPC_06_037_F001,SPC_06_037_F001_Gemini-3-Pro_V1lhl,year,1869,1925,CONTRADICTED,False
+i77ed2a00ec,pf8bd814a24,original,SPC_02_120_F001,SPC_02_120_F001_Gemini-3.1-Pro_V1lhl,building,Bar and Billiard Room,Sri Mariamman Temple,SUPPORTED,False
+i6bed0e628d,pf8bd814a24,corrupted,SPC_02_120_F001,SPC_02_120_F001_Gemini-3.1-Pro_V1lhl,building,Bar and Billiard Room,Sri Mariamman Temple,CONTRADICTED,False
+iafa488bcb3,p0de98c44e3,original,SPC_02_138_F001,SPC_02_138_F001_Gemini-3.1-Pro_V1lhl,place,Southeast Asia,Central Business District,SUPPORTED,False
+if929812ddd,p0de98c44e3,corrupted,SPC_02_138_F001,SPC_02_138_F001_Gemini-3.1-Pro_V1lhl,place,Southeast Asia,Central Business District,CONTRADICTED,False
+i8843d6285a,pbf3c93d45b,original,SPC_06_052_F001,SPC_06_052_F001_Gemini-3.1-Pro_V1lhl,style,Neoclassical,Brutalist,SUPPORTED,True
+ifef2be07d7,pbf3c93d45b,corrupted,SPC_06_052_F001,SPC_06_052_F001_Gemini-3.1-Pro_V1lhl,style,Neoclassical,Brutalist,CONTRADICTED,True
+ie980148979,p59a3340b2b,original,SPC_03_052_F001,SPC_03_052_F001_Gemini-3.1-Pro_V1lhl,year,1887,1920,SUPPORTED,False
+i109bd99d90,p59a3340b2b,corrupted,SPC_03_052_F001,SPC_03_052_F001_Gemini-3.1-Pro_V1lhl,year,1887,1920,CONTRADICTED,False
+i09c325c691,p856acbfe4c,original,SPC_07_188_F001,SPC_07_188_F001_Gemini-3.1-Pro_V1lhl,building,Chulia Mosque,Masonic Club,SUPPORTED,False
+i1aee201fc3,p856acbfe4c,corrupted,SPC_07_188_F001,SPC_07_188_F001_Gemini-3.1-Pro_V1lhl,building,Chulia Mosque,Masonic Club,CONTRADICTED,False
+id9964a61ff,p42299d2d06,original,SPC_07_050_F001,SPC_07_050_F001_Gemini-3.1-Pro_V1wyq,place,Southeast Asian waters,Kolkata,SUPPORTED,True
+icf363dccdc,p42299d2d06,corrupted,SPC_07_050_F001,SPC_07_050_F001_Gemini-3.1-Pro_V1wyq,place,Southeast Asian waters,Kolkata,CONTRADICTED,True
+i8bfd7ee62f,p085fd9a5b6,original,SPC_02_062_F001,SPC_02_062_F001_Gemini-3-Pro_V1lhl,style,Renaissance,Deconstructivist,SUPPORTED,True
+i4dc1f009e6,p085fd9a5b6,corrupted,SPC_02_062_F001,SPC_02_062_F001_Gemini-3-Pro_V1lhl,style,Renaissance,Deconstructivist,CONTRADICTED,True
+i82e8ef1d79,p1ec1ad0449,original,SPC_06_032_F001,SPC_06_032_F001_Gemini-3.1-Pro_V1lhl,year,1910,1868,SUPPORTED,False
+ic4a525bb3d,p1ec1ad0449,corrupted,SPC_06_032_F001,SPC_06_032_F001_Gemini-3.1-Pro_V1lhl,year,1910,1868,CONTRADICTED,False
+i082f0de5cd,p02e578be98,original,SPC_08_075_F001,SPC_08_075_F001_Gemini-3.1-Pro_V1lhl,building,Singapore Cenotaph,Paththirippuwa,SUPPORTED,False
+i232c155c5e,p02e578be98,corrupted,SPC_08_075_F001,SPC_08_075_F001_Gemini-3.1-Pro_V1lhl,building,Singapore Cenotaph,Paththirippuwa,CONTRADICTED,False
+i3428d1e150,p15fd140b2f,original,SPC_07_107_F001,SPC_07_107_F001_Gemini-3.1-Pro_V1lhl,place,Southeast Asia,St Andrew's Road,SUPPORTED,False
+id5029fe15f,p15fd140b2f,corrupted,SPC_07_107_F001,SPC_07_107_F001_Gemini-3.1-Pro_V1lhl,place,Southeast Asia,St Andrew's Road,CONTRADICTED,False
+ide8289eb0a,p567878add4,original,SPC_07_190_F001,SPC_07_190_F001_Gemini-3.1-Pro_V1lhl,style,Palladian,Googie,SUPPORTED,False
+iaacc6fe25a,p567878add4,corrupted,SPC_07_190_F001,SPC_07_190_F001_Gemini-3.1-Pro_V1lhl,style,Palladian,Googie,CONTRADICTED,False
+i49e37bac2a,pe82a5c8d56,original,SPC_06_035_F001,SPC_06_035_F001_Gemini-3-Pro_V1lhl,year,1910,1960,SUPPORTED,False
+if836fa131c,pe82a5c8d56,corrupted,SPC_06_035_F001,SPC_06_035_F001_Gemini-3-Pro_V1lhl,year,1910,1960,CONTRADICTED,False
+i78ee786410,pabe5fb4ace,original,SPC_05_125_F001,SPC_05_125_F001_Gemini-3.1-Pro_V1lhl,building,Methodist Girls' School (MGS),Old Club,SUPPORTED,False
+i7e6eadd664,pabe5fb4ace,corrupted,SPC_05_125_F001,SPC_05_125_F001_Gemini-3.1-Pro_V1lhl,building,Methodist Girls' School (MGS),Old Club,CONTRADICTED,False
+iabed363235,p9b3f4c5e7a,original,SPC_04_131_F001,SPC_04_131_F001_Gemini-3.1-Pro_V1lhl,place,princely Hyderabad,Hong Kong,SUPPORTED,False
+i0cda498f2f,p9b3f4c5e7a,corrupted,SPC_04_131_F001,SPC_04_131_F001_Gemini-3.1-Pro_V1lhl,place,princely Hyderabad,Hong Kong,CONTRADICTED,False
+ib71b572a2b,p2b904730c8,original,SPC_03_006_F001,SPC_03_006_F001_Gemini-3-Pro_V1lhl,style,Neo-Classical,Brutalist,SUPPORTED,True
+i112f6e77b9,p2b904730c8,corrupted,SPC_03_006_F001,SPC_03_006_F001_Gemini-3-Pro_V1lhl,style,Neo-Classical,Brutalist,CONTRADICTED,True
+idbaa12c012,p111029a6e1,original,SPC_08_032_F001,SPC_08_032_F001_Gemini-3.1-Pro_V1lhl,year,1946,1888,SUPPORTED,False
+i23867a922e,p111029a6e1,corrupted,SPC_08_032_F001,SPC_08_032_F001_Gemini-3.1-Pro_V1lhl,year,1946,1888,CONTRADICTED,False
+i3749a877e4,p034541f051,original,SPC_07_071_F002,SPC_07_071_F002_Gemini-3.1-Pro_V1lhl,building,Istana,Bukit Timah Church,SUPPORTED,False
+ic52926d416,p034541f051,corrupted,SPC_07_071_F002,SPC_07_071_F002_Gemini-3.1-Pro_V1lhl,building,Istana,Bukit Timah Church,CONTRADICTED,False
+ie6f9a69e06,pa61868b30e,original,SPC_05_030_F001,SPC_05_030_F001_Gemini-3.1-Pro_V1lhl,place,Fullerton Square,Adam's Peak,SUPPORTED,False
+id42b8217e6,pa61868b30e,corrupted,SPC_05_030_F001,SPC_05_030_F001_Gemini-3.1-Pro_V1lhl,place,Fullerton Square,Adam's Peak,CONTRADICTED,False
+i98af445cfe,pdff7d65b79,original,SPC_05_132_F001,SPC_05_132_F001_Gemini-3.1-Pro_V1lhl,style,Palladian,Googie,SUPPORTED,True
+ia690385fe9,pdff7d65b79,corrupted,SPC_05_132_F001,SPC_05_132_F001_Gemini-3.1-Pro_V1lhl,style,Palladian,Googie,CONTRADICTED,True
+id0de81190a,p41879fb8ce,original,SPC_08_031_F001,SPC_08_031_F001_Gemini-3-Pro_V1lhl,year,1910,1961,SUPPORTED,True
+i7b5b969510,p41879fb8ce,corrupted,SPC_08_031_F001,SPC_08_031_F001_Gemini-3-Pro_V1lhl,year,1910,1961,CONTRADICTED,True
+i1e7b55f200,p5391c65862,original,SPC_08_021_F001,SPC_08_021_F001_Gemini-3.1-Pro_V1lhl,building,National Museum of Singapore,Kathiresan Temple,SUPPORTED,False
+ib42bf43e56,p5391c65862,corrupted,SPC_08_021_F001,SPC_08_021_F001_Gemini-3.1-Pro_V1lhl,building,National Museum of Singapore,Kathiresan Temple,CONTRADICTED,False
+iefe56e2f39,pd2bddf1366,original,SPC_02_014_F001,SPC_02_014_F001_Gemini-3.1-Pro_V1lhl,place,Fullerton area,Cambodia,SUPPORTED,True
+icda6941e73,pd2bddf1366,corrupted,SPC_02_014_F001,SPC_02_014_F001_Gemini-3.1-Pro_V1lhl,place,Fullerton area,Cambodia,CONTRADICTED,True
+i441f795f23,p7592039a08,original,SPC_07_138_F001,SPC_07_138_F001_Gemini-3.1-Pro_V1lhl,style,Neo-Classical,Brutalist,SUPPORTED,True
+i726bec7629,p7592039a08,corrupted,SPC_07_138_F001,SPC_07_138_F001_Gemini-3.1-Pro_V1lhl,style,Neo-Classical,Brutalist,CONTRADICTED,True
+iafe482af2e,p6a660b2afd,original,SPC_04_076_F001,SPC_04_076_F001_Gemini-3.1-Pro_V1lhl,year,1885,1835,SUPPORTED,False
+i3a8d63faad,p6a660b2afd,corrupted,SPC_04_076_F001,SPC_04_076_F001_Gemini-3.1-Pro_V1lhl,year,1885,1835,CONTRADICTED,False
+i4a2bf20c51,p198aa0f448,original,SPC_06_182_F001,SPC_06_182_F001_Gemini-3-Pro_V1lhl,building,Fullerton Building,Golden Kyoung,SUPPORTED,True
+i0ad18188c2,p198aa0f448,corrupted,SPC_06_182_F001,SPC_06_182_F001_Gemini-3-Pro_V1lhl,building,Fullerton Building,Golden Kyoung,CONTRADICTED,True
+i51364ad326,p7a9dd2d2fd,original,SPC_06_017_F001,SPC_06_017_F001_Gemini-3.1-Pro_V1lhl,place,Orchard Road,Colombo’s,SUPPORTED,False
+i1809170502,p7a9dd2d2fd,corrupted,SPC_06_017_F001,SPC_06_017_F001_Gemini-3.1-Pro_V1lhl,place,Orchard Road,Colombo’s,CONTRADICTED,False
+i8feb6e93c0,pd9b4eecfb7,original,SPC_02_026_F001,SPC_02_026_F001_Gemini-3.1-Pro_V1lhl,style,Palladian,Googie,SUPPORTED,False
+i8481f1cd6d,pd9b4eecfb7,corrupted,SPC_02_026_F001,SPC_02_026_F001_Gemini-3.1-Pro_V1lhl,style,Palladian,Googie,CONTRADICTED,False
+iad11a4b3e1,paf2465803a,original,SPC_07_186_F001,SPC_07_186_F001_Gemini-3.1-Pro_V1lhl,year,1904,1929,SUPPORTED,False
+i5e6be6ddde,paf2465803a,corrupted,SPC_07_186_F001,SPC_07_186_F001_Gemini-3.1-Pro_V1lhl,year,1904,1929,CONTRADICTED,False
+i804d9136b6,pc6eb53ab50,original,SPC_03_034_F001,SPC_03_034_F001_Gemini-3-Pro_V1lhl,building,Fullerton Hotel,Stamford House,SUPPORTED,True
+i3bf9f729f0,pc6eb53ab50,corrupted,SPC_03_034_F001,SPC_03_034_F001_Gemini-3-Pro_V1lhl,building,Fullerton Hotel,Stamford House,CONTRADICTED,True
+i8ff0900919,pa5b75dd0cc,original,SPC_07_031_F001,SPC_07_031_F001_Gemini-3.1-Pro_V1lhl,place,Singapore turf club grounds,city of Kandy,SUPPORTED,True
+i813046406d,pa5b75dd0cc,corrupted,SPC_07_031_F001,SPC_07_031_F001_Gemini-3.1-Pro_V1lhl,place,Singapore turf club grounds,city of Kandy,CONTRADICTED,True
+ica52ae8c01,pc59ca92888,original,SPC_05_003_F001,SPC_05_003_F001_Gemini-3-Pro_V1lhl,style,Neoclassical,Brutalist,SUPPORTED,True
+ifdbec52fa9,pc59ca92888,corrupted,SPC_05_003_F001,SPC_05_003_F001_Gemini-3-Pro_V1lhl,style,Neoclassical,Brutalist,CONTRADICTED,True
+i5457f910a0,pdc2964c7a5,original,SPC_04_114_F001,SPC_04_114_F001_Gemini-3.1-Pro_V1lhl,year,1972,2016,SUPPORTED,False
+i4acbdd316e,pdc2964c7a5,corrupted,SPC_04_114_F001,SPC_04_114_F001_Gemini-3.1-Pro_V1lhl,year,1972,2016,CONTRADICTED,False
+ie5385a19a8,p1a9c3f6bab,original,SPC_07_158_F001,SPC_07_158_F001_Gemini-3.1-Pro_V1lhl,building,Victoria Memorial Hall,Vehicles Department Office,SUPPORTED,True
+i3b968acac3,p1a9c3f6bab,corrupted,SPC_07_158_F001,SPC_07_158_F001_Gemini-3.1-Pro_V1lhl,building,Victoria Memorial Hall,Vehicles Department Office,CONTRADICTED,True
+ic8ff935c15,p9aa1d97f26,original,SPC_02_144_F001,SPC_02_144_F001_Gemini-3.1-Pro_V1lhl,place,Singapore Esplanade,"820, GEYLANG ROAD",SUPPORTED,True
+i7128d04997,p9aa1d97f26,corrupted,SPC_02_144_F001,SPC_02_144_F001_Gemini-3.1-Pro_V1lhl,place,Singapore Esplanade,"820, GEYLANG ROAD",CONTRADICTED,True
+i9941028130,p67f9e2e6dc,original,SPC_02_104_F001,SPC_02_104_F001_Gemini-3.1-Pro_V1lhl,style,Neoclassical,Brutalist,SUPPORTED,True
+id93efb2a89,p67f9e2e6dc,corrupted,SPC_02_104_F001,SPC_02_104_F001_Gemini-3.1-Pro_V1lhl,style,Neoclassical,Brutalist,CONTRADICTED,True
+i2374a3f8f5,paf85de3d9c,original,SPC_02_072_F001,SPC_02_072_F001_Gemini-3.1-Pro_V1lhl,year,1899,1853,SUPPORTED,False
+if4c616e63f,paf85de3d9c,corrupted,SPC_02_072_F001,SPC_02_072_F001_Gemini-3.1-Pro_V1lhl,year,1899,1853,CONTRADICTED,False
+i546267fa37,p70168bd44d,original,SPC_05_017_F001,SPC_05_017_F001_Gemini-3.1-Pro_V1lhl,building,Cavenagh Bridge,Raffles Hotel's Main Dining Hall,SUPPORTED,False
+i113d1026fd,p70168bd44d,corrupted,SPC_05_017_F001,SPC_05_017_F001_Gemini-3.1-Pro_V1lhl,building,Cavenagh Bridge,Raffles Hotel's Main Dining Hall,CONTRADICTED,False
+ie52d353751,padfa48145f,original,SPC_02_022_F001,SPC_02_022_F001_Gemini-3.1-Pro_V1lhl,place,Fremantle,Talli Tal outfall,SUPPORTED,False
+i1237d10489,padfa48145f,corrupted,SPC_02_022_F001,SPC_02_022_F001_Gemini-3.1-Pro_V1lhl,place,Fremantle,Talli Tal outfall,CONTRADICTED,False
+i002ff6eaa3,pbcb9dd86bb,original,SPC_02_060_F001,SPC_02_060_F001_Gemini-3.1-Pro_V1lhl,style,Neoclassical,Brutalist,SUPPORTED,False
+i885ca9d282,pbcb9dd86bb,corrupted,SPC_02_060_F001,SPC_02_060_F001_Gemini-3.1-Pro_V1lhl,style,Neoclassical,Brutalist,CONTRADICTED,False
+i3fa1e58a99,pa12e834844,original,SPC_03_043_F001,SPC_03_043_F001_Gemini-3.1-Pro_V1lhl,year,1919,1970,SUPPORTED,False
+i0d2a5ec77c,pa12e834844,corrupted,SPC_03_043_F001,SPC_03_043_F001_Gemini-3.1-Pro_V1lhl,year,1919,1970,CONTRADICTED,False
+iabee79cfff,pbbf4fa9601,original,SPC_08_024_F001,SPC_08_024_F001_Gemini-3.1-Pro_V1lhl,building,old Courthouse,Shwe Dagone Pagoda,SUPPORTED,True
+i92b4bbce97,pbbf4fa9601,corrupted,SPC_08_024_F001,SPC_08_024_F001_Gemini-3.1-Pro_V1lhl,building,old Courthouse,Shwe Dagone Pagoda,CONTRADICTED,True
+i90c5c710a7,pd9c86ef752,original,SPC_04_076_F001,SPC_04_076_F001_Gemini-3.1-Pro_V1lhl,place,Japan,Raffle's Square,SUPPORTED,False
+ib8e6757342,pd9c86ef752,corrupted,SPC_04_076_F001,SPC_04_076_F001_Gemini-3.1-Pro_V1lhl,place,Japan,Raffle's Square,CONTRADICTED,False
+i6aa9383945,p67e37fd764,original,SPC_03_052_F001,SPC_03_052_F001_Gemini-3.1-Pro_V1lhl,style,Neoclassical,Brutalist,SUPPORTED,True
+ic4fbce7963,p67e37fd764,corrupted,SPC_03_052_F001,SPC_03_052_F001_Gemini-3.1-Pro_V1lhl,style,Neoclassical,Brutalist,CONTRADICTED,True
+ice75348b9e,pba9e5a3926,original,SPC_02_101_F001,SPC_02_101_F001_Gemini-3.1-Pro_V1lhl,year,1879,1908,SUPPORTED,False
+id52907e05b,pba9e5a3926,corrupted,SPC_02_101_F001,SPC_02_101_F001_Gemini-3.1-Pro_V1lhl,year,1879,1908,CONTRADICTED,False
+ia7deb51672,pa8d7e872df,original,SPC_06_110_F001,SPC_06_110_F001_Gemini-3-Pro_V1lhl,building,Singapore Dispensary,Supreme Court,SUPPORTED,True
+i4bc0fc7469,pa8d7e872df,corrupted,SPC_06_110_F001,SPC_06_110_F001_Gemini-3-Pro_V1lhl,building,Singapore Dispensary,Supreme Court,CONTRADICTED,True
+i70505d4c15,pcdd63a006f,original,SPC_04_031_F001,SPC_04_031_F001_Gemini-3.1-Pro_V1lhl,place,city of Bago,"Maala, Aden",SUPPORTED,False
+ib0cc0ff24b,pcdd63a006f,corrupted,SPC_04_031_F001,SPC_04_031_F001_Gemini-3.1-Pro_V1lhl,place,city of Bago,"Maala, Aden",CONTRADICTED,False
+if2baa604ee,p5b1fcd6693,original,SPC_06_004_F001,SPC_06_004_F001_Gemini-3-Pro_V1lhl,style,Neoclassical,Brutalist,SUPPORTED,True
+i6fd136b7a3,p5b1fcd6693,corrupted,SPC_06_004_F001,SPC_06_004_F001_Gemini-3-Pro_V1lhl,style,Neoclassical,Brutalist,CONTRADICTED,True
+ibaec656c8f,p97c4dbb45c,original,SPC_03_053_F001,SPC_03_053_F001_Gemini-3.1-Pro_V1lhl,year,1887,1856,SUPPORTED,False
+i486f5e1688,p97c4dbb45c,corrupted,SPC_03_053_F001,SPC_03_053_F001_Gemini-3.1-Pro_V1lhl,year,1887,1856,CONTRADICTED,False
+i92cfadd4d9,p3b282644e2,original,SPC_05_003_F001,SPC_05_003_F001_Gemini-3-Pro_V1lhl,building,MRT underground station,Wesley Parsonage,SUPPORTED,True
+i2f213d026e,p3b282644e2,corrupted,SPC_05_003_F001,SPC_05_003_F001_Gemini-3-Pro_V1lhl,building,MRT underground station,Wesley Parsonage,CONTRADICTED,True
+i8e096bff63,p06e9d4efca,original,SPC_03_002_F001,SPC_03_002_F001_Gemini-3-Pro_V1lhl,place,British Straits Settlements,Chinese quarter,SUPPORTED,True
+i8872b6049d,p06e9d4efca,corrupted,SPC_03_002_F001,SPC_03_002_F001_Gemini-3-Pro_V1lhl,place,British Straits Settlements,Chinese quarter,CONTRADICTED,True
+i9c5df51acd,pc6f22110ff,original,SPC_03_010_F001,SPC_03_010_F001_Gemini-3.1-Pro_V1lhl,style,Palladian,Googie,SUPPORTED,False
+i9a97dcbcc3,pc6f22110ff,corrupted,SPC_03_010_F001,SPC_03_010_F001_Gemini-3.1-Pro_V1lhl,style,Palladian,Googie,CONTRADICTED,False
+ia86f3507f1,p5ae75737cc,original,SPC_03_038_F001,SPC_03_038_F001_Gemini-3.1-Pro_V1lhl,year,1903,1951,SUPPORTED,False
+ibf75da3394,p5ae75737cc,corrupted,SPC_03_038_F001,SPC_03_038_F001_Gemini-3.1-Pro_V1lhl,year,1903,1951,CONTRADICTED,False
+ib9a5163120,pf8ad8c3cc2,original,SPC_03_005_F001,SPC_03_005_F001_Gemini-3-Pro_V1lhl,building,Fullerton Hotel,Cavenagh Bridge,SUPPORTED,True
+i3414af31a2,pf8ad8c3cc2,corrupted,SPC_03_005_F001,SPC_03_005_F001_Gemini-3-Pro_V1lhl,building,Fullerton Hotel,Cavenagh Bridge,CONTRADICTED,True
+i791859e406,pac1283716e,original,SPC_06_016_F001,SPC_06_016_F001_Gemini-3.1-Pro_V1lhl,place,Japan,Telok Ayer,SUPPORTED,True
+ibec0439378,pac1283716e,corrupted,SPC_06_016_F001,SPC_06_016_F001_Gemini-3.1-Pro_V1lhl,place,Japan,Telok Ayer,CONTRADICTED,True
+i1295f3df3e,p1bede9708e,original,SPC_06_110_F001,SPC_06_110_F001_Gemini-3-Pro_V1lhl,style,Neoclassical,Brutalist,SUPPORTED,True
+i5f74506718,p1bede9708e,corrupted,SPC_06_110_F001,SPC_06_110_F001_Gemini-3-Pro_V1lhl,style,Neoclassical,Brutalist,CONTRADICTED,True
+i83ec7c1a55,p385ec82c6a,original,SPC_07_173_F001,SPC_07_173_F001_Gemini-3.1-Pro_V1lhl,year,1908,1865,SUPPORTED,False
+i7b5e45e744,p385ec82c6a,corrupted,SPC_07_173_F001,SPC_07_173_F001_Gemini-3.1-Pro_V1lhl,year,1908,1865,CONTRADICTED,False
+ia27edb352d,p135ae6c61e,original,SPC_02_106_F001,SPC_02_106_F001_Gemini-3.1-Pro_V1lhl,building,Victoria Theatre and Concert Hall,Kuthodaw Pagoda,SUPPORTED,False
+i8bebec9d17,p135ae6c61e,corrupted,SPC_02_106_F001,SPC_02_106_F001_Gemini-3.1-Pro_V1lhl,building,Victoria Theatre and Concert Hall,Kuthodaw Pagoda,CONTRADICTED,False
+i7d62d32bf8,pa7e71b0944,original,SPC_04_128_F001,SPC_04_128_F001_Gemini-3.1-Pro_V1lhl,place,Naini Lake,Columbo Harbour,SUPPORTED,True
+i2c8a21c938,pa7e71b0944,corrupted,SPC_04_128_F001,SPC_04_128_F001_Gemini-3.1-Pro_V1lhl,place,Naini Lake,Columbo Harbour,CONTRADICTED,True
+iccd7461b1b,p1203d31979,original,SPC_06_173_F001,SPC_06_173_F001_Gemini-3.1-Pro_V1lhl,style,Palladian,Googie,SUPPORTED,False
+if2b13a9aa3,p1203d31979,corrupted,SPC_06_173_F001,SPC_06_173_F001_Gemini-3.1-Pro_V1lhl,style,Palladian,Googie,CONTRADICTED,False
+i72933759e5,pdd7a8ea754,original,SPC_07_167_F001,SPC_07_167_F001_Gemini-3-Pro_V1lhl,year,1910,1958,SUPPORTED,False
+i5e36f0da0c,pdd7a8ea754,corrupted,SPC_07_167_F001,SPC_07_167_F001_Gemini-3-Pro_V1lhl,year,1910,1958,CONTRADICTED,False
+i1896fda9cc,p30a1cc51ea,original,SPC_06_083_F001,SPC_06_083_F001_Gemini-3.1-Pro_V1lhl,building,Court House,Bugis Junction,SUPPORTED,False
+ie05a428633,p30a1cc51ea,corrupted,SPC_06_083_F001,SPC_06_083_F001_Gemini-3.1-Pro_V1lhl,building,Court House,Bugis Junction,CONTRADICTED,False
+i1b66d45c58,p0c080e8455,original,SPC_04_040_F001,SPC_04_040_F001_Gemini-3.1-Pro_V1lhl,place,Myanmar,Farrer Park Racecourse,SUPPORTED,False
+iae25988699,p0c080e8455,corrupted,SPC_04_040_F001,SPC_04_040_F001_Gemini-3.1-Pro_V1lhl,place,Myanmar,Farrer Park Racecourse,CONTRADICTED,False
+i5fe2c1075b,p363066166b,original,SPC_06_072_F001,SPC_06_072_F001_Gemini-3.1-Pro_V1lhl,year,1892,1952,SUPPORTED,False
+icdb6263a7a,p363066166b,corrupted,SPC_06_072_F001,SPC_06_072_F001_Gemini-3.1-Pro_V1lhl,year,1892,1952,CONTRADICTED,False
+i1ac0dc1547,paaefb0aa4e,original,SPC_03_031_F001,SPC_03_031_F001_Gemini-3.1-Pro_V1lhl,building,Victoria Theatre and Memorial Hall,Grand Hotel de l'Europe,SUPPORTED,True
+id63438fffd,paaefb0aa4e,corrupted,SPC_03_031_F001,SPC_03_031_F001_Gemini-3.1-Pro_V1lhl,building,Victoria Theatre and Memorial Hall,Grand Hotel de l'Europe,CONTRADICTED,True
+i0dbc3d73ef,pd1cdf848ed,original,SPC_08_067_F001,SPC_08_067_F001_Gemini-3.1-Pro_V1gxy,place,Keppel Harbour,Thomson Road Reservoir,SUPPORTED,False
+id63774ddf1,pd1cdf848ed,corrupted,SPC_08_067_F001,SPC_08_067_F001_Gemini-3.1-Pro_V1gxy,place,Keppel Harbour,Thomson Road Reservoir,CONTRADICTED,False
+i7f961ca48c,p91013be774,original,SPC_02_071_F001,SPC_02_071_F001_Gemini-3.1-Pro_V1lhl,year,1887,1834,SUPPORTED,False
+i309de854e3,p91013be774,corrupted,SPC_02_071_F001,SPC_02_071_F001_Gemini-3.1-Pro_V1lhl,year,1887,1834,CONTRADICTED,False
+i2b4b9a391f,p11c7acef23,original,SPC_03_051_F001,SPC_03_051_F001_Gemini-3.1-Pro_V1lhl,building,Raffles Statue,Theatre Royal,SUPPORTED,False
+i09d78ff24e,p11c7acef23,corrupted,SPC_03_051_F001,SPC_03_051_F001_Gemini-3.1-Pro_V1lhl,building,Raffles Statue,Theatre Royal,CONTRADICTED,False
+i29e22bddf0,p601c7f50ca,original,SPC_05_006_F001,SPC_05_006_F001_Gemini-3.1-Pro_V1lhl,place,Bras Basah Road,British Straits Settlements,SUPPORTED,False
+i084c5eb20f,p601c7f50ca,corrupted,SPC_05_006_F001,SPC_05_006_F001_Gemini-3.1-Pro_V1lhl,place,Bras Basah Road,British Straits Settlements,CONTRADICTED,False
+if4bebcfedb,p811f00b061,original,SPC_04_111_F001,SPC_04_111_F001_Gemini-3.1-Pro_V1lhl,year,1972,2008,SUPPORTED,False
+i939e71c6b8,p811f00b061,corrupted,SPC_04_111_F001,SPC_04_111_F001_Gemini-3.1-Pro_V1lhl,year,1972,2008,CONTRADICTED,False
+i7edc8097ef,pd93d63283a,original,SPC_03_055_F001,SPC_03_055_F001_Gemini-3.1-Pro_V1lhl,building,Town Hall,Jamae (Chulia) Mosque,SUPPORTED,False
+i021f6ecafe,pd93d63283a,corrupted,SPC_03_055_F001,SPC_03_055_F001_Gemini-3.1-Pro_V1lhl,building,Town Hall,Jamae (Chulia) Mosque,CONTRADICTED,False
+id4cb52f121,pfe2620d232,original,SPC_04_082_F001,SPC_04_082_F001_Gemini-3.1-Pro_V1lhl,place,modern-day Sri Lanka,Kadayanallur,SUPPORTED,False
+iff25d5864d,pfe2620d232,corrupted,SPC_04_082_F001,SPC_04_082_F001_Gemini-3.1-Pro_V1lhl,place,modern-day Sri Lanka,Kadayanallur,CONTRADICTED,False
+iab5884ad51,p40bfbad4ec,original,SPC_06_124_F001,SPC_06_124_F001_Gemini-3.1-Pro_V1lhl,year,1996,2027,SUPPORTED,False
+i01d5bc26ff,p40bfbad4ec,corrupted,SPC_06_124_F001,SPC_06_124_F001_Gemini-3.1-Pro_V1lhl,year,1996,2027,CONTRADICTED,False
+ibfb5a97d0f,p82784c81bb,original,SPC_04_124_F001,SPC_04_124_F001_Gemini-3.1-Pro_V1lhl,building,Diyathilaka Mandapaya,RAFFLES GARAGE,SUPPORTED,True
+i3fd16135c3,p82784c81bb,corrupted,SPC_04_124_F001,SPC_04_124_F001_Gemini-3.1-Pro_V1lhl,building,Diyathilaka Mandapaya,RAFFLES GARAGE,CONTRADICTED,True
+i374cf76961,pd5f5ec3b49,original,SPC_06_050_F001,SPC_06_050_F001_Gemini-3.1-Pro_V1lhl,place,Singapore River,Dresden - Berlin,SUPPORTED,False
+i9c6d473a9b,pd5f5ec3b49,corrupted,SPC_06_050_F001,SPC_06_050_F001_Gemini-3.1-Pro_V1lhl,place,Singapore River,Dresden - Berlin,CONTRADICTED,False
+i1852299543,pe2e99bc05d,original,SPC_07_104_F001,SPC_07_104_F001_Gemini-3.1-Pro_V1lhl,year,1905,1880,SUPPORTED,False
+i30f4b89b19,pe2e99bc05d,corrupted,SPC_07_104_F001,SPC_07_104_F001_Gemini-3.1-Pro_V1lhl,year,1905,1880,CONTRADICTED,False
+ifda1616dee,p464a4103af,original,SPC_03_051_F001,SPC_03_051_F001_Gemini-3.1-Pro_V1lhl,building,Asian Civilisations Museum,Cavenagh suspension bridge,SUPPORTED,True
+ifb73a2fd89,p464a4103af,corrupted,SPC_03_051_F001,SPC_03_051_F001_Gemini-3.1-Pro_V1lhl,building,Asian Civilisations Museum,Cavenagh suspension bridge,CONTRADICTED,True
+i449c8e4c99,p7489d630d5,original,SPC_07_037_F001,SPC_07_037_F001_Gemini-3.1-Pro_V1lhl,place,Singapore River,Borneo Wharf,SUPPORTED,True
+i495e9c674c,p7489d630d5,corrupted,SPC_07_037_F001,SPC_07_037_F001_Gemini-3.1-Pro_V1lhl,place,Singapore River,Borneo Wharf,CONTRADICTED,True
+i61c46aeac6,p972a697944,original,SPC_07_014_F001,SPC_07_014_F001_Gemini-3.1-Pro_V1lhl,year,1901,1949,SUPPORTED,False
+ib96e351d40,p972a697944,corrupted,SPC_07_014_F001,SPC_07_014_F001_Gemini-3.1-Pro_V1lhl,year,1901,1949,CONTRADICTED,False
+i886e6ed2c0,p511aa9af4e,original,SPC_06_020_F001,SPC_06_020_F001_Gemini-3.1-Pro_V1lhl,building,Singapore General Hospital,Kuthodaw Pagoda,SUPPORTED,False
+i9b849d22dd,p511aa9af4e,corrupted,SPC_06_020_F001,SPC_06_020_F001_Gemini-3.1-Pro_V1lhl,building,Singapore General Hospital,Kuthodaw Pagoda,CONTRADICTED,False
+i70f3ddeffc,p8559c8405f,original,SPC_06_095_F001,SPC_06_095_F001_Gemini-3.1-Pro_V1lhl,place,Hong Lim Green,York Street,SUPPORTED,True
+ic7a8f8367b,p8559c8405f,corrupted,SPC_06_095_F001,SPC_06_095_F001_Gemini-3.1-Pro_V1lhl,place,Hong Lim Green,York Street,CONTRADICTED,True
+i6cf9f88613,p81614d2dfd,original,SPC_03_032_F001,SPC_03_032_F001_Gemini-3.1-Pro_V1lhl,year,1905,1851,SUPPORTED,False
+i031072a82c,p81614d2dfd,corrupted,SPC_03_032_F001,SPC_03_032_F001_Gemini-3.1-Pro_V1lhl,year,1905,1851,CONTRADICTED,False
+i73bd3e037c,p67109d818a,original,SPC_06_184_F001,SPC_06_184_F001_Gemini-3.1-Pro_V1lhl,building,National Museum of Singapore,Red Lamp,SUPPORTED,False
+iaaac9d774f,p67109d818a,corrupted,SPC_06_184_F001,SPC_06_184_F001_Gemini-3.1-Pro_V1lhl,building,National Museum of Singapore,Red Lamp,CONTRADICTED,False
+i7421bb6ff2,pb8bd8417b7,original,SPC_03_005_F001,SPC_03_005_F001_Gemini-3-Pro_V1lhl,place,Europe,Kallang/Geylang area,SUPPORTED,True
+i1ff58ae6e2,pb8bd8417b7,corrupted,SPC_03_005_F001,SPC_03_005_F001_Gemini-3-Pro_V1lhl,place,Europe,Kallang/Geylang area,CONTRADICTED,True
+i476d01dce8,p492446fe94,original,SPC_02_018_F001,SPC_02_018_F001_Gemini-3.1-Pro_V1lhl,year,1929,1988,SUPPORTED,False
+i8e3fa26f9c,p492446fe94,corrupted,SPC_02_018_F001,SPC_02_018_F001_Gemini-3.1-Pro_V1lhl,year,1929,1988,CONTRADICTED,False
+i16dbfa76fc,p9b42ce8298,original,SPC_08_072_F001,SPC_08_072_F001_Gemini-3-Pro_V1lhl,building,Asian Civilisations Museum,Tanglin Barracks hospital,SUPPORTED,False
+i013c69a77a,p9b42ce8298,corrupted,SPC_08_072_F001,SPC_08_072_F001_Gemini-3-Pro_V1lhl,building,Asian Civilisations Museum,Tanglin Barracks hospital,CONTRADICTED,False
+if886337cb5,p19af72cba6,original,SPC_04_100_F001,SPC_04_100_F001_Gemini-3.1-Pro_V1lhl,place,Ceylonese,Hollywood,SUPPORTED,False
+i3f8c83e8c3,p19af72cba6,corrupted,SPC_04_100_F001,SPC_04_100_F001_Gemini-3.1-Pro_V1lhl,place,Ceylonese,Hollywood,CONTRADICTED,False
+ifc254309b1,p41d4ff1a7b,original,SPC_07_005_F001,SPC_07_005_F001_Gemini-3.1-Pro_V1lhl,year,1900,1946,SUPPORTED,False
+i26f0c595bf,p41d4ff1a7b,corrupted,SPC_07_005_F001,SPC_07_005_F001_Gemini-3.1-Pro_V1lhl,year,1900,1946,CONTRADICTED,False
+if5b989ba79,p1b58528d0a,original,SPC_04_113_F001,SPC_04_113_F001_Gemini-3.1-Pro_V1lhl,building,Sri Dalada Maligawa,old Courthouse,SUPPORTED,False
+i5f00dacfc5,p1b58528d0a,corrupted,SPC_04_113_F001,SPC_04_113_F001_Gemini-3.1-Pro_V1lhl,building,Sri Dalada Maligawa,old Courthouse,CONTRADICTED,False
+iefe365e19e,pc9198c7e95,original,SPC_08_063_F001,SPC_08_063_F001_Gemini-3.1-Pro_V1lhl,place,southern French landscape,Collyer Quai,SUPPORTED,False
+ibdccbd97fa,pc9198c7e95,corrupted,SPC_08_063_F001,SPC_08_063_F001_Gemini-3.1-Pro_V1lhl,place,southern French landscape,Collyer Quai,CONTRADICTED,False
+i64bd56af93,p7916b1394c,original,SPC_03_017_F001,SPC_03_017_F001_Gemini-3-Pro_V1lhl,year,1880,1830,SUPPORTED,False
+id160a0e92b,p7916b1394c,corrupted,SPC_03_017_F001,SPC_03_017_F001_Gemini-3-Pro_V1lhl,year,1880,1830,CONTRADICTED,False
+i8795e77582,p2496bd2573,original,SPC_04_066_F001,SPC_04_066_F001_Gemini-3.1-Pro_V1lhl,building,Queens Bathing Pavilion (Ulpen Ge),Chartered Bank,SUPPORTED,True
+ic15ef59ce1,p2496bd2573,corrupted,SPC_04_066_F001,SPC_04_066_F001_Gemini-3.1-Pro_V1lhl,building,Queens Bathing Pavilion (Ulpen Ge),Chartered Bank,CONTRADICTED,True
+i5ffc02601e,peea91bf9c6,original,SPC_03_029_F001,SPC_03_029_F001_Gemini-3.1-Pro_V1lhl,place,Beach Road,British Burma,SUPPORTED,False
+i9c720e8809,peea91bf9c6,corrupted,SPC_03_029_F001,SPC_03_029_F001_Gemini-3.1-Pro_V1lhl,place,Beach Road,British Burma,CONTRADICTED,False
+ifa23e49e54,pf7b65daae1,original,SPC_06_036_F001,SPC_06_036_F001_Gemini-3-Pro_V1lhl,year,1869,1913,SUPPORTED,False
+i2332352916,pf7b65daae1,corrupted,SPC_06_036_F001,SPC_06_036_F001_Gemini-3-Pro_V1lhl,year,1869,1913,CONTRADICTED,False
+ia4eb3d1165,p2d294bc021,original,SPC_07_109_F001,SPC_07_109_F001_Gemini-3.1-Pro_V1lhl,building,Old Parliament House,Sailors' Home,SUPPORTED,False
+i13226abb3b,p2d294bc021,corrupted,SPC_07_109_F001,SPC_07_109_F001_Gemini-3.1-Pro_V1lhl,building,Old Parliament House,Sailors' Home,CONTRADICTED,False
+id584590aee,p9b86726d55,original,SPC_04_080_F001,SPC_04_080_F001_Gemini-3.1-Pro_V1lhl,place,Sri Lanka,New Bridge Road,SUPPORTED,False
+i32c62f25e2,p9b86726d55,corrupted,SPC_04_080_F001,SPC_04_080_F001_Gemini-3.1-Pro_V1lhl,place,Sri Lanka,New Bridge Road,CONTRADICTED,False
+i6602a66e85,p3f53824992,original,SPC_08_004_F001,SPC_08_004_F001_Gemini-3.1-Pro_V1lhl,year,1882,1830,SUPPORTED,False
+i6bca24ea05,p3f53824992,corrupted,SPC_08_004_F001,SPC_08_004_F001_Gemini-3.1-Pro_V1lhl,year,1882,1830,CONTRADICTED,False
+i6e1c78b803,p3fdf468c94,original,SPC_07_072_F001,SPC_07_072_F001_Gemini-3.1-Pro_V1lhl,building,Istana,Tea House,SUPPORTED,False
+ib80d277bcc,p3fdf468c94,corrupted,SPC_07_072_F001,SPC_07_072_F001_Gemini-3.1-Pro_V1lhl,building,Istana,Tea House,CONTRADICTED,False
+i2b7e2b84bc,pc97db78ae5,original,SPC_05_186_F001,SPC_05_186_F001_Gemini-3.1-Pro_V1lhl,place,Tanjong Katong,Malayan peninsula,SUPPORTED,False
+iba6db08682,pc97db78ae5,corrupted,SPC_05_186_F001,SPC_05_186_F001_Gemini-3.1-Pro_V1lhl,place,Tanjong Katong,Malayan peninsula,CONTRADICTED,False
+icefce0d45c,p06f332d044,original,SPC_06_184_F001,SPC_06_184_F001_Gemini-3.1-Pro_V1lhl,year,1887,1943,SUPPORTED,False
+i50fbe25b7f,p06f332d044,corrupted,SPC_06_184_F001,SPC_06_184_F001_Gemini-3.1-Pro_V1lhl,year,1887,1943,CONTRADICTED,False
+i1d4a10ccf0,p01d65c79b7,original,SPC_06_035_F001,SPC_06_035_F001_Gemini-3-Pro_V1lhl,building,Victoria Theatre and Concert Hall,Kallang Airport,SUPPORTED,False
+ia622abf41c,p01d65c79b7,corrupted,SPC_06_035_F001,SPC_06_035_F001_Gemini-3-Pro_V1lhl,building,Victoria Theatre and Concert Hall,Kallang Airport,CONTRADICTED,False
+icdbc06a23b,p2f11b53e77,original,SPC_04_101_F001,SPC_04_101_F001_Gemini-3.1-Pro_V1lhl,place,"Kandy, Sri Lanka","Akron, Ohio",SUPPORTED,False
+i95a7913d3c,p2f11b53e77,corrupted,SPC_04_101_F001,SPC_04_101_F001_Gemini-3.1-Pro_V1lhl,place,"Kandy, Sri Lanka","Akron, Ohio",CONTRADICTED,False
+idcb31758c7,pfabc7a84ec,original,SPC_05_115_F001,SPC_05_115_F001_Gemini-3.1-Pro_V1lhl,year,1912,1882,SUPPORTED,False
+ia99254a8db,pfabc7a84ec,corrupted,SPC_05_115_F001,SPC_05_115_F001_Gemini-3.1-Pro_V1lhl,year,1912,1882,CONTRADICTED,False
+iab8e0d31c6,pd55ff9b6f6,original,SPC_03_019_F001,SPC_03_019_F001_Gemini-3.1-Pro_V1lhl,building,Fullerton Building,Telok Ayer Market,SUPPORTED,True
+i9a9ac2c988,pd55ff9b6f6,corrupted,SPC_03_019_F001,SPC_03_019_F001_Gemini-3.1-Pro_V1lhl,building,Fullerton Building,Telok Ayer Market,CONTRADICTED,True
+i70fc8210d3,p0d6671ceb6,original,SPC_04_023_F001,SPC_04_023_F001_Gemini-3.1-Pro_V1lhl,place,Malaya,Bras Basah district,SUPPORTED,False
+i134974a147,p0d6671ceb6,corrupted,SPC_04_023_F001,SPC_04_023_F001_Gemini-3.1-Pro_V1lhl,place,Malaya,Bras Basah district,CONTRADICTED,False
+iadeea7ee71,p61d978b36e,original,SPC_06_093_F001,SPC_06_093_F001_Gemini-3-Pro_V1lhl,year,1925,1972,SUPPORTED,True
+i02c00face1,p61d978b36e,corrupted,SPC_06_093_F001,SPC_06_093_F001_Gemini-3-Pro_V1lhl,year,1925,1972,CONTRADICTED,True
+i0011e97486,p3efdf3e5e1,original,SPC_05_108_F001,SPC_05_108_F001_Gemini-3.1-Pro_V1lhl,building,Gay World,Exchange,SUPPORTED,False
+i35b33c1c53,p3efdf3e5e1,corrupted,SPC_05_108_F001,SPC_05_108_F001_Gemini-3.1-Pro_V1lhl,building,Gay World,Exchange,CONTRADICTED,False
+iff407d0a2f,pa9dd620149,original,SPC_02_138_F001,SPC_02_138_F001_Gemini-3.1-Pro_V1lhl,place,British Malaya,Hanoi,SUPPORTED,False
+i238d14c1e9,pa9dd620149,corrupted,SPC_02_138_F001,SPC_02_138_F001_Gemini-3.1-Pro_V1lhl,place,British Malaya,Hanoi,CONTRADICTED,False
+ida1cb7ebd0,pd4c4102e42,original,SPC_03_019_F001,SPC_03_019_F001_Gemini-3.1-Pro_V1lhl,year,1910,1966,SUPPORTED,False
+i2b324c1c9f,pd4c4102e42,corrupted,SPC_03_019_F001,SPC_03_019_F001_Gemini-3.1-Pro_V1lhl,year,1910,1966,CONTRADICTED,False
+i96d1fb952e,p8a7987083a,original,SPC_06_129_F001,SPC_06_129_F001_Gemini-3.1-Pro_V1lhl,building,Victoria Theatre and Memorial Hall,N.Y.K. Building,SUPPORTED,True
+if1d15a1985,p8a7987083a,corrupted,SPC_06_129_F001,SPC_06_129_F001_Gemini-3.1-Pro_V1lhl,building,Victoria Theatre and Memorial Hall,N.Y.K. Building,CONTRADICTED,True
+ib0f651bef2,p3467afe208,original,SPC_02_106_F001,SPC_02_106_F001_Gemini-3.1-Pro_V1lhl,place,civic district,Inner/Outer Roads,SUPPORTED,False
+i27a70b03eb,p3467afe208,corrupted,SPC_02_106_F001,SPC_02_106_F001_Gemini-3.1-Pro_V1lhl,place,civic district,Inner/Outer Roads,CONTRADICTED,False
+i026eb3fa27,pdc6a0e914c,original,SPC_02_058_F001,SPC_02_058_F001_Gemini-3.1-Pro_V1lhl,year,1887,1854,SUPPORTED,False
+i8302500245,pdc6a0e914c,corrupted,SPC_02_058_F001,SPC_02_058_F001_Gemini-3.1-Pro_V1lhl,year,1887,1854,CONTRADICTED,False
+i493644b2c4,pb0cd2d01a4,original,SPC_02_020_F001,SPC_02_020_F001_Gemini-3.1-Pro_V1lhl,building,Victoria Theatre and Memorial Hall,modern Esplanade complex,SUPPORTED,True
+if067422fe2,pb0cd2d01a4,corrupted,SPC_02_020_F001,SPC_02_020_F001_Gemini-3.1-Pro_V1lhl,building,Victoria Theatre and Memorial Hall,modern Esplanade complex,CONTRADICTED,True
+i4a12f74fb5,p44a0374a69,original,SPC_03_018_F001,SPC_03_018_F001_Gemini-3.1-Pro_V1lhl,place,Singapore River,Jalan Besar,SUPPORTED,False
+i52ae1b1111,p44a0374a69,corrupted,SPC_03_018_F001,SPC_03_018_F001_Gemini-3.1-Pro_V1lhl,place,Singapore River,Jalan Besar,CONTRADICTED,False
+i7a49d0a79a,p324ae5ff8f,original,SPC_02_015_F001,SPC_02_015_F001_Gemini-3-Pro_V1lhl,year,1869,1839,SUPPORTED,False
+i93c5c73d36,p324ae5ff8f,corrupted,SPC_02_015_F001,SPC_02_015_F001_Gemini-3-Pro_V1lhl,year,1869,1839,CONTRADICTED,False
+i0223bb0c24,p7ed2784858,original,SPC_03_004_F001,SPC_03_004_F001_Gemini-3-Pro_V1lhl,building,Fullerton Hotel,Penang Town Hall,SUPPORTED,True
+i1513517420,p7ed2784858,corrupted,SPC_03_004_F001,SPC_03_004_F001_Gemini-3-Pro_V1lhl,building,Fullerton Hotel,Penang Town Hall,CONTRADICTED,True
+i9e6e3651cb,p2c3023ae03,original,SPC_07_186_F001,SPC_07_186_F001_Gemini-3.1-Pro_V1lhl,place,Ann Siang Hill,Penang Hill,SUPPORTED,True
+i621cb22ab7,p2c3023ae03,corrupted,SPC_07_186_F001,SPC_07_186_F001_Gemini-3.1-Pro_V1lhl,place,Ann Siang Hill,Penang Hill,CONTRADICTED,True
+if105e40257,pca63bfb86f,original,SPC_03_024_F001,SPC_03_024_F001_Gemini-3.1-Pro_V1lhl,year,1933,1986,SUPPORTED,False
+i78917fa42c,pca63bfb86f,corrupted,SPC_03_024_F001,SPC_03_024_F001_Gemini-3.1-Pro_V1lhl,year,1933,1986,CONTRADICTED,False
+i0a56a72c1e,pa8873a02bb,original,SPC_05_027_F001,SPC_05_027_F001_Gemini-3.1-Pro_V1lhl,building,Tanglin Barracks hospital,Dalada Maligawa,SUPPORTED,False
+i23b186a575,pa8873a02bb,corrupted,SPC_05_027_F001,SPC_05_027_F001_Gemini-3.1-Pro_V1lhl,building,Tanglin Barracks hospital,Dalada Maligawa,CONTRADICTED,False
+i5593e8685a,p93851a495c,original,SPC_04_004_F001,SPC_04_004_F001_Gemini-3-Pro_V1lhl,place,Commercial Square,America,SUPPORTED,True
+i4f7e27af0b,p93851a495c,corrupted,SPC_04_004_F001,SPC_04_004_F001_Gemini-3-Pro_V1lhl,place,Commercial Square,America,CONTRADICTED,True
+i2cb71ca693,p36acfae9a8,original,SPC_04_068_F001,SPC_04_068_F001_Gemini-3.1-Pro_V1lhl,year,1867,1916,SUPPORTED,False
+i8f1c735e4e,p36acfae9a8,corrupted,SPC_04_068_F001,SPC_04_068_F001_Gemini-3.1-Pro_V1lhl,year,1867,1916,CONTRADICTED,False
+ibfd67cf64a,pb62531b933,original,SPC_03_008_F001,SPC_03_008_F001_Gemini-3-Pro_V1lhl,building,Fullerton Hotel,John Little & Co.,SUPPORTED,True
+i354ae8aa59,pb62531b933,corrupted,SPC_03_008_F001,SPC_03_008_F001_Gemini-3-Pro_V1lhl,building,Fullerton Hotel,John Little & Co.,CONTRADICTED,True
+i7b76035d44,p4dc3dadf8c,original,SPC_04_063_F001,SPC_04_063_F001_Gemini-3.1-Pro_V1lhl,place,Galle Face Green,Malayan hinterland,SUPPORTED,False
+iaec3f51924,p4dc3dadf8c,corrupted,SPC_04_063_F001,SPC_04_063_F001_Gemini-3.1-Pro_V1lhl,place,Galle Face Green,Malayan hinterland,CONTRADICTED,False
+i21efd83531,pd3a7cc41ca,original,SPC_03_006_F001,SPC_03_006_F001_Gemini-3-Pro_V1lhl,year,1880,1845,SUPPORTED,True
+if6ac4c0243,pd3a7cc41ca,corrupted,SPC_03_006_F001,SPC_03_006_F001_Gemini-3-Pro_V1lhl,year,1880,1845,CONTRADICTED,True
+i8b73290aac,pa35e9b8705,original,SPC_08_075_F001,SPC_08_075_F001_Gemini-3.1-Pro_V1lhl,building,General Post Office,Hongkong and Shanghai Bank,SUPPORTED,False
+icefd1c8caa,pa35e9b8705,corrupted,SPC_08_075_F001,SPC_08_075_F001_Gemini-3.1-Pro_V1lhl,building,General Post Office,Hongkong and Shanghai Bank,CONTRADICTED,False
+id6384fd4a1,p2e214eb0c5,original,SPC_04_124_F001,SPC_04_124_F001_Gemini-3.1-Pro_V1lhl,place,Sri Lanka,Central Business District,SUPPORTED,False
+i1d1551f914,p2e214eb0c5,corrupted,SPC_04_124_F001,SPC_04_124_F001_Gemini-3.1-Pro_V1lhl,place,Sri Lanka,Central Business District,CONTRADICTED,False
+id9f1b4ccbb,p2789dcaef5,original,SPC_07_094_F001,SPC_07_094_F001_Gemini-3.1-Pro_V1lhl,year,1880,1840,SUPPORTED,False
+i1efa7bda6e,p2789dcaef5,corrupted,SPC_07_094_F001,SPC_07_094_F001_Gemini-3.1-Pro_V1lhl,year,1880,1840,CONTRADICTED,False
+ib89ecbc17e,pe092fc7138,original,SPC_05_167_F001,SPC_05_167_F001_Gemini-3.1-Pro_V1lhl,building,Johnston's Pier,Sailors' Home,SUPPORTED,False
+i558020ef16,pe092fc7138,corrupted,SPC_05_167_F001,SPC_05_167_F001_Gemini-3.1-Pro_V1lhl,building,Johnston's Pier,Sailors' Home,CONTRADICTED,False
+ibc70184151,p405f90c3b5,original,SPC_04_120_F001,SPC_04_120_F001_Gemini-3.1-Pro_V1lhl,place,Rue de Galle,Shanghai,SUPPORTED,False
+ic396bf3b48,p405f90c3b5,corrupted,SPC_04_120_F001,SPC_04_120_F001_Gemini-3.1-Pro_V1lhl,place,Rue de Galle,Shanghai,CONTRADICTED,False
+if4b88532b5,pa09a32721e,original,SPC_08_069_F001,SPC_08_069_F001_Gemini-3.1-Pro_V1lhl,year,1907,1944,SUPPORTED,False
+i38b5158f4b,pa09a32721e,corrupted,SPC_08_069_F001,SPC_08_069_F001_Gemini-3.1-Pro_V1lhl,year,1907,1944,CONTRADICTED,False
+i3b2b5a774e,pa921520b30,original,SPC_08_005_F001,SPC_08_005_F001_Gemini-3.1-Pro_V1lhl,building,Paya Lebar Airport,E. E. A. & C. Telegraph Offices,SUPPORTED,False
+i2f4e040c3d,pa921520b30,corrupted,SPC_08_005_F001,SPC_08_005_F001_Gemini-3.1-Pro_V1lhl,building,Paya Lebar Airport,E. E. A. & C. Telegraph Offices,CONTRADICTED,False
+i4442cb4d86,pa8f6b5b02b,original,SPC_06_053_F001,SPC_06_053_F001_Gemini-3.1-Pro_V1lhl,place,Singapore River,Boot Quay,SUPPORTED,False
+i6c674d3e36,pa8f6b5b02b,corrupted,SPC_06_053_F001,SPC_06_053_F001_Gemini-3.1-Pro_V1lhl,place,Singapore River,Boot Quay,CONTRADICTED,False
+if15c49e82c,p74b69d5621,original,SPC_06_002_F001,SPC_06_002_F001_Gemini-3-Pro_V1lhl,year,1858,1893,SUPPORTED,True
+iaca18e45f5,p74b69d5621,corrupted,SPC_06_002_F001,SPC_06_002_F001_Gemini-3-Pro_V1lhl,year,1858,1893,CONTRADICTED,True
+ibd3817ab71,pbf91e25773,original,SPC_08_063_F001,SPC_08_063_F001_Gemini-3.1-Pro_V1lhl,building,Cambodian Pavilion,Kathiresan Temple,SUPPORTED,True
+if176989b39,pbf91e25773,corrupted,SPC_08_063_F001,SPC_08_063_F001_Gemini-3.1-Pro_V1lhl,building,Cambodian Pavilion,Kathiresan Temple,CONTRADICTED,True
+ia24dc632c8,p7aab04e3a8,original,SPC_06_038_F001,SPC_06_038_F001_Gemini-3-Pro_V1lhl,place,Empress Place,"Yangon, Myanmar",SUPPORTED,False
+ie9c8959915,p7aab04e3a8,corrupted,SPC_06_038_F001,SPC_06_038_F001_Gemini-3-Pro_V1lhl,place,Empress Place,"Yangon, Myanmar",CONTRADICTED,False
+i4093754e34,p80027dd196,original,SPC_02_059_F001,SPC_02_059_F001_Gemini-3.1-Pro_V1lhl,year,1959,1932,SUPPORTED,False
+i90d33922ab,p80027dd196,corrupted,SPC_02_059_F001,SPC_02_059_F001_Gemini-3.1-Pro_V1lhl,year,1959,1932,CONTRADICTED,False
+iaae1a02d54,p588a232eba,original,SPC_02_140_F001,SPC_02_140_F001_Gemini-3.1-Pro_V1lhl,building,St Andrew's Cathedral,John Little's building,SUPPORTED,False
+if411d5f446,p588a232eba,corrupted,SPC_02_140_F001,SPC_02_140_F001_Gemini-3.1-Pro_V1lhl,building,St Andrew's Cathedral,John Little's building,CONTRADICTED,False
+i84a9ebf486,pf03660e1e3,original,SPC_05_045_F001,SPC_05_045_F001_Gemini-3.1-Pro_V1lhl,place,North Bridge Road,Farrer Park,SUPPORTED,False
+i77fba0f0fd,pf03660e1e3,corrupted,SPC_05_045_F001,SPC_05_045_F001_Gemini-3.1-Pro_V1lhl,place,North Bridge Road,Farrer Park,CONTRADICTED,False
+idd39b67b0d,p21c28a8e4c,original,SPC_03_017_F001,SPC_03_017_F001_Gemini-3-Pro_V1lhl,year,1869,1840,SUPPORTED,False
+i1e59f713c6,p21c28a8e4c,corrupted,SPC_03_017_F001,SPC_03_017_F001_Gemini-3-Pro_V1lhl,year,1869,1840,CONTRADICTED,False
+i72aaaa9f7c,pcb9d7be40c,original,SPC_04_101_F001,SPC_04_101_F001_Gemini-3.1-Pro_V1lhl,building,Diyathilaka Mandapaya,Qutb Minar,SUPPORTED,True
+ic3099107ec,pcb9d7be40c,corrupted,SPC_04_101_F001,SPC_04_101_F001_Gemini-3.1-Pro_V1lhl,building,Diyathilaka Mandapaya,Qutb Minar,CONTRADICTED,True
+i11c9b7d863,pfcaf9395d5,original,SPC_08_009_F001,SPC_08_009_F001_Gemini-3.1-Pro_V1gxy,place,Keppel Harbour,Race Course,SUPPORTED,False
+ibb45fa0b87,pfcaf9395d5,corrupted,SPC_08_009_F001,SPC_08_009_F001_Gemini-3.1-Pro_V1gxy,place,Keppel Harbour,Race Course,CONTRADICTED,False
+id787ca1f8c,p164f3f4cac,original,SPC_06_033_F001,SPC_06_033_F001_Gemini-3-Pro_V1lhl,year,1905,1963,SUPPORTED,True
+i5bae9dd9ae,p164f3f4cac,corrupted,SPC_06_033_F001,SPC_06_033_F001_Gemini-3-Pro_V1lhl,year,1905,1963,CONTRADICTED,True
+i6eae5be472,pdca9d583f2,original,SPC_06_097_F001,SPC_06_097_F001_Gemini-3.1-Pro_V1lhl,building,Tan Kim Seng Fountain,Clifford Pier,SUPPORTED,False
+i6adb83a49e,pdca9d583f2,corrupted,SPC_06_097_F001,SPC_06_097_F001_Gemini-3.1-Pro_V1lhl,building,Tan Kim Seng Fountain,Clifford Pier,CONTRADICTED,False
+ic062112532,pe9a1a26f0b,original,SPC_08_079_F001,SPC_08_079_F001_Gemini-3.1-Pro_V1gxy,place,Telok Blangah,Burma (Myanmar),SUPPORTED,False
+i4dfa2a1211,pe9a1a26f0b,corrupted,SPC_08_079_F001,SPC_08_079_F001_Gemini-3.1-Pro_V1gxy,place,Telok Blangah,Burma (Myanmar),CONTRADICTED,False
+i1cf8efc484,p3c5cff425e,original,SPC_08_042_F001,SPC_08_042_F001_Gemini-3-Pro_V1lhl,year,1869,1813,SUPPORTED,False
+i3f3786173f,p3c5cff425e,corrupted,SPC_08_042_F001,SPC_08_042_F001_Gemini-3-Pro_V1lhl,year,1869,1813,CONTRADICTED,False
+i8fb6a76c29,pa151edab7f,original,SPC_02_123_F001,SPC_02_123_F001_Gemini-3.1-Pro_V1lhl,building,Fort Canning Lighthouse,Great World,SUPPORTED,False
+ie711d4fa90,pa151edab7f,corrupted,SPC_02_123_F001,SPC_02_123_F001_Gemini-3.1-Pro_V1lhl,building,Fort Canning Lighthouse,Great World,CONTRADICTED,False
+i77b313424a,pd411391de0,original,SPC_06_011_F001,SPC_06_011_F001_Gemini-3.1-Pro_V1lhl,place,South Bridge Road,renamed Chulia Street,SUPPORTED,False
+ic4ad5b1c0e,pd411391de0,corrupted,SPC_06_011_F001,SPC_06_011_F001_Gemini-3.1-Pro_V1lhl,place,South Bridge Road,renamed Chulia Street,CONTRADICTED,False
+if34c8a3ed7,p242ca58133,original,SPC_07_033_F001,SPC_07_033_F001_Gemini-3.1-Pro_V1lhl,year,1864,1820,SUPPORTED,False
+ie5d6723faf,p242ca58133,corrupted,SPC_07_033_F001,SPC_07_033_F001_Gemini-3.1-Pro_V1lhl,year,1864,1820,CONTRADICTED,False
+id3f6853371,p4c1c880e87,original,SPC_03_008_F001,SPC_03_008_F001_Gemini-3-Pro_V1lhl,building,Exchange Building,Freemasons' Hall,SUPPORTED,True
+id72f9c9487,p4c1c880e87,corrupted,SPC_03_008_F001,SPC_03_008_F001_Gemini-3-Pro_V1lhl,building,Exchange Building,Freemasons' Hall,CONTRADICTED,True
+i8799ed16ca,p28a2692bd4,original,SPC_06_089_F001,SPC_06_089_F001_Gemini-3.1-Pro_V1lhl,place,Battery Road,Asia,SUPPORTED,False
+i861bfb4397,p28a2692bd4,corrupted,SPC_06_089_F001,SPC_06_089_F001_Gemini-3.1-Pro_V1lhl,place,Battery Road,Asia,CONTRADICTED,False
+iee473e0540,p5f9292881f,original,SPC_08_001_F001,SPC_08_001_F001_Gemini-3.1-Pro_V1lhl,year,1861,1833,SUPPORTED,False
+ib43d3f6391,p5f9292881f,corrupted,SPC_08_001_F001,SPC_08_001_F001_Gemini-3.1-Pro_V1lhl,year,1861,1833,CONTRADICTED,False
+i63afccd694,p500fa74503,original,SPC_03_002_F001,SPC_03_002_F001_Gemini-3-Pro_V1lhl,building,Fullerton Building,Kallang Airport,SUPPORTED,True
+if857d93b9d,p500fa74503,corrupted,SPC_03_002_F001,SPC_03_002_F001_Gemini-3-Pro_V1lhl,building,Fullerton Building,Kallang Airport,CONTRADICTED,True
+ib5610359a4,pe7600ee0ca,original,SPC_06_083_F001,SPC_06_083_F001_Gemini-3.1-Pro_V1lhl,place,Padang,Esplanade Park,SUPPORTED,True
+iaffb3941e5,pe7600ee0ca,corrupted,SPC_06_083_F001,SPC_06_083_F001_Gemini-3.1-Pro_V1lhl,place,Padang,Esplanade Park,CONTRADICTED,True
+ic161dbbf2f,pdf0a826994,original,SPC_06_038_F001,SPC_06_038_F001_Gemini-3-Pro_V1lhl,year,1910,1957,SUPPORTED,False
+icc1bffae1c,pdf0a826994,corrupted,SPC_06_038_F001,SPC_06_038_F001_Gemini-3-Pro_V1lhl,year,1910,1957,CONTRADICTED,False
+i5f3cd025ae,p238c1c2766,original,SPC_08_120_F001,SPC_08_120_F001_Gemini-3.1-Pro_V1lhl,building,Victoria Memorial Hall and Theatre complex,Hippodrome,SUPPORTED,True
+i9f81ae203d,p238c1c2766,corrupted,SPC_08_120_F001,SPC_08_120_F001_Gemini-3.1-Pro_V1lhl,building,Victoria Memorial Hall and Theatre complex,Hippodrome,CONTRADICTED,True
+ied04fff9f4,p31ad33b408,original,SPC_06_091_F001,SPC_06_091_F001_Gemini-3.1-Pro_V1lhl,place,Empress Place,Qutb complex,SUPPORTED,False
+ic73d432f38,p31ad33b408,corrupted,SPC_06_091_F001,SPC_06_091_F001_Gemini-3.1-Pro_V1lhl,place,Empress Place,Qutb complex,CONTRADICTED,False
+i269f71be48,p2b0f25b301,original,SPC_02_055_F001,SPC_02_055_F001_Gemini-3.1-Pro_V1lhl,year,1887,1841,SUPPORTED,False
+ia9a1072deb,p2b0f25b301,corrupted,SPC_02_055_F001,SPC_02_055_F001_Gemini-3.1-Pro_V1lhl,year,1887,1841,CONTRADICTED,False
+ib2c833aea2,p91425e68c8,original,SPC_08_003_F001,SPC_08_003_F001_Gemini-3.1-Pro_V1lhl,building,Asian Civilisations Museum,Nind Home,SUPPORTED,False
+i2ab41bfa36,p91425e68c8,corrupted,SPC_08_003_F001,SPC_08_003_F001_Gemini-3.1-Pro_V1lhl,building,Asian Civilisations Museum,Nind Home,CONTRADICTED,False
+i34663a7f68,p2d047c18d5,original,SPC_02_073_F001,SPC_02_073_F001_Gemini-3.1-Pro_V1lhl,place,Southeast Asia,ancient archaeological zone of Bagan,SUPPORTED,False
+ia40aa7a24a,p2d047c18d5,corrupted,SPC_02_073_F001,SPC_02_073_F001_Gemini-3.1-Pro_V1lhl,place,Southeast Asia,ancient archaeological zone of Bagan,CONTRADICTED,False
+i26f2c5a7b4,p3b87cd3ef5,original,SPC_04_119_F001,SPC_04_119_F001_Gemini-3.1-Pro_V1lhl,year,1875,1925,SUPPORTED,False
+ie222798aa5,p3b87cd3ef5,corrupted,SPC_04_119_F001,SPC_04_119_F001_Gemini-3.1-Pro_V1lhl,year,1875,1925,CONTRADICTED,False
+ib34f9f7bb6,p60f2344aa2,original,SPC_02_117_F001,SPC_02_117_F001_Gemini-3-Pro_V1lhl,building,Raffles Place MRT station,Cathedral of the Good Shepherd,SUPPORTED,True
+ie796ef7133,p60f2344aa2,corrupted,SPC_02_117_F001,SPC_02_117_F001_Gemini-3-Pro_V1lhl,building,Raffles Place MRT station,Cathedral of the Good Shepherd,CONTRADICTED,True
+i59769f8f94,p54fc3c6e03,original,SPC_06_132_F001,SPC_06_132_F001_Gemini-3.1-Pro_V1lhl,place,Commercial Square,P. & O. Wharf,SUPPORTED,True
+id7c1120ac9,p54fc3c6e03,corrupted,SPC_06_132_F001,SPC_06_132_F001_Gemini-3.1-Pro_V1lhl,place,Commercial Square,P. & O. Wharf,CONTRADICTED,True
+i0e2f6474ef,pc0341b79de,original,SPC_05_185_F001,SPC_05_185_F001_Gemini-3.1-Pro_V1lhl,year,1906,1876,SUPPORTED,False
+ie8728c957b,pc0341b79de,corrupted,SPC_05_185_F001,SPC_05_185_F001_Gemini-3.1-Pro_V1lhl,year,1906,1876,CONTRADICTED,False
+ia49f4539e0,p73331be43d,original,SPC_06_005_F001,SPC_06_005_F001_Gemini-3-Pro_V1lhl,building,Raffles Chambers,Cathedral of the Good Shepherd,SUPPORTED,True
+ia3ce2b4e9c,p73331be43d,corrupted,SPC_06_005_F001,SPC_06_005_F001_Gemini-3-Pro_V1lhl,building,Raffles Chambers,Cathedral of the Good Shepherd,CONTRADICTED,True
+i07873adfa3,p05a391a2c0,original,SPC_06_069_F001,SPC_06_069_F001_Gemini-3.1-Pro_V1lhl,place,southern coast of Singapore,Yokohama,SUPPORTED,False
+i6f984b343d,p05a391a2c0,corrupted,SPC_06_069_F001,SPC_06_069_F001_Gemini-3.1-Pro_V1lhl,place,southern coast of Singapore,Yokohama,CONTRADICTED,False
+i047de0a052,pc52c935c15,original,SPC_05_006_F001,SPC_05_006_F001_Gemini-3.1-Pro_V1lhl,year,1899,1855,SUPPORTED,True
+i7c5a232741,pc52c935c15,corrupted,SPC_05_006_F001,SPC_05_006_F001_Gemini-3.1-Pro_V1lhl,year,1899,1855,CONTRADICTED,True
+i752ad19b2e,p8c324b49ed,original,SPC_05_148_F001,SPC_05_148_F001_Gemini-3.1-Pro_V1lhl,building,Singapore's first municipal power station,Pavilion of the French Congo,SUPPORTED,False
+icdc4c2c1f7,p8c324b49ed,corrupted,SPC_05_148_F001,SPC_05_148_F001_Gemini-3.1-Pro_V1lhl,building,Singapore's first municipal power station,Pavilion of the French Congo,CONTRADICTED,False
+i5a1e5ff9a0,p340e5df286,original,SPC_07_021_F001,SPC_07_021_F001_Gemini-3.1-Pro_V1lhl,place,Straits Settlements,Selangoon Road,SUPPORTED,False
+i474e85e325,p340e5df286,corrupted,SPC_07_021_F001,SPC_07_021_F001_Gemini-3.1-Pro_V1lhl,place,Straits Settlements,Selangoon Road,CONTRADICTED,False
+i32dc748e6b,p7400743dac,original,SPC_06_037_F001,SPC_06_037_F001_Gemini-3-Pro_V1lhl,year,1910,1936,SUPPORTED,False
+i261418b6ec,p7400743dac,corrupted,SPC_06_037_F001,SPC_06_037_F001_Gemini-3-Pro_V1lhl,year,1910,1936,CONTRADICTED,False
+idb2c5cc672,pa09b3cc14e,original,SPC_02_072_F001,SPC_02_072_F001_Gemini-3.1-Pro_V1lhl,building,Raffles Hotel's Main Dining Hall,Exchange,SUPPORTED,False
+ieaa86e7b2a,pa09b3cc14e,corrupted,SPC_02_072_F001,SPC_02_072_F001_Gemini-3.1-Pro_V1lhl,building,Raffles Hotel's Main Dining Hall,Exchange,CONTRADICTED,False
+ib489b625e5,p87784bf8c8,original,SPC_06_030_F001,SPC_06_030_F001_Gemini-3.1-Pro_V1lhl,place,Singapore River,Lashio,SUPPORTED,False
+ie185df33ba,p87784bf8c8,corrupted,SPC_06_030_F001,SPC_06_030_F001_Gemini-3.1-Pro_V1lhl,place,Singapore River,Lashio,CONTRADICTED,False
+i1a6199c17e,p1ab986c067,original,SPC_02_018_F001,SPC_02_018_F001_Gemini-3.1-Pro_V1lhl,year,1934,1993,SUPPORTED,False
+ifa4bbde994,p1ab986c067,corrupted,SPC_02_018_F001,SPC_02_018_F001_Gemini-3.1-Pro_V1lhl,year,1934,1993,CONTRADICTED,False
+i463683b40d,p888c8a930f,original,SPC_04_104_F001,SPC_04_104_F001_Gemini-3.1-Pro_V1lhl,building,Temple of the Sacred Tooth Relic,Main Building,SUPPORTED,False
+i6fd968dc60,p888c8a930f,corrupted,SPC_04_104_F001,SPC_04_104_F001_Gemini-3.1-Pro_V1lhl,building,Temple of the Sacred Tooth Relic,Main Building,CONTRADICTED,False
+i5810219603,p21e1d27bd4,original,SPC_07_152_F001,SPC_07_152_F001_Gemini-3.1-Pro_V1lhl,place,Keppel Harbour,Ann Siang Hill,SUPPORTED,False
+i2df34682b4,p21e1d27bd4,corrupted,SPC_07_152_F001,SPC_07_152_F001_Gemini-3.1-Pro_V1lhl,place,Keppel Harbour,Ann Siang Hill,CONTRADICTED,False
+i300d12860e,pbe1233f0d5,original,SPC_04_090_F001,SPC_04_090_F001_Gemini-3.1-Pro_V1lhl,year,1873,1910,SUPPORTED,False
+ied60e5b50e,pbe1233f0d5,corrupted,SPC_04_090_F001,SPC_04_090_F001_Gemini-3.1-Pro_V1lhl,year,1873,1910,CONTRADICTED,False
+ie4090afe3c,p26a364691b,original,SPC_06_097_F001,SPC_06_097_F001_Gemini-3.1-Pro_V1lhl,building,General Post Office (GPO),Tanglin Barracks,SUPPORTED,False
+i18f0a4952d,p26a364691b,corrupted,SPC_06_097_F001,SPC_06_097_F001_Gemini-3.1-Pro_V1lhl,building,General Post Office (GPO),Tanglin Barracks,CONTRADICTED,False
+id75fb4aa3c,p2390e09673,original,SPC_04_148_F001,SPC_04_148_F001_Gemini-3.1-Pro_V1lhl,place,Yemen,Qutb complex,SUPPORTED,False
+idf466c76c5,p2390e09673,corrupted,SPC_04_148_F001,SPC_04_148_F001_Gemini-3.1-Pro_V1lhl,place,Yemen,Qutb complex,CONTRADICTED,False
+i51680eaaca,p9eb9ad8e4e,original,SPC_05_122_F001,SPC_05_122_F001_Gemini-3.1-Pro_V1lhl,year,1886,1920,SUPPORTED,False
+i7fc3caab9c,p9eb9ad8e4e,corrupted,SPC_05_122_F001,SPC_05_122_F001_Gemini-3.1-Pro_V1lhl,year,1886,1920,CONTRADICTED,False
+i287270a26c,p12dd6d06da,original,SPC_02_100_F001,SPC_02_100_F001_Gemini-3.1-Pro_V1lhl,building,Victoria Theatre and Memorial Hall,Bukit Timah station,SUPPORTED,True
+ib5eff0c409,p12dd6d06da,corrupted,SPC_02_100_F001,SPC_02_100_F001_Gemini-3.1-Pro_V1lhl,building,Victoria Theatre and Memorial Hall,Bukit Timah station,CONTRADICTED,True
+ib5617a321a,p7c50770660,original,SPC_06_079_F001,SPC_06_079_F001_Gemini-3.1-Pro_V1lhl,place,Straits Settlements,England,SUPPORTED,False
+i26673b3127,p7c50770660,corrupted,SPC_06_079_F001,SPC_06_079_F001_Gemini-3.1-Pro_V1lhl,place,Straits Settlements,England,CONTRADICTED,False
+i9ab6e0813c,pbb49c52563,original,SPC_08_088_F001,SPC_08_088_F001_Gemini-3.1-Pro_V1lhl,year,1919,1875,SUPPORTED,False
+id9807cbb88,pbb49c52563,corrupted,SPC_08_088_F001,SPC_08_088_F001_Gemini-3.1-Pro_V1lhl,year,1919,1875,CONTRADICTED,False
+i96e9984bfa,p1858436b86,original,SPC_06_094_F001,SPC_06_094_F001_Gemini-3-Pro_V1lhl,building,Fullerton Hotel,Maxwell's House,SUPPORTED,True
+ic9e9240402,p1858436b86,corrupted,SPC_06_094_F001,SPC_06_094_F001_Gemini-3-Pro_V1lhl,building,Fullerton Hotel,Maxwell's House,CONTRADICTED,True
+id183ad14a3,pa7617012e4,original,SPC_07_049_F001,SPC_07_049_F001_Gemini-3-Pro_V1lhl,place,Glasgow,Cantonment Gardens,SUPPORTED,False
+i2cde334504,pa7617012e4,corrupted,SPC_07_049_F001,SPC_07_049_F001_Gemini-3-Pro_V1lhl,place,Glasgow,Cantonment Gardens,CONTRADICTED,False
+i3b8e9948c1,p4e1665f7a3,original,SPC_07_031_F001,SPC_07_031_F001_Gemini-3.1-Pro_V1lhl,year,1922,1971,SUPPORTED,False
+i847bcb7ac8,p4e1665f7a3,corrupted,SPC_07_031_F001,SPC_07_031_F001_Gemini-3.1-Pro_V1lhl,year,1922,1971,CONTRADICTED,False
+i8e40b39606,p5d2f5f7869,original,SPC_05_008_F001,SPC_05_008_F001_Gemini-3.1-Pro_V1lhl,building,Raffles Library and Museum,Sri Mariamman,SUPPORTED,False
+i5ce47c6579,p5d2f5f7869,corrupted,SPC_05_008_F001,SPC_05_008_F001_Gemini-3.1-Pro_V1lhl,building,Raffles Library and Museum,Sri Mariamman,CONTRADICTED,False
+i93322dce06,p09e5b04ae2,original,SPC_07_029_F001,SPC_07_029_F001_Gemini-3.1-Pro_V1lhl,place,Singapore River,"Hyderabad, Dn.",SUPPORTED,False
+i46b67222ec,p09e5b04ae2,corrupted,SPC_07_029_F001,SPC_07_029_F001_Gemini-3.1-Pro_V1lhl,place,Singapore River,"Hyderabad, Dn.",CONTRADICTED,False
+i8267e92242,p4f6989d91c,original,SPC_04_108_F001,SPC_04_108_F001_Gemini-3.1-Pro_V1lhl,year,1905,1866,SUPPORTED,False
+i1ae65c48d5,p4f6989d91c,corrupted,SPC_04_108_F001,SPC_04_108_F001_Gemini-3.1-Pro_V1lhl,year,1905,1866,CONTRADICTED,False
+iac4ee4f947,pafbc37888f,original,SPC_02_102_F001,SPC_02_102_F001_Gemini-3.1-Pro_V1lhl,building,Victoria Theatre and Memorial Hall,Wesley Church,SUPPORTED,True
+i4269f64608,pafbc37888f,corrupted,SPC_02_102_F001,SPC_02_102_F001_Gemini-3.1-Pro_V1lhl,building,Victoria Theatre and Memorial Hall,Wesley Church,CONTRADICTED,True
+ibd092c5177,p03abe6c9c2,original,SPC_04_067_F001,SPC_04_067_F001_Gemini-3.1-Pro_V1lhl,place,modern-day Sri Lanka,city of Bago,SUPPORTED,False
+i603eeb815b,p03abe6c9c2,corrupted,SPC_04_067_F001,SPC_04_067_F001_Gemini-3.1-Pro_V1lhl,place,modern-day Sri Lanka,city of Bago,CONTRADICTED,False
+ie5b5b49719,p4d70b41db8,original,SPC_03_001_F001,SPC_03_001_F001_Gemini-3-Pro_V1lhl,year,1880,1836,SUPPORTED,True
+i106696cbfa,p4d70b41db8,corrupted,SPC_03_001_F001,SPC_03_001_F001_Gemini-3-Pro_V1lhl,year,1880,1836,CONTRADICTED,True
+iec284da920,p6efe97976b,original,SPC_06_179_F001,SPC_06_179_F001_Gemini-3.1-Pro_V1lhl,building,Exchange Building,Shwedagon Pagoda,SUPPORTED,True
+i264a0fe0b8,p6efe97976b,corrupted,SPC_06_179_F001,SPC_06_179_F001_Gemini-3.1-Pro_V1lhl,building,Exchange Building,Shwedagon Pagoda,CONTRADICTED,True
+i839fc969b1,p7d92a0eb7d,original,SPC_02_093_F001,SPC_02_093_F001_Gemini-3.1-Pro_V1lhl,place,High Street,Sepoy Lines,SUPPORTED,True
+i44ac746b8f,p7d92a0eb7d,corrupted,SPC_02_093_F001,SPC_02_093_F001_Gemini-3.1-Pro_V1lhl,place,High Street,Sepoy Lines,CONTRADICTED,True
+i65d4af05d1,padfdd5e7a3,original,SPC_06_141_F001,SPC_06_141_F001_Gemini-3.1-Pro_V1lhl,year,1887,1847,SUPPORTED,False
+ib7fe8ae69b,padfdd5e7a3,corrupted,SPC_06_141_F001,SPC_06_141_F001_Gemini-3.1-Pro_V1lhl,year,1887,1847,CONTRADICTED,False
+i326728a323,p031e222608,original,SPC_08_072_F001,SPC_08_072_F001_Gemini-3-Pro_V1lhl,building,Anderson Bridge,Fort Canning flagstaff and time ball,SUPPORTED,False
+i798ff06fcc,p031e222608,corrupted,SPC_08_072_F001,SPC_08_072_F001_Gemini-3-Pro_V1lhl,building,Anderson Bridge,Fort Canning flagstaff and time ball,CONTRADICTED,False
+iaa82c14630,p057b2fc762,original,SPC_08_097_F001,SPC_08_097_F001_Gemini-3.1-Pro_V1lhl,place,Esplanade/Padang,"Salem, Massachusetts",SUPPORTED,False
+ieea338d63a,p057b2fc762,corrupted,SPC_08_097_F001,SPC_08_097_F001_Gemini-3.1-Pro_V1lhl,place,Esplanade/Padang,"Salem, Massachusetts",CONTRADICTED,False
+i305b22d74b,p0faa16eec0,original,SPC_02_070_F001,SPC_02_070_F001_Gemini-3.1-Pro_V1lhl,year,1899,1844,SUPPORTED,False
+i8d27142dbe,p0faa16eec0,corrupted,SPC_02_070_F001,SPC_02_070_F001_Gemini-3.1-Pro_V1lhl,year,1899,1844,CONTRADICTED,False
+ic54aa26701,p98d74d1ee1,original,SPC_07_148_F001,SPC_07_148_F001_Gemini-3.1-Pro_V1lhl,building,South British Insurance Building,Outram Road General Hospital,SUPPORTED,False
+id17b861b90,p98d74d1ee1,corrupted,SPC_07_148_F001,SPC_07_148_F001_Gemini-3.1-Pro_V1lhl,building,South British Insurance Building,Outram Road General Hospital,CONTRADICTED,False
+if3cdb02f69,p73451f05c7,original,SPC_05_011_F001,SPC_05_011_F001_Gemini-3.1-Pro_V1lhl,place,Marina Bay,Bras Basa Road,SUPPORTED,False
+ibc9f58b182,p73451f05c7,corrupted,SPC_05_011_F001,SPC_05_011_F001_Gemini-3.1-Pro_V1lhl,place,Marina Bay,Bras Basa Road,CONTRADICTED,False
+i34f4f913df,p3de1697eb8,original,SPC_08_074_F001,SPC_08_074_F001_Gemini-3.1-Pro_V1lhl,year,1909,1863,SUPPORTED,False
+ibe58044ee5,p3de1697eb8,corrupted,SPC_08_074_F001,SPC_08_074_F001_Gemini-3.1-Pro_V1lhl,year,1909,1863,CONTRADICTED,False
+i3d17ea2a38,p0aa54da16c,original,SPC_05_162_F001,SPC_05_162_F001_Gemini-3.1-Pro_V1lhl,building,"""Gayland"" (Geylang) Bridge",Union Jack Club,SUPPORTED,False
+i3cb66add70,p0aa54da16c,corrupted,SPC_05_162_F001,SPC_05_162_F001_Gemini-3.1-Pro_V1lhl,building,"""Gayland"" (Geylang) Bridge",Union Jack Club,CONTRADICTED,False
+i97e34602e1,pa05756afde,original,SPC_06_033_F001,SPC_06_033_F001_Gemini-3-Pro_V1lhl,place,Glasgow,Geylang Serai,SUPPORTED,False
+ic5471975d9,pa05756afde,corrupted,SPC_06_033_F001,SPC_06_033_F001_Gemini-3-Pro_V1lhl,place,Glasgow,Geylang Serai,CONTRADICTED,False
+if12f26d6a6,pcb97e42ede,original,SPC_06_036_F001,SPC_06_036_F001_Gemini-3-Pro_V1lhl,year,1910,1877,SUPPORTED,False
+i5b58522e70,pcb97e42ede,corrupted,SPC_06_036_F001,SPC_06_036_F001_Gemini-3-Pro_V1lhl,year,1910,1877,CONTRADICTED,False
+i6acad50a64,p140941c144,original,SPC_07_021_F001,SPC_07_021_F001_Gemini-3.1-Pro_V1lhl,building,Elgin Bridge,Afzalgunj Bridge,SUPPORTED,False
+i3b7d8fb4ef,p140941c144,corrupted,SPC_07_021_F001,SPC_07_021_F001_Gemini-3.1-Pro_V1lhl,building,Elgin Bridge,Afzalgunj Bridge,CONTRADICTED,False
+i8704775de3,p10a3a6d267,original,SPC_02_099_F001,SPC_02_099_F001_Gemini-3.1-Pro_V1lhl,place,St Andrew's Road,Beach Road,SUPPORTED,False
+i46f074b33e,p10a3a6d267,corrupted,SPC_02_099_F001,SPC_02_099_F001_Gemini-3.1-Pro_V1lhl,place,St Andrew's Road,Beach Road,CONTRADICTED,False
+ied0ae01940,p1c4c7d655f,original,SPC_04_045_F001,SPC_04_045_F001_Gemini-3.1-Pro_V1lhl,year,1906,1932,SUPPORTED,False
+iae7557d4ea,p1c4c7d655f,corrupted,SPC_04_045_F001,SPC_04_045_F001_Gemini-3.1-Pro_V1lhl,year,1906,1932,CONTRADICTED,False
+i56866e99ff,pc11bf0185b,original,SPC_02_014_F001,SPC_02_014_F001_Gemini-3.1-Pro_V1lhl,building,Empress Place Building,old Town Hall,SUPPORTED,False
+id02519f0e9,pc11bf0185b,corrupted,SPC_02_014_F001,SPC_02_014_F001_Gemini-3.1-Pro_V1lhl,building,Empress Place Building,old Town Hall,CONTRADICTED,False
+i393c667c16,p28a2c3bb4f,original,SPC_06_021_F001,SPC_06_021_F001_Gemini-3-Pro_V1lhl,place,Commercial Square,Observatory Hill,SUPPORTED,True
+i2eae2b09ae,p28a2c3bb4f,corrupted,SPC_06_021_F001,SPC_06_021_F001_Gemini-3-Pro_V1lhl,place,Commercial Square,Observatory Hill,CONTRADICTED,True
+i01747efc5b,pc8b7c9172e,original,SPC_06_026_F001,SPC_06_026_F001_Gemini-3.1-Pro_V1lhl,year,1880,1855,SUPPORTED,False
+ie8f351816b,pc8b7c9172e,corrupted,SPC_06_026_F001,SPC_06_026_F001_Gemini-3.1-Pro_V1lhl,year,1880,1855,CONTRADICTED,False
+ic825199535,p4dc43c9a96,original,SPC_03_057_F001,SPC_03_057_F001_Gemini-3.1-Pro_V1lhl,building,Dalhousie Obelisk,Sea View Hotel,SUPPORTED,True
+i9253bfd584,p4dc43c9a96,corrupted,SPC_03_057_F001,SPC_03_057_F001_Gemini-3.1-Pro_V1lhl,building,Dalhousie Obelisk,Sea View Hotel,CONTRADICTED,True
+i07c327e572,p9aac36a88d,original,SPC_05_038_F001,SPC_05_038_F001_Gemini-3.1-Pro_V1lhl,place,Southern Islands,Marina Bay,SUPPORTED,False
+i8cecee6f15,p9aac36a88d,corrupted,SPC_05_038_F001,SPC_05_038_F001_Gemini-3.1-Pro_V1lhl,place,Southern Islands,Marina Bay,CONTRADICTED,False
+i201499518a,p737483c2f4,original,SPC_03_060_F001,SPC_03_060_F001_Gemini-3.1-Pro_V1lhl,year,1910,1872,SUPPORTED,False
+i1247fedc99,p737483c2f4,corrupted,SPC_03_060_F001,SPC_03_060_F001_Gemini-3.1-Pro_V1lhl,year,1910,1872,CONTRADICTED,False
+ie611fd623b,p17632d043f,original,SPC_07_164_F001,SPC_07_164_F001_Gemini-3.1-Pro_V1lhl,building,Pavilion of the French Congo,Jalan Besar Slaughter House,SUPPORTED,True
+i5d5a4dfe2d,p17632d043f,corrupted,SPC_07_164_F001,SPC_07_164_F001_Gemini-3.1-Pro_V1lhl,building,Pavilion of the French Congo,Jalan Besar Slaughter House,CONTRADICTED,True
+i1e57a9de46,p1576daa955,original,SPC_07_064_F001,SPC_07_064_F001_Gemini-3.1-Pro_V1lhl,place,Straits Settlements,Marina Coastal Expressway,SUPPORTED,False
+i197f703af3,p1576daa955,corrupted,SPC_07_064_F001,SPC_07_064_F001_Gemini-3.1-Pro_V1lhl,place,Straits Settlements,Marina Coastal Expressway,CONTRADICTED,False
+i2ad8d75435,p39e3093911,original,SPC_04_120_F001,SPC_04_120_F001_Gemini-3.1-Pro_V1lhl,year,1998,1943,SUPPORTED,False
+i2127315b6a,p39e3093911,corrupted,SPC_04_120_F001,SPC_04_120_F001_Gemini-3.1-Pro_V1lhl,year,1998,1943,CONTRADICTED,False
+i6fadd57f3a,p3881a21482,original,SPC_03_015_F001,SPC_03_015_F001_Gemini-3.1-Pro_V1lhl,building,Dalhousie Obelisk,Oliphant Street Jetty,SUPPORTED,False
+i1eb9bda30a,p3881a21482,corrupted,SPC_03_015_F001,SPC_03_015_F001_Gemini-3.1-Pro_V1lhl,building,Dalhousie Obelisk,Oliphant Street Jetty,CONTRADICTED,False
+ib70c34b0e3,p652c1f0df1,original,SPC_04_087_F001,SPC_04_087_F001_Gemini-3.1-Pro_V1lhl,place,"Colombo, Sri Lanka",Galle Face,SUPPORTED,False
+idc8ad4eced,p652c1f0df1,corrupted,SPC_04_087_F001,SPC_04_087_F001_Gemini-3.1-Pro_V1lhl,place,"Colombo, Sri Lanka",Galle Face,CONTRADICTED,False
+ieea6924bde,pd64e0bedb9,original,SPC_02_137_F001,SPC_02_137_F001_Gemini-3.1-Pro_V1lhl,year,1922,1960,SUPPORTED,False
+ie1b56ef622,pd64e0bedb9,corrupted,SPC_02_137_F001,SPC_02_137_F001_Gemini-3.1-Pro_V1lhl,year,1922,1960,CONTRADICTED,False
+id63d848802,p1c71ae778c,original,SPC_08_017_F001,SPC_08_017_F001_Gemini-3.1-Pro_V1lhl,building,Maxwell's House,Telegram Office,SUPPORTED,True
+iacc77d36c3,p1c71ae778c,corrupted,SPC_08_017_F001,SPC_08_017_F001_Gemini-3.1-Pro_V1lhl,building,Maxwell's House,Telegram Office,CONTRADICTED,True
+i5e408fdaf4,p599525f66e,original,SPC_04_081_F001,SPC_04_081_F001_Gemini-3.1-Pro_V1lhl,place,British crown colony of Ceylon,Yokohama’s Main Street,SUPPORTED,False
+i7ca0efe7c4,p599525f66e,corrupted,SPC_04_081_F001,SPC_04_081_F001_Gemini-3.1-Pro_V1lhl,place,British crown colony of Ceylon,Yokohama’s Main Street,CONTRADICTED,False
+i26afc3bbec,p87e350fce7,original,SPC_04_126_F001,SPC_04_126_F001_Gemini-3.1-Pro_V1lhl,year,1922,1883,SUPPORTED,False
+i63109819de,p87e350fce7,corrupted,SPC_04_126_F001,SPC_04_126_F001_Gemini-3.1-Pro_V1lhl,year,1922,1883,CONTRADICTED,False
+idd7527d628,pe4ec6d59ab,original,SPC_05_100_F001,SPC_05_100_F001_Gemini-3.1-Pro_V1lhl,building,Victoria Theatre and Memorial Hall,Stamford House,SUPPORTED,True
+i19fc961b90,pe4ec6d59ab,corrupted,SPC_05_100_F001,SPC_05_100_F001_Gemini-3.1-Pro_V1lhl,building,Victoria Theatre and Memorial Hall,Stamford House,CONTRADICTED,True
+i9ec49c09ee,p6671c883b5,original,SPC_08_017_F001,SPC_08_017_F001_Gemini-3.1-Pro_V1lhl,place,Singapore River,Borneo Wharf,SUPPORTED,False
+i1c0f4ed48b,p6671c883b5,corrupted,SPC_08_017_F001,SPC_08_017_F001_Gemini-3.1-Pro_V1lhl,place,Singapore River,Borneo Wharf,CONTRADICTED,False
+i80c74f10cd,pfd7de4624d,original,SPC_05_047_F001,SPC_05_047_F001_Gemini-3.1-Pro_V1lhl,year,1906,1854,SUPPORTED,True
+ic2cb3885d5,pfd7de4624d,corrupted,SPC_05_047_F001,SPC_05_047_F001_Gemini-3.1-Pro_V1lhl,year,1906,1854,CONTRADICTED,True
+ie8b64e740e,p1d3b166332,original,SPC_02_084_F001,SPC_02_084_F001_Gemini-3.1-Pro_V1lhl,building,Victoria Theatre and Memorial Hall,Hongkong and Shanghai Banking Corporation building,SUPPORTED,True
+iedf0cb43ca,p1d3b166332,corrupted,SPC_02_084_F001,SPC_02_084_F001_Gemini-3.1-Pro_V1lhl,building,Victoria Theatre and Memorial Hall,Hongkong and Shanghai Banking Corporation building,CONTRADICTED,True
+i53e72b6d19,p92a4407789,original,SPC_03_018_F001,SPC_03_018_F001_Gemini-3.1-Pro_V1lhl,place,civic district,Bras Basa Road,SUPPORTED,False
+ia3e07d6b8d,p92a4407789,corrupted,SPC_03_018_F001,SPC_03_018_F001_Gemini-3.1-Pro_V1lhl,place,civic district,Bras Basa Road,CONTRADICTED,False
+i2b3257f484,p12eaee7b54,original,SPC_06_139_F001,SPC_06_139_F001_Gemini-3.1-Pro_V1lhl,year,1926,1901,SUPPORTED,False
+ie31ee58d18,p12eaee7b54,corrupted,SPC_06_139_F001,SPC_06_139_F001_Gemini-3.1-Pro_V1lhl,year,1926,1901,CONTRADICTED,False
+if5ae66791e,p89e654255f,original,SPC_06_052_F001,SPC_06_052_F001_Gemini-3.1-Pro_V1lhl,building,Cavenagh Bridge,Shrine of Gaudamas Tooth,SUPPORTED,False
+i99d12842d0,p89e654255f,corrupted,SPC_06_052_F001,SPC_06_052_F001_Gemini-3.1-Pro_V1lhl,building,Cavenagh Bridge,Shrine of Gaudamas Tooth,CONTRADICTED,False
+i80f98c8a00,pe76d0d7e8b,original,SPC_07_027_F001,SPC_07_027_F001_Gemini-3.1-Pro_V1lhl,place,South Bridge Road,Pulau Tikus district,SUPPORTED,False
+i4f6e2ab50d,pe76d0d7e8b,corrupted,SPC_07_027_F001,SPC_07_027_F001_Gemini-3.1-Pro_V1lhl,place,South Bridge Road,Pulau Tikus district,CONTRADICTED,False
+i0e5cab27ed,p3cfe3d899a,original,SPC_07_003_F001,SPC_07_003_F001_Gemini-3.1-Pro_V1lhl,year,1897,1844,SUPPORTED,False
+i90fdc4a574,p3cfe3d899a,corrupted,SPC_07_003_F001,SPC_07_003_F001_Gemini-3.1-Pro_V1lhl,year,1897,1844,CONTRADICTED,False
+idc1961e9f4,p0a65842711,original,SPC_05_049_F001,SPC_05_049_F001_Gemini-3.1-Pro_V1lhl,building,Raffles Hotel,St. Andrew's,SUPPORTED,False
+i3cf83922fe,p0a65842711,corrupted,SPC_05_049_F001,SPC_05_049_F001_Gemini-3.1-Pro_V1lhl,building,Raffles Hotel,St. Andrew's,CONTRADICTED,False
+i86f7553a69,pe0ff164025,original,SPC_02_020_F001,SPC_02_020_F001_Gemini-3.1-Pro_V1lhl,place,Raffles Place,England,SUPPORTED,False
+i515ee2e300,pe0ff164025,corrupted,SPC_02_020_F001,SPC_02_020_F001_Gemini-3.1-Pro_V1lhl,place,Raffles Place,England,CONTRADICTED,False
+i7d77c03ecf,p89871f2512,original,SPC_03_037_F001,SPC_03_037_F001_Gemini-3.1-Pro_V1lhl,year,1933,1876,SUPPORTED,False
+i31b2fe313f,p89871f2512,corrupted,SPC_03_037_F001,SPC_03_037_F001_Gemini-3.1-Pro_V1lhl,year,1933,1876,CONTRADICTED,False
+id387e8c25a,pbe8e3052c3,original,SPC_07_094_F001,SPC_07_094_F001_Gemini-3.1-Pro_V1lhl,building,Police Courts,Sri Mariamman Temple,SUPPORTED,False
+i82840a00ae,pbe8e3052c3,corrupted,SPC_07_094_F001,SPC_07_094_F001_Gemini-3.1-Pro_V1lhl,building,Police Courts,Sri Mariamman Temple,CONTRADICTED,False
+i7b86aeec43,p4ff1fa872a,original,SPC_04_091_F001,SPC_04_091_F001_Gemini-3.1-Pro_V1lhl,place,Sri Lanka,Arabian Peninsula,SUPPORTED,False
+i0961804ac1,p4ff1fa872a,corrupted,SPC_04_091_F001,SPC_04_091_F001_Gemini-3.1-Pro_V1lhl,place,Sri Lanka,Arabian Peninsula,CONTRADICTED,False
+i69aef3e83f,pbd4f69502c,original,SPC_08_100_F001,SPC_08_100_F001_Gemini-3.1-Pro_V1lhl,year,1827,1779,SUPPORTED,False
+i2677c605d1,pbd4f69502c,corrupted,SPC_08_100_F001,SPC_08_100_F001_Gemini-3.1-Pro_V1lhl,year,1827,1779,CONTRADICTED,False
+i0fc4bdf492,p7dcc38f609,original,SPC_06_022_F001,SPC_06_022_F001_Gemini-3.1-Pro_V1lhl,building,Outram Prison,Coleman Bridge,SUPPORTED,False
+i5a69983902,p7dcc38f609,corrupted,SPC_06_022_F001,SPC_06_022_F001_Gemini-3.1-Pro_V1lhl,building,Outram Prison,Coleman Bridge,CONTRADICTED,False
+i163fe909d5,p0b315ac79b,original,SPC_02_078_F001,SPC_02_078_F001_Gemini-3.1-Pro_V1lhl,place,Fort Canning Hill,Sepoy Lines,SUPPORTED,False
+i89c382e6a7,p0b315ac79b,corrupted,SPC_02_078_F001,SPC_02_078_F001_Gemini-3.1-Pro_V1lhl,place,Fort Canning Hill,Sepoy Lines,CONTRADICTED,False
+i7a9c23d802,p6971a85971,original,SPC_07_034_F001,SPC_07_034_F001_Gemini-3.1-Pro_V1lhl,year,1900,1852,SUPPORTED,False
+iedeb9d9c06,p6971a85971,corrupted,SPC_07_034_F001,SPC_07_034_F001_Gemini-3.1-Pro_V1lhl,year,1900,1852,CONTRADICTED,False
+i8a9d52dd3a,pe93bd95392,original,SPC_02_108_F001,SPC_02_108_F001_Gemini-3.1-Pro_V1lhl,building,Jalan Besar Slaughter House,Kallang Gasworks,SUPPORTED,False
+i63fa89f923,pe93bd95392,corrupted,SPC_02_108_F001,SPC_02_108_F001_Gemini-3.1-Pro_V1lhl,building,Jalan Besar Slaughter House,Kallang Gasworks,CONTRADICTED,False
+i36c618e50b,pe6176cdeb5,original,SPC_06_120_F001,SPC_06_120_F001_Gemini-3.1-Pro_V1lhl,place,Southeast Asia,Bras Basa Road,SUPPORTED,True
+i64d0e6204d,pe6176cdeb5,corrupted,SPC_06_120_F001,SPC_06_120_F001_Gemini-3.1-Pro_V1lhl,place,Southeast Asia,Bras Basa Road,CONTRADICTED,True
+i18cdb28bb8,pf552549e2a,original,SPC_03_004_F001,SPC_03_004_F001_Gemini-3-Pro_V1lhl,year,1925,1892,SUPPORTED,True
+i92ff606265,pf552549e2a,corrupted,SPC_03_004_F001,SPC_03_004_F001_Gemini-3-Pro_V1lhl,year,1925,1892,CONTRADICTED,True
+i7642db2a82,p729bb8044a,original,SPC_07_017_F001,SPC_07_017_F001_Gemini-3.1-Pro_V1lhl,building,Asian Civilisations Museum,Timber Pier,SUPPORTED,False
+i7e23fc86ef,p729bb8044a,corrupted,SPC_07_017_F001,SPC_07_017_F001_Gemini-3.1-Pro_V1lhl,building,Asian Civilisations Museum,Timber Pier,CONTRADICTED,False
+if5cdc316db,p73ae9f70a3,original,SPC_07_132_F001,SPC_07_132_F001_Gemini-3-Pro_V1lhl,place,Battery Road,Lahore,SUPPORTED,False
+ib6f3af7ea0,p73ae9f70a3,corrupted,SPC_07_132_F001,SPC_07_132_F001_Gemini-3-Pro_V1lhl,place,Battery Road,Lahore,CONTRADICTED,False
+iac7847d29c,pf8e849b87d,original,SPC_07_193_F001,SPC_07_193_F001_Gemini-3.1-Pro_V1lhl,year,1912,1946,SUPPORTED,False
+i2e56834a99,pf8e849b87d,corrupted,SPC_07_193_F001,SPC_07_193_F001_Gemini-3.1-Pro_V1lhl,year,1912,1946,CONTRADICTED,False
+i26a1b4a8c6,p4b97363180,original,SPC_05_188_F001,SPC_05_188_F001_Gemini-3.1-Pro_V1lhl,building,HSBC building,Union Building,SUPPORTED,True
+icf94ff45b9,p4b97363180,corrupted,SPC_05_188_F001,SPC_05_188_F001_Gemini-3.1-Pro_V1lhl,building,HSBC building,Union Building,CONTRADICTED,True
+i899e06b1e8,p963ac2927c,original,SPC_04_035_F001,SPC_04_035_F001_Gemini-3.1-Pro_V1lhl,place,"Yangon, Myanmar","Colombo, Sri Lanka",SUPPORTED,False
+i9dafa9cbfa,p963ac2927c,corrupted,SPC_04_035_F001,SPC_04_035_F001_Gemini-3.1-Pro_V1lhl,place,"Yangon, Myanmar","Colombo, Sri Lanka",CONTRADICTED,False
+i2a20fa66f4,p0068684372,original,SPC_08_083_F001,SPC_08_083_F001_Gemini-3.1-Pro_V1lhl,year,1904,1877,SUPPORTED,False
+i4c1d31e72f,p0068684372,corrupted,SPC_08_083_F001,SPC_08_083_F001_Gemini-3.1-Pro_V1lhl,year,1904,1877,CONTRADICTED,False
+i37075aea8f,p9f56f3f4ad,original,SPC_07_155_F001,SPC_07_155_F001_Gemini-3.1-Pro_V1lhl,building,Jamae Mosque,OCEAN BUILDING,SUPPORTED,False
+if956269b69,p9f56f3f4ad,corrupted,SPC_07_155_F001,SPC_07_155_F001_Gemini-3.1-Pro_V1lhl,building,Jamae Mosque,OCEAN BUILDING,CONTRADICTED,False
+icc0e327589,pea5e6d9f7c,original,SPC_05_171_F001,SPC_05_171_F001_Gemini-3.1-Pro_V1lhl,place,Inner Roads,Myanmar (Burma),SUPPORTED,False
+i0ccdc90655,pea5e6d9f7c,corrupted,SPC_05_171_F001,SPC_05_171_F001_Gemini-3.1-Pro_V1lhl,place,Inner Roads,Myanmar (Burma),CONTRADICTED,False
+id34b0bfb17,p88ff06e0d4,original,SPC_08_115_F001,SPC_08_115_F001_Gemini-3.1-Pro_V1lhl,year,1909,1857,SUPPORTED,False
+i47da003630,p88ff06e0d4,corrupted,SPC_08_115_F001,SPC_08_115_F001_Gemini-3.1-Pro_V1lhl,year,1909,1857,CONTRADICTED,False
+ie210b67ce1,p7ec8040b4f,original,SPC_05_034_F001,SPC_05_034_F001_Gemini-3.1-Pro_V1lhl,building,Victoria Memorial Hall Clock Tower,Little Ben,SUPPORTED,True
+ic2d3e43f6c,p7ec8040b4f,corrupted,SPC_05_034_F001,SPC_05_034_F001_Gemini-3.1-Pro_V1lhl,building,Victoria Memorial Hall Clock Tower,Little Ben,CONTRADICTED,True
+iec2f92924b,ped4c25c5ec,original,SPC_04_040_F001,SPC_04_040_F001_Gemini-3.1-Pro_V1lhl,place,Southeast Asia,Naini Lake,SUPPORTED,False
+ib4307892d7,ped4c25c5ec,corrupted,SPC_04_040_F001,SPC_04_040_F001_Gemini-3.1-Pro_V1lhl,place,Southeast Asia,Naini Lake,CONTRADICTED,False
+i2a9da24cd6,p23618e234b,original,SPC_07_132_F001,SPC_07_132_F001_Gemini-3-Pro_V1lhl,year,1869,1925,SUPPORTED,False
+i39f0520507,p23618e234b,corrupted,SPC_07_132_F001,SPC_07_132_F001_Gemini-3-Pro_V1lhl,year,1869,1925,CONTRADICTED,False
+i4f23fb1dd5,p79781a99b3,original,SPC_07_147_F001,SPC_07_147_F001_Gemini-3.1-Pro_V1lhl,building,modern Esplanade complex,Royal Summer House,SUPPORTED,False
+i7683c1c6b5,p79781a99b3,corrupted,SPC_07_147_F001,SPC_07_147_F001_Gemini-3.1-Pro_V1lhl,building,modern Esplanade complex,Royal Summer House,CONTRADICTED,False
+i4af2a6da4e,p4de7613a8b,original,SPC_05_132_F001,SPC_05_132_F001_Gemini-3.1-Pro_V1lhl,place,Tanjong Pagar,Fullerton Road,SUPPORTED,False
+ie6ae5104e4,p4de7613a8b,corrupted,SPC_05_132_F001,SPC_05_132_F001_Gemini-3.1-Pro_V1lhl,place,Tanjong Pagar,Fullerton Road,CONTRADICTED,False
+i2c16ec0c32,p26e2e5a0a1,original,SPC_07_160_F001,SPC_07_160_F001_Gemini-3.1-Pro_V1lhl,year,1880,1931,SUPPORTED,True
+ia9b4e81d50,p26e2e5a0a1,corrupted,SPC_07_160_F001,SPC_07_160_F001_Gemini-3.1-Pro_V1lhl,year,1880,1931,CONTRADICTED,True
+i80847f927c,pd257c53227,original,SPC_03_022_F001,SPC_03_022_F001_Gemini-3.1-Pro_V1lhl,building,Johnston's Pier,Telok Ayer Market,SUPPORTED,True
+ib17b1f0460,pd257c53227,corrupted,SPC_03_022_F001,SPC_03_022_F001_Gemini-3.1-Pro_V1lhl,building,Johnston's Pier,Telok Ayer Market,CONTRADICTED,True
+i51170c09fe,p5f553d3733,original,SPC_02_131_F001,SPC_02_131_F001_Gemini-3.1-Pro_V1lhl,place,Government Hill,Bogambara Lake,SUPPORTED,False
+id51007ed48,p5f553d3733,corrupted,SPC_02_131_F001,SPC_02_131_F001_Gemini-3.1-Pro_V1lhl,place,Government Hill,Bogambara Lake,CONTRADICTED,False
+ib892e44e3b,p69bdb685ed,original,SPC_04_056_F001,SPC_04_056_F001_Gemini-3.1-Pro_V1lhl,year,1906,1871,SUPPORTED,True
+i0e3a173dce,p69bdb685ed,corrupted,SPC_04_056_F001,SPC_04_056_F001_Gemini-3.1-Pro_V1lhl,year,1906,1871,CONTRADICTED,True
+i48a915f633,p4b371a17e9,original,SPC_07_015_F001,SPC_07_015_F001_Gemini-3.1-Pro_V1lhl,building,St: Andrew's Cathedral,Sri Mariamman,SUPPORTED,False
+i5a3cd264c6,p4b371a17e9,corrupted,SPC_07_015_F001,SPC_07_015_F001_Gemini-3.1-Pro_V1lhl,building,St: Andrew's Cathedral,Sri Mariamman,CONTRADICTED,False
+i94ccc9cef8,p5145521943,original,SPC_08_005_F001,SPC_08_005_F001_Gemini-3.1-Pro_V1lhl,place,British Empire,Dresden,SUPPORTED,False
+if6d272abfd,p5145521943,corrupted,SPC_08_005_F001,SPC_08_005_F001_Gemini-3.1-Pro_V1lhl,place,British Empire,Dresden,CONTRADICTED,False
+i5665a29faf,pfc81d21252,original,SPC_08_080_F001,SPC_08_080_F001_Gemini-3.1-Pro_V1lhl,year,1859,1897,SUPPORTED,False
+i0679bbcac3,pfc81d21252,corrupted,SPC_08_080_F001,SPC_08_080_F001_Gemini-3.1-Pro_V1lhl,year,1859,1897,CONTRADICTED,False
+i7ac5407a4d,p10fb01c3db,original,SPC_03_016_F001,SPC_03_016_F001_Gemini-3-Pro_V1lhl,building,Fullerton Hotel,Johnston's Pier,SUPPORTED,False
+ice53160682,p10fb01c3db,corrupted,SPC_03_016_F001,SPC_03_016_F001_Gemini-3-Pro_V1lhl,building,Fullerton Hotel,Johnston's Pier,CONTRADICTED,False
+iddaf8a3c88,p685ccb021e,original,SPC_08_008_F001,SPC_08_008_F001_Gemini-3.1-Pro_V1lhl,place,Civic District,Ile de Ceylan,SUPPORTED,False
+i30fe043f11,p685ccb021e,corrupted,SPC_08_008_F001,SPC_08_008_F001_Gemini-3.1-Pro_V1lhl,place,Civic District,Ile de Ceylan,CONTRADICTED,False
+ia645839c1d,p80c872b41d,original,SPC_02_105_F001,SPC_02_105_F001_Gemini-3.1-Pro_V1lhl,year,1919,1892,SUPPORTED,True
+i65f145e01c,p80c872b41d,corrupted,SPC_02_105_F001,SPC_02_105_F001_Gemini-3.1-Pro_V1lhl,year,1919,1892,CONTRADICTED,True
+i866bce3982,pf768993f64,original,SPC_03_011_F001,SPC_03_011_F001_Gemini-3.1-Pro_V1lhl,building,General Post Office,Fairfield Girls' School,SUPPORTED,True
+i14b8da5c80,pf768993f64,corrupted,SPC_03_011_F001,SPC_03_011_F001_Gemini-3.1-Pro_V1lhl,building,General Post Office,Fairfield Girls' School,CONTRADICTED,True
+ic206764c36,p5e6ccd4590,original,SPC_04_110_F001,SPC_04_110_F001_Gemini-3.1-Pro_V1lhl,place,Sri Lanka,Rechor Road,SUPPORTED,False
+i7a82f56252,p5e6ccd4590,corrupted,SPC_04_110_F001,SPC_04_110_F001_Gemini-3.1-Pro_V1lhl,place,Sri Lanka,Rechor Road,CONTRADICTED,False
+i84b0acd3bd,pc07a8852b2,original,SPC_04_144_F001,SPC_04_144_F001_Gemini-3.1-Pro_V1lhl,year,1900,1856,SUPPORTED,False
+i022c9fd4fe,pc07a8852b2,corrupted,SPC_04_144_F001,SPC_04_144_F001_Gemini-3.1-Pro_V1lhl,year,1900,1856,CONTRADICTED,False
+i87cdb373d0,p50bb03397a,original,SPC_07_074_F001,SPC_07_074_F001_Gemini-3.1-Pro_V1lhl,building,Istana,Goodwood Park Hotel,SUPPORTED,False
+iea28a3f960,p50bb03397a,corrupted,SPC_07_074_F001,SPC_07_074_F001_Gemini-3.1-Pro_V1lhl,building,Istana,Goodwood Park Hotel,CONTRADICTED,False
+ie3949e4c16,p75fb2cc87f,original,SPC_05_045_F001,SPC_05_045_F001_Gemini-3.1-Pro_V1lhl,place,"Tamil Nadu, India","Galle Road, Colpetty",SUPPORTED,False
+id13105b5df,p75fb2cc87f,corrupted,SPC_05_045_F001,SPC_05_045_F001_Gemini-3.1-Pro_V1lhl,place,"Tamil Nadu, India","Galle Road, Colpetty",CONTRADICTED,False
+i15f1a99d9e,p534f7ef4a9,original,SPC_06_001_F001,SPC_06_001_F001_Gemini-3.1-Pro_V1lhl,year,1899,1950,SUPPORTED,False
+i397984c479,p534f7ef4a9,corrupted,SPC_06_001_F001,SPC_06_001_F001_Gemini-3.1-Pro_V1lhl,year,1899,1950,CONTRADICTED,False
+i209767d1eb,p5788993e70,original,SPC_08_035_F001,SPC_08_035_F001_Gemini-3.1-Pro_V1lhl,building,Whiteaway Laidlaw department store,Main Building of Raffles Hotel,SUPPORTED,False
+i04e616e176,p5788993e70,corrupted,SPC_08_035_F001,SPC_08_035_F001_Gemini-3.1-Pro_V1lhl,building,Whiteaway Laidlaw department store,Main Building of Raffles Hotel,CONTRADICTED,False
+ic1f363c5c4,p4f54974ab1,original,SPC_08_018_F001,SPC_08_018_F001_Gemini-3.1-Pro_V1lhl,place,Padang (Esplanade),Middle Road area,SUPPORTED,True
+iaeabf055c9,p4f54974ab1,corrupted,SPC_08_018_F001,SPC_08_018_F001_Gemini-3.1-Pro_V1lhl,place,Padang (Esplanade),Middle Road area,CONTRADICTED,True
+ib4110e1801,pc8c88daa16,original,SPC_07_101_F001,SPC_07_101_F001_Gemini-3.1-Pro_V1lhl,year,1887,1924,SUPPORTED,False
+i753355daa7,pc8c88daa16,corrupted,SPC_07_101_F001,SPC_07_101_F001_Gemini-3.1-Pro_V1lhl,year,1887,1924,CONTRADICTED,False
+ib7adcebdcf,pea618a9a4d,original,SPC_03_007_F001,SPC_03_007_F001_Gemini-3-Pro_V1lhl,building,Fullerton Building,Main Building,SUPPORTED,True
+idbe2f87ab3,pea618a9a4d,corrupted,SPC_03_007_F001,SPC_03_007_F001_Gemini-3-Pro_V1lhl,building,Fullerton Building,Main Building,CONTRADICTED,True
+i5a4c447a9f,pc9f66b2242,original,SPC_04_086_F001,SPC_04_086_F001_Gemini-3.1-Pro_V1lhl,place,Sri Lanka,Tunis,SUPPORTED,False
+i7a107995e4,pc9f66b2242,corrupted,SPC_04_086_F001,SPC_04_086_F001_Gemini-3.1-Pro_V1lhl,place,Sri Lanka,Tunis,CONTRADICTED,False
+ice190a4cea,p5c2dc8552e,original,SPC_04_113_F001,SPC_04_113_F001_Gemini-3.1-Pro_V1lhl,year,1899,1864,SUPPORTED,False
+i38e2ffdf0f,p5c2dc8552e,corrupted,SPC_04_113_F001,SPC_04_113_F001_Gemini-3.1-Pro_V1lhl,year,1899,1864,CONTRADICTED,False
+ifb68967862,p356ff3c98a,original,SPC_07_136_F001,SPC_07_136_F001_Gemini-3.1-Pro_V1lhl,building,St Andrew's Cathedral,Royal Summer House,SUPPORTED,False
+i302a0a75bd,p356ff3c98a,corrupted,SPC_07_136_F001,SPC_07_136_F001_Gemini-3.1-Pro_V1lhl,building,St Andrew's Cathedral,Royal Summer House,CONTRADICTED,False
+icfc21b879b,p33a57f459e,original,SPC_05_187_F001,SPC_05_187_F001_Gemini-3.1-Pro_V1lhl,place,Sepoy Lines/Outram site,Aden peninsula,SUPPORTED,False
+i4c1131d085,p33a57f459e,corrupted,SPC_05_187_F001,SPC_05_187_F001_Gemini-3.1-Pro_V1lhl,place,Sepoy Lines/Outram site,Aden peninsula,CONTRADICTED,False
+ia635df0286,p9c9705e64a,original,SPC_03_049_F001,SPC_03_049_F001_Gemini-3.1-Pro_V1lhl,year,1909,1861,SUPPORTED,True
+ie545b5f7b6,p9c9705e64a,corrupted,SPC_03_049_F001,SPC_03_049_F001_Gemini-3.1-Pro_V1lhl,year,1909,1861,CONTRADICTED,True
+ic8d339bff7,pe5b1460c1b,original,SPC_04_091_F001,SPC_04_091_F001_Gemini-3.1-Pro_V1lhl,building,Sri Dalada Maligawa complex,Presbyterian Church,SUPPORTED,False
+i1406b2c398,pe5b1460c1b,corrupted,SPC_04_091_F001,SPC_04_091_F001_Gemini-3.1-Pro_V1lhl,building,Sri Dalada Maligawa complex,Presbyterian Church,CONTRADICTED,False
+ic58b4aed63,pfc7bf65a5a,original,SPC_05_100_F001,SPC_05_100_F001_Gemini-3.1-Pro_V1lhl,place,Southeast Asian,Angkor Thom,SUPPORTED,True
+i59a065ccf5,pfc7bf65a5a,corrupted,SPC_05_100_F001,SPC_05_100_F001_Gemini-3.1-Pro_V1lhl,place,Southeast Asian,Angkor Thom,CONTRADICTED,True
+ib8e78c3864,p7a9aec2ddd,original,SPC_03_001_F001,SPC_03_001_F001_Gemini-3-Pro_V1lhl,year,1925,1982,SUPPORTED,True
+i45f5160d7a,p7a9aec2ddd,corrupted,SPC_03_001_F001,SPC_03_001_F001_Gemini-3-Pro_V1lhl,year,1925,1982,CONTRADICTED,True
+i984e531a91,pabbafff404,original,SPC_07_030_F001,SPC_07_030_F001_Gemini-3.1-Pro_V1lhl,building,Old Supreme Court building,Jalan Besar Abattoirs,SUPPORTED,False
+i1539590efc,pabbafff404,corrupted,SPC_07_030_F001,SPC_07_030_F001_Gemini-3.1-Pro_V1lhl,building,Old Supreme Court building,Jalan Besar Abattoirs,CONTRADICTED,False
+ie472110ecd,p4510e6cd7f,original,SPC_03_014_F001,SPC_03_014_F001_Gemini-3.1-Pro_V1lhl,place,Connaught Drive,Indien,SUPPORTED,False
+i4f4a3e0bb6,p4510e6cd7f,corrupted,SPC_03_014_F001,SPC_03_014_F001_Gemini-3.1-Pro_V1lhl,place,Connaught Drive,Indien,CONTRADICTED,False
+i7980b9bf45,pbe830f951d,original,SPC_07_191_F001,SPC_07_191_F001_Gemini-3.1-Pro_V1lhl,year,1903,1844,SUPPORTED,False
+i60f4d3c3c8,pbe830f951d,corrupted,SPC_07_191_F001,SPC_07_191_F001_Gemini-3.1-Pro_V1lhl,year,1903,1844,CONTRADICTED,False
+ic494648a8b,pb918eb6cd8,original,SPC_05_202_F001,SPC_05_202_F001_Gemini-3.1-Pro_V1lhl,building,Jamae (Chulia) Mosque,Galle Face Hotel,SUPPORTED,False
+iead93db0ea,pb918eb6cd8,corrupted,SPC_05_202_F001,SPC_05_202_F001_Gemini-3.1-Pro_V1lhl,building,Jamae (Chulia) Mosque,Galle Face Hotel,CONTRADICTED,False
+ic783510179,pea1d2f1c28,original,SPC_04_025_F001,SPC_04_025_F001_Gemini-3.1-Pro_V1lhl,place,Singuttara Hill,Moulmein,SUPPORTED,False
+i2fe262758b,pea1d2f1c28,corrupted,SPC_04_025_F001,SPC_04_025_F001_Gemini-3.1-Pro_V1lhl,place,Singuttara Hill,Moulmein,CONTRADICTED,False
+i2888c7d0b6,pf9b065e836,original,SPC_07_010_F001,SPC_07_010_F001_Gemini-3.1-Pro_V1lhl,year,1900,1866,SUPPORTED,False
+iaee742c9d0,pf9b065e836,corrupted,SPC_07_010_F001,SPC_07_010_F001_Gemini-3.1-Pro_V1lhl,year,1900,1866,CONTRADICTED,False
+i369f729118,p180243b4d7,original,SPC_04_135_F001,SPC_04_135_F001_Gemini-3.1-Pro_V1lhl,building,Rajabai Clock Tower,Clifford Pier,SUPPORTED,True
+i8a4fb96839,p180243b4d7,corrupted,SPC_04_135_F001,SPC_04_135_F001_Gemini-3.1-Pro_V1lhl,building,Rajabai Clock Tower,Clifford Pier,CONTRADICTED,True
+i02886c39b2,pa85924fbc8,original,SPC_03_010_F001,SPC_03_010_F001_Gemini-3.1-Pro_V1lhl,place,Japan,Havelock Road,SUPPORTED,True
+ib9dbe762e8,pa85924fbc8,corrupted,SPC_03_010_F001,SPC_03_010_F001_Gemini-3.1-Pro_V1lhl,place,Japan,Havelock Road,CONTRADICTED,True
+ia1819ccd9a,p2d15639464,original,SPC_02_128_F001,SPC_02_128_F001_Gemini-3.1-Pro_V1lhl,year,1929,1903,SUPPORTED,False
+if577e15869,p2d15639464,corrupted,SPC_02_128_F001,SPC_02_128_F001_Gemini-3.1-Pro_V1lhl,year,1929,1903,CONTRADICTED,False
+i498786bcc9,p14ff5a7bbd,original,SPC_07_152_F001,SPC_07_152_F001_Gemini-3.1-Pro_V1lhl,place,Singapore Roads,Kadayanallur,SUPPORTED,False
+id382083d69,p14ff5a7bbd,corrupted,SPC_07_152_F001,SPC_07_152_F001_Gemini-3.1-Pro_V1lhl,place,Singapore Roads,Kadayanallur,CONTRADICTED,False
+iaa09831750,pec1dc580de,original,SPC_02_030_F001,SPC_02_030_F001_Gemini-3.1-Pro_V1lhl,year,1827,1857,SUPPORTED,False
+i2f0732262d,pec1dc580de,corrupted,SPC_02_030_F001,SPC_02_030_F001_Gemini-3.1-Pro_V1lhl,year,1827,1857,CONTRADICTED,False
+i3c8ae5697d,p37422bf405,original,SPC_03_026_F001,SPC_03_026_F001_Gemini-3.1-Pro_V1lhl,place,Singapore River,Back Bay,SUPPORTED,False
+i12e6529b52,p37422bf405,corrupted,SPC_03_026_F001,SPC_03_026_F001_Gemini-3.1-Pro_V1lhl,place,Singapore River,Back Bay,CONTRADICTED,False
+icf667fcff0,p4b42c4314d,original,SPC_02_022_F001,SPC_02_022_F001_Gemini-3.1-Pro_V1lhl,year,1862,1808,SUPPORTED,False
+i17d3a3ad5c,p4b42c4314d,corrupted,SPC_02_022_F001,SPC_02_022_F001_Gemini-3.1-Pro_V1lhl,year,1862,1808,CONTRADICTED,False
+ief2ccb5590,pd06b859ecd,original,SPC_07_167_F001,SPC_07_167_F001_Gemini-3-Pro_V1lhl,place,Boat Quay,modern-day Myanmar,SUPPORTED,False
+ib4249e1ae6,pd06b859ecd,corrupted,SPC_07_167_F001,SPC_07_167_F001_Gemini-3-Pro_V1lhl,place,Boat Quay,modern-day Myanmar,CONTRADICTED,False
+ia0391d1e29,p0afa3d4147,original,SPC_06_180_F001,SPC_06_180_F001_Gemini-3.1-Pro_V1lhl,year,1925,1870,SUPPORTED,True
+i447513c922,p0afa3d4147,corrupted,SPC_06_180_F001,SPC_06_180_F001_Gemini-3.1-Pro_V1lhl,year,1925,1870,CONTRADICTED,True
+i983489b317,pae0b8d4dcc,original,SPC_06_026_F001,SPC_06_026_F001_Gemini-3.1-Pro_V1lhl,place,Chinatown district,Dry Dock Tanjong Pagar,SUPPORTED,False
+id101f78a82,pae0b8d4dcc,corrupted,SPC_06_026_F001,SPC_06_026_F001_Gemini-3.1-Pro_V1lhl,place,Chinatown district,Dry Dock Tanjong Pagar,CONTRADICTED,False
+ie748bfcf32,pfa76fc55c0,original,SPC_04_079_F001,SPC_04_079_F001_Gemini-3.1-Pro_V1lhl,year,1972,1930,SUPPORTED,False
+i62136872d7,pfa76fc55c0,corrupted,SPC_04_079_F001,SPC_04_079_F001_Gemini-3.1-Pro_V1lhl,year,1972,1930,CONTRADICTED,False
+i7efa7fd262,p19f49bb4b2,original,SPC_07_181_F001,SPC_07_181_F001_Gemini-3.1-Pro_V1lhl,place,Malayan Peninsula,Jalapar Road,SUPPORTED,False
+ib5185f7fd8,p19f49bb4b2,corrupted,SPC_07_181_F001,SPC_07_181_F001_Gemini-3.1-Pro_V1lhl,place,Malayan Peninsula,Jalapar Road,CONTRADICTED,False
+i841140d83b,pff05e5f672,original,SPC_04_114_F001,SPC_04_114_F001_Gemini-3.1-Pro_V1lhl,year,2001,1976,SUPPORTED,False
+if679ffdc09,pff05e5f672,corrupted,SPC_04_114_F001,SPC_04_114_F001_Gemini-3.1-Pro_V1lhl,year,2001,1976,CONTRADICTED,False
+i85aa35b12f,p44fb4b9f7c,original,SPC_08_086_F001,SPC_08_086_F001_Gemini-3.1-Pro_V1lhl,place,St Andrew’s Road,No. 65 HIGH STREET,SUPPORTED,False
+ibc2435005d,p44fb4b9f7c,corrupted,SPC_08_086_F001,SPC_08_086_F001_Gemini-3.1-Pro_V1lhl,place,St Andrew’s Road,No. 65 HIGH STREET,CONTRADICTED,False
+i1059f98eaf,p84fe864390,original,SPC_07_048_F001,SPC_07_048_F001_Gemini-3.1-Pro_V1lhl,year,1887,1914,SUPPORTED,True
+ic9c37a6623,p84fe864390,corrupted,SPC_07_048_F001,SPC_07_048_F001_Gemini-3.1-Pro_V1lhl,year,1887,1914,CONTRADICTED,True
+i365a8b8974,p7024931378,original,SPC_04_153_F001,SPC_04_153_F001_Gemini-3.1-Pro_V1lhl,place,Aden peninsula,renamed Chulia Street,SUPPORTED,True
+i80e73d124e,p7024931378,corrupted,SPC_04_153_F001,SPC_04_153_F001_Gemini-3.1-Pro_V1lhl,place,Aden peninsula,renamed Chulia Street,CONTRADICTED,True
+ib9c60a31e1,p97b94de560,original,SPC_05_165_F001,SPC_05_165_F001_Gemini-3.1-Pro_V1wyq,year,1861,1828,SUPPORTED,True
+if6d417cdfe,p97b94de560,corrupted,SPC_05_165_F001,SPC_05_165_F001_Gemini-3.1-Pro_V1wyq,year,1861,1828,CONTRADICTED,True
+ic7bf7e01a5,p3ce0ed6f68,original,SPC_04_083_F001,SPC_04_083_F001_Gemini-3.1-Pro_V1lhl,place,Ceylon,Ann Siang Hill,SUPPORTED,False
+i30579f26c5,p3ce0ed6f68,corrupted,SPC_04_083_F001,SPC_04_083_F001_Gemini-3.1-Pro_V1lhl,place,Ceylon,Ann Siang Hill,CONTRADICTED,False
+i5d8ad5dc56,pcd6a6b55a0,original,SPC_04_013_F001,SPC_04_013_F001_Gemini-3.1-Pro_V1lhl,year,1887,1849,SUPPORTED,False
+ie2dd67746d,pcd6a6b55a0,corrupted,SPC_04_013_F001,SPC_04_013_F001_Gemini-3.1-Pro_V1lhl,year,1887,1849,CONTRADICTED,False
+i2705162457,pce38b83d4b,original,SPC_04_082_F001,SPC_04_082_F001_Gemini-3.1-Pro_V1lhl,place,British Ceylon,Malay/Indonesian archipelago,SUPPORTED,False
+if1645376e2,pce38b83d4b,corrupted,SPC_04_082_F001,SPC_04_082_F001_Gemini-3.1-Pro_V1lhl,place,British Ceylon,Malay/Indonesian archipelago,CONTRADICTED,False
+ia439167a60,pecfdcd9ea8,original,SPC_08_071_F001,SPC_08_071_F001_Gemini-3.1-Pro_V1lhl,year,1911,1950,SUPPORTED,False
+i438c01a265,pecfdcd9ea8,corrupted,SPC_08_071_F001,SPC_08_071_F001_Gemini-3.1-Pro_V1lhl,year,1911,1950,CONTRADICTED,False
+icc1639797d,p384d8dca02,original,SPC_04_087_F001,SPC_04_087_F001_Gemini-3.1-Pro_V1lhl,place,Ceylonese,Coleman Street,SUPPORTED,False
+i09d9963dce,p384d8dca02,corrupted,SPC_04_087_F001,SPC_04_087_F001_Gemini-3.1-Pro_V1lhl,place,Ceylonese,Coleman Street,CONTRADICTED,False
+i58ffd99e8b,pacc412328f,original,SPC_07_084_F001,SPC_07_084_F001_Gemini-3.1-Pro_V1lhl,year,1996,1955,SUPPORTED,False
+i6052079ffe,pacc412328f,corrupted,SPC_07_084_F001,SPC_07_084_F001_Gemini-3.1-Pro_V1lhl,year,1996,1955,CONTRADICTED,False
+id2f45eade1,pded3d6f08a,original,SPC_04_030_F001,SPC_04_030_F001_Gemini-3.1-Pro_V1lhl,place,Southeast Asia,southern end of Naini Lake,SUPPORTED,False
+i157392b3c2,pded3d6f08a,corrupted,SPC_04_030_F001,SPC_04_030_F001_Gemini-3.1-Pro_V1lhl,place,Southeast Asia,southern end of Naini Lake,CONTRADICTED,False
+ida838f15a5,paf4e9a4ebb,original,SPC_06_180_F001,SPC_06_180_F001_Gemini-3.1-Pro_V1lhl,year,1882,1840,SUPPORTED,True
+iab8414b530,paf4e9a4ebb,corrupted,SPC_06_180_F001,SPC_06_180_F001_Gemini-3.1-Pro_V1lhl,year,1882,1840,CONTRADICTED,True
+i5369bf0aac,p9c41f92ca0,original,SPC_07_130_F001,SPC_07_130_F001_Gemini-3.1-Pro_V1lhl,place,Serangoon area,Hyderabad,SUPPORTED,False
+if6e2500db5,p9c41f92ca0,corrupted,SPC_07_130_F001,SPC_07_130_F001_Gemini-3.1-Pro_V1lhl,place,Serangoon area,Hyderabad,CONTRADICTED,False
+i0576b5d6a4,pcf3f0f860b,original,SPC_03_034_F001,SPC_03_034_F001_Gemini-3-Pro_V1lhl,year,1882,1924,SUPPORTED,True
+iba3890f56b,pcf3f0f860b,corrupted,SPC_03_034_F001,SPC_03_034_F001_Gemini-3-Pro_V1lhl,year,1882,1924,CONTRADICTED,True
+ic0e484314d,p8e4a892850,original,SPC_04_032_F001,SPC_04_032_F001_Gemini-3.1-Pro_V1lhl,place,Myanmar (Burma),Observatory Hill,SUPPORTED,False
+i07043fe2ca,p8e4a892850,corrupted,SPC_04_032_F001,SPC_04_032_F001_Gemini-3.1-Pro_V1lhl,place,Myanmar (Burma),Observatory Hill,CONTRADICTED,False
+ie6f4d19999,p67a1c29a2c,original,SPC_02_058_F001,SPC_02_058_F001_Gemini-3.1-Pro_V1lhl,year,1919,1893,SUPPORTED,False
+if66fcc8074,p67a1c29a2c,corrupted,SPC_02_058_F001,SPC_02_058_F001_Gemini-3.1-Pro_V1lhl,year,1919,1893,CONTRADICTED,False
+ida97ee5b48,p248e78ed14,original,SPC_06_148_F001,SPC_06_148_F001_Gemini-3.1-Pro_V1lhl,place,"Nancy, France",Havelock Road,SUPPORTED,False
+i433309ed00,p248e78ed14,corrupted,SPC_06_148_F001,SPC_06_148_F001_Gemini-3.1-Pro_V1lhl,place,"Nancy, France",Havelock Road,CONTRADICTED,False
+i7ee9757669,p8fe1a37fa3,original,SPC_08_093_F001,SPC_08_093_F001_Gemini-3.1-Pro_V1lhl,year,1905,1865,SUPPORTED,False
+i7331e61ac3,p8fe1a37fa3,corrupted,SPC_08_093_F001,SPC_08_093_F001_Gemini-3.1-Pro_V1lhl,year,1905,1865,CONTRADICTED,False
+i9894246b0c,p02b38b1097,original,SPC_04_102_F001,SPC_04_102_F001_Gemini-3.1-Pro_V1lhl,place,South Asia,York Str.,SUPPORTED,False
+i109a5d24ac,p02b38b1097,corrupted,SPC_04_102_F001,SPC_04_102_F001_Gemini-3.1-Pro_V1lhl,place,South Asia,York Str.,CONTRADICTED,False
+i9a1b75f65f,p3edd6d76cc,original,SPC_07_179_F001,SPC_07_179_F001_Gemini-3.1-Pro_V1lhl,year,1892,1861,SUPPORTED,True
+i0df1dad130,p3edd6d76cc,corrupted,SPC_07_179_F001,SPC_07_179_F001_Gemini-3.1-Pro_V1lhl,year,1892,1861,CONTRADICTED,True
+i6475709328,pb1e5360904,original,SPC_08_048_F001,SPC_08_048_F001_Gemini-3.1-Pro_V1lhl,place,southern coast of Singapore,Kangchenjunga range,SUPPORTED,False
+ifed8185d3e,pb1e5360904,corrupted,SPC_08_048_F001,SPC_08_048_F001_Gemini-3.1-Pro_V1lhl,place,southern coast of Singapore,Kangchenjunga range,CONTRADICTED,False
+ia5337eb9fc,pb58fdc9afb,original,SPC_07_037_F001,SPC_07_037_F001_Gemini-3.1-Pro_V1lhl,year,1856,1882,SUPPORTED,False
+i4cd2e75103,pb58fdc9afb,corrupted,SPC_07_037_F001,SPC_07_037_F001_Gemini-3.1-Pro_V1lhl,year,1856,1882,CONTRADICTED,False
+i0be59db7b1,p1c188320bf,original,SPC_04_115_F001,SPC_04_115_F001_Gemini-3.1-Pro_V1lhl,place,Ceylon,Boat Quai,SUPPORTED,False
+i557a50bc38,p1c188320bf,corrupted,SPC_04_115_F001,SPC_04_115_F001_Gemini-3.1-Pro_V1lhl,place,Ceylon,Boat Quai,CONTRADICTED,False
+i3ed336da94,pa866ad817d,original,SPC_07_138_F001,SPC_07_138_F001_Gemini-3.1-Pro_V1lhl,year,1827,1783,SUPPORTED,False
+i4e06fd451d,pa866ad817d,corrupted,SPC_07_138_F001,SPC_07_138_F001_Gemini-3.1-Pro_V1lhl,year,1827,1783,CONTRADICTED,False
+i7d2d88d7e3,p9729f50299,original,SPC_06_049_F001,SPC_06_049_F001_Gemini-3.1-Pro_V1lhl,place,civic district,Blackmore Drive,SUPPORTED,False
+i4745241692,p9729f50299,corrupted,SPC_06_049_F001,SPC_06_049_F001_Gemini-3.1-Pro_V1lhl,place,civic district,Blackmore Drive,CONTRADICTED,False
+i5d56ee655c,p7a6148f3d2,original,SPC_08_036_F001,SPC_08_036_F001_Gemini-3.1-Pro_V1lhl,year,1933,1959,SUPPORTED,False
+i96637a9e81,p7a6148f3d2,corrupted,SPC_08_036_F001,SPC_08_036_F001_Gemini-3.1-Pro_V1lhl,year,1933,1959,CONTRADICTED,False
+i78edecc800,pabfc5153b5,original,SPC_04_103_F001,SPC_04_103_F001_Gemini-3.1-Pro_V1lhl,place,South Asia,Pulau Brani,SUPPORTED,False
+i19307ca7ec,pabfc5153b5,corrupted,SPC_04_103_F001,SPC_04_103_F001_Gemini-3.1-Pro_V1lhl,place,South Asia,Pulau Brani,CONTRADICTED,False
+i52eb7d36c0,p08ad4a9777,original,SPC_05_130_F001,SPC_05_130_F001_Gemini-3.1-Pro_V1lhl,year,1933,1889,SUPPORTED,False
+id2f73d1e1a,p08ad4a9777,corrupted,SPC_05_130_F001,SPC_05_130_F001_Gemini-3.1-Pro_V1lhl,year,1933,1889,CONTRADICTED,False
+idb1a9bee4b,pe79a86952a,original,SPC_04_074_F001,SPC_04_074_F001_Gemini-3.1-Pro_V1lhl,place,Sri Lanka,Farrer Park Racecourse,SUPPORTED,False
+i0d2ce5ecd5,pe79a86952a,corrupted,SPC_04_074_F001,SPC_04_074_F001_Gemini-3.1-Pro_V1lhl,place,Sri Lanka,Farrer Park Racecourse,CONTRADICTED,False
+i9243ca0422,p7028e1d116,original,SPC_03_048_F001,SPC_03_048_F001_Gemini-3.1-Pro_V1lhl,year,1899,1859,SUPPORTED,False
+ic99383dc4c,p7028e1d116,corrupted,SPC_03_048_F001,SPC_03_048_F001_Gemini-3.1-Pro_V1lhl,year,1899,1859,CONTRADICTED,False
+i86106f6731,pb87e329ef9,original,SPC_07_073_F001,SPC_07_073_F001_Gemini-3.1-Pro_V1lhl,place,Southeast Asia,Tamil Nadu,SUPPORTED,False
+i1a120b4f38,pb87e329ef9,corrupted,SPC_07_073_F001,SPC_07_073_F001_Gemini-3.1-Pro_V1lhl,place,Southeast Asia,Tamil Nadu,CONTRADICTED,False
+i28d4eae375,p99b68d7788,original,SPC_04_068_F001,SPC_04_068_F001_Gemini-3.1-Pro_V1lhl,year,1857,1883,SUPPORTED,True
+ic492c01fe6,p99b68d7788,corrupted,SPC_04_068_F001,SPC_04_068_F001_Gemini-3.1-Pro_V1lhl,year,1857,1883,CONTRADICTED,True
+ia769886d81,p3ee285938b,original,SPC_04_142_F001,SPC_04_142_F001_Gemini-3.1-Pro_V1lhl,place,Himalayas,modern-day Sri Lanka,SUPPORTED,False
+ic8a39397dc,p3ee285938b,corrupted,SPC_04_142_F001,SPC_04_142_F001_Gemini-3.1-Pro_V1lhl,place,Himalayas,modern-day Sri Lanka,CONTRADICTED,False
+i5a95f7ab54,pad8c600260,original,SPC_08_097_F001,SPC_08_097_F001_Gemini-3.1-Pro_V1lhl,year,1906,1857,SUPPORTED,False
+icd81e2db11,pad8c600260,corrupted,SPC_08_097_F001,SPC_08_097_F001_Gemini-3.1-Pro_V1lhl,year,1906,1857,CONTRADICTED,False
+ib6006794cd,p89483e0a48,original,SPC_04_026_F001,SPC_04_026_F001_Gemini-3.1-Pro_V1lhl,place,Yangon,Telok Ayer Basin,SUPPORTED,False
+iad67690358,p89483e0a48,corrupted,SPC_04_026_F001,SPC_04_026_F001_Gemini-3.1-Pro_V1lhl,place,Yangon,Telok Ayer Basin,CONTRADICTED,False
+i9faf5058b5,pe64549b602,original,SPC_02_096_F001,SPC_02_096_F001_Gemini-3.1-Pro_V1lhl,year,1852,1826,SUPPORTED,False
+ifdfc329dd3,pe64549b602,corrupted,SPC_02_096_F001,SPC_02_096_F001_Gemini-3.1-Pro_V1lhl,year,1852,1826,CONTRADICTED,False
+i9d251087cb,p6f42f04cf1,original,SPC_03_024_F001,SPC_03_024_F001_Gemini-3.1-Pro_V1lhl,place,Collyer Quay,Padang/St. Andrew's Road area,SUPPORTED,False
+i3dde7f7dee,p6f42f04cf1,corrupted,SPC_03_024_F001,SPC_03_024_F001_Gemini-3.1-Pro_V1lhl,place,Collyer Quay,Padang/St. Andrew's Road area,CONTRADICTED,False
+iad6c75b331,p001438f7f3,original,SPC_06_017_F001,SPC_06_017_F001_Gemini-3.1-Pro_V1lhl,year,1981,1927,SUPPORTED,False
+i60d343c0ae,p001438f7f3,corrupted,SPC_06_017_F001,SPC_06_017_F001_Gemini-3.1-Pro_V1lhl,year,1981,1927,CONTRADICTED,False
+if5c954959f,p53953d256d,original,SPC_08_003_F001,SPC_08_003_F001_Gemini-3.1-Pro_V1lhl,place,mouth of the Singapore River,Payon caves,SUPPORTED,False
+i24324dcc27,p53953d256d,corrupted,SPC_08_003_F001,SPC_08_003_F001_Gemini-3.1-Pro_V1lhl,place,mouth of the Singapore River,Payon caves,CONTRADICTED,False
+ie92697eda8,p93e2836d0c,original,SPC_03_003_F001,SPC_03_003_F001_Gemini-3-Pro_V1lhl,place,Japan,Marseille,SUPPORTED,True
+ib7bebea424,p93e2836d0c,corrupted,SPC_03_003_F001,SPC_03_003_F001_Gemini-3-Pro_V1lhl,place,Japan,Marseille,CONTRADICTED,True
+ibd1e32ec84,p52130907e1,original,SPC_04_078_F001,SPC_04_078_F001_Gemini-3.1-Pro_V1lhl,place,Port of Colombo,South Indian,SUPPORTED,False
+i0b6bad78c1,p52130907e1,corrupted,SPC_04_078_F001,SPC_04_078_F001_Gemini-3.1-Pro_V1lhl,place,Port of Colombo,South Indian,CONTRADICTED,False
+ifedf97b6ff,pc427e65142,original,SPC_07_121_F001,SPC_07_121_F001_Gemini-3.1-Pro_V1lhl,place,New Esplanade Road,Port of Colombo,SUPPORTED,False
+ic6f25b69ab,pc427e65142,corrupted,SPC_07_121_F001,SPC_07_121_F001_Gemini-3.1-Pro_V1lhl,place,New Esplanade Road,Port of Colombo,CONTRADICTED,False
+i287e681176,p8419379ab6,original,SPC_03_007_F001,SPC_03_007_F001_Gemini-3-Pro_V1lhl,place,Japan,Malay Village,SUPPORTED,True
+idbe4cc95c3,p8419379ab6,corrupted,SPC_03_007_F001,SPC_03_007_F001_Gemini-3-Pro_V1lhl,place,Japan,Malay Village,CONTRADICTED,True
+i4bed3ac2fc,p2a10c077b7,original,SPC_02_017_F001,SPC_02_017_F001_Gemini-3-Pro_V1lhl,place,Glasgow,Malay/Indonesian archipelago,SUPPORTED,False
+iabfc52658d,p2a10c077b7,corrupted,SPC_02_017_F001,SPC_02_017_F001_Gemini-3-Pro_V1lhl,place,Glasgow,Malay/Indonesian archipelago,CONTRADICTED,False
+icf45a1d82f,pbb915d7a5c,original,SPC_05_165_F001,SPC_05_165_F001_Gemini-3.1-Pro_V1wyq,place,Italy,Mount Sophia,SUPPORTED,False
+i6f241085e0,pbb915d7a5c,corrupted,SPC_05_165_F001,SPC_05_165_F001_Gemini-3.1-Pro_V1wyq,place,Italy,Mount Sophia,CONTRADICTED,False
+i3d6968fc51,pb75f697ac9,original,SPC_04_142_F001,SPC_04_142_F001_Gemini-3.1-Pro_V1lhl,place,Himalayan,Ceylon’s capital,SUPPORTED,False
+i4f808366d8,pb75f697ac9,corrupted,SPC_04_142_F001,SPC_04_142_F001_Gemini-3.1-Pro_V1lhl,place,Himalayan,Ceylon’s capital,CONTRADICTED,False
+i3386b40989,pd463b5ba1d,original,SPC_02_076_F001,SPC_02_076_F001_Gemini-3.1-Pro_V1lhl,place,Inner Roads,Birma,SUPPORTED,False
+i99f6197597,pd463b5ba1d,corrupted,SPC_02_076_F001,SPC_02_076_F001_Gemini-3.1-Pro_V1lhl,place,Inner Roads,Birma,CONTRADICTED,False
+ieb0ce0cd4d,pcedeb7c6af,original,SPC_04_119_F001,SPC_04_119_F001_Gemini-3.1-Pro_V1lhl,place,Sri Lanka's,Battery Road/Fullerton Square area,SUPPORTED,False
+i94c1346138,pcedeb7c6af,corrupted,SPC_04_119_F001,SPC_04_119_F001_Gemini-3.1-Pro_V1lhl,place,Sri Lanka's,Battery Road/Fullerton Square area,CONTRADICTED,False
+i7cf9f5f309,p3674a1c3cd,original,SPC_07_144_F001,SPC_07_144_F001_Gemini-3.1-Pro_V1lhl,place,Southeast Asian,Japan,SUPPORTED,False
+ic2c4d157b8,p3674a1c3cd,corrupted,SPC_07_144_F001,SPC_07_144_F001_Gemini-3.1-Pro_V1lhl,place,Southeast Asian,Japan,CONTRADICTED,False
+i356e326e83,p3a5a86b06a,original,SPC_06_045_F001,SPC_06_045_F001_Gemini-3.1-Pro_V1 lhl,place,Tanjong Pagar Road,Neil Road,SUPPORTED,False
+id7f457fb44,p3a5a86b06a,corrupted,SPC_06_045_F001,SPC_06_045_F001_Gemini-3.1-Pro_V1 lhl,place,Tanjong Pagar Road,Neil Road,CONTRADICTED,False
+ia34c1d4315,p8bed5099f2,original,SPC_02_030_F001,SPC_02_030_F001_Gemini-3.1-Pro_V1lhl,place,South Bridge Road,Sentosa,SUPPORTED,False
+ibd326d2c41,p8bed5099f2,corrupted,SPC_02_030_F001,SPC_02_030_F001_Gemini-3.1-Pro_V1lhl,place,South Bridge Road,Sentosa,CONTRADICTED,False
+if123fe0656,pc3f00941c2,original,SPC_02_087_F001,SPC_02_087_F001_Gemini-3.1-Pro_V1lhl,place,Kallang/Rochor basin,Sentosa,SUPPORTED,False
+ie39198893a,pc3f00941c2,corrupted,SPC_02_087_F001,SPC_02_087_F001_Gemini-3.1-Pro_V1lhl,place,Kallang/Rochor basin,Sentosa,CONTRADICTED,False
+i4d10dffa38,p698851b823,original,SPC_02_116_F001,SPC_02_116_F001_Gemini-3.1-Pro_V1lhl,place,Beach Road,Malaysia,SUPPORTED,False
+iaec855a37f,p698851b823,corrupted,SPC_02_116_F001,SPC_02_116_F001_Gemini-3.1-Pro_V1lhl,place,Beach Road,Malaysia,CONTRADICTED,False
+ie9fbc0b638,p5749d56d5c,original,SPC_07_189_F001,SPC_07_189_F001_Gemini-3.1-Pro_V1lhl,place,Ann Siang Hill,ancient archaeological zone of Bagan,SUPPORTED,True
+ie7583374b0,p5749d56d5c,corrupted,SPC_07_189_F001,SPC_07_189_F001_Gemini-3.1-Pro_V1lhl,place,Ann Siang Hill,ancient archaeological zone of Bagan,CONTRADICTED,True
+id312dbd962,pbf8d46445a,original,SPC_08_024_F001,SPC_08_024_F001_Gemini-3.1-Pro_V1lhl,place,Padang,Selangoon Road,SUPPORTED,True
+i498f22d6c8,pbf8d46445a,corrupted,SPC_08_024_F001,SPC_08_024_F001_Gemini-3.1-Pro_V1lhl,place,Padang,Selangoon Road,CONTRADICTED,True
+i6a59f5708e,p283e107d35,original,SPC_02_083_F001,SPC_02_083_F001_Gemini-3.1-Pro_V1lhl,place,southern China,Bras Basah district,SUPPORTED,False
+ia67189ecb8,p283e107d35,corrupted,SPC_02_083_F001,SPC_02_083_F001_Gemini-3.1-Pro_V1lhl,place,southern China,Bras Basah district,CONTRADICTED,False
+i03ef273e94,p294c60558a,original,SPC_04_073_F001,SPC_04_073_F001_Gemini-3.1-Pro_V1lhl,place,Sri Lanka,Malay Peninsula,SUPPORTED,False
+iefcbd320f3,p294c60558a,corrupted,SPC_04_073_F001,SPC_04_073_F001_Gemini-3.1-Pro_V1lhl,place,Sri Lanka,Malay Peninsula,CONTRADICTED,False
+ic16a775099,pb707a6ecd9,original,SPC_07_164_F001,SPC_07_164_F001_Gemini-3.1-Pro_V1lhl,place,France,Kampong Gelam,SUPPORTED,True
+i018117e3e2,pb707a6ecd9,corrupted,SPC_07_164_F001,SPC_07_164_F001_Gemini-3.1-Pro_V1lhl,place,France,Kampong Gelam,CONTRADICTED,True
+i63f37ca508,p4f9a601a8d,original,SPC_07_161_F001,SPC_07_161_F001_Gemini-3.1-Pro_V1lhl,place,Farrer Park,Chinatown,SUPPORTED,False
+ib6b25f2438,p4f9a601a8d,corrupted,SPC_07_161_F001,SPC_07_161_F001_Gemini-3.1-Pro_V1lhl,place,Farrer Park,Chinatown,CONTRADICTED,False
+i9fc1a5221a,p35f8e7bdda,original,SPC_08_006_F001,SPC_08_006_F001_Gemini-3.1-Pro_V1lhl,place,Southeast Asia,Johore,SUPPORTED,False
+i8bca149818,p35f8e7bdda,corrupted,SPC_08_006_F001,SPC_08_006_F001_Gemini-3.1-Pro_V1lhl,place,Southeast Asia,Johore,CONTRADICTED,False
+i9b60c0b41f,pb726efb965,original,SPC_03_031_F001,SPC_03_031_F001_Gemini-3.1-Pro_V1lhl,place,Fullerton Square,Bras Basah Road & North Bridge Road,SUPPORTED,False
+i69ac8c8702,pb726efb965,corrupted,SPC_03_031_F001,SPC_03_031_F001_Gemini-3.1-Pro_V1lhl,place,Fullerton Square,Bras Basah Road & North Bridge Road,CONTRADICTED,False
+id597e8c040,pd4b5eabfb2,original,SPC_06_190_F001,SPC_06_190_F001_Gemini-3.1-Pro_V1lhl,place,Battery Road,Race Course,SUPPORTED,False
+i64423b9b48,pd4b5eabfb2,corrupted,SPC_06_190_F001,SPC_06_190_F001_Gemini-3.1-Pro_V1lhl,place,Battery Road,Race Course,CONTRADICTED,False
+id2d8695834,pf8339bad82,original,SPC_04_052_F001,SPC_04_052_F001_Gemini-3.1-Pro_V1lhl,place,Singuttara Hill,Rochor,SUPPORTED,True
+id44dd11b8c,pf8339bad82,corrupted,SPC_04_052_F001,SPC_04_052_F001_Gemini-3.1-Pro_V1lhl,place,Singuttara Hill,Rochor,CONTRADICTED,True
+i5e68019d57,p8152044f24,original,SPC_07_121_F001,SPC_07_121_F001_Gemini-3.1-Pro_V1lhl,place,Japan,Mawlamyine,SUPPORTED,True
+i1ab3faba35,p8152044f24,corrupted,SPC_07_121_F001,SPC_07_121_F001_Gemini-3.1-Pro_V1lhl,place,Japan,Mawlamyine,CONTRADICTED,True
+ia3991969df,p7ea404ee14,original,SPC_05_126_F001,SPC_05_126_F001_Gemini-3.1-Pro_V1lhl,place,Katong/East Coast area,Fullerton site,SUPPORTED,False
+i915f6f1b5d,p7ea404ee14,corrupted,SPC_05_126_F001,SPC_05_126_F001_Gemini-3.1-Pro_V1lhl,place,Katong/East Coast area,Fullerton site,CONTRADICTED,False
+i8231fca06b,p24ba9a3d83,original,SPC_04_135_F001,SPC_04_135_F001_Gemini-3.1-Pro_V1lhl,place,Mumbai,Botanic Gardens,SUPPORTED,False
+ibb18888812,p24ba9a3d83,corrupted,SPC_04_135_F001,SPC_04_135_F001_Gemini-3.1-Pro_V1lhl,place,Mumbai,Botanic Gardens,CONTRADICTED,False
+ibd068d0e57,p635ce9c1e3,original,SPC_04_071_F001,SPC_04_071_F001_Gemini-3.1-Pro_V1lhl,place,Sri Lanka,Mt. Faber,SUPPORTED,False
+ie4b4f58b79,p635ce9c1e3,corrupted,SPC_04_071_F001,SPC_04_071_F001_Gemini-3.1-Pro_V1lhl,place,Sri Lanka,Mt. Faber,CONTRADICTED,False
+i88cd9f6cee,p56255c3513,original,SPC_04_086_F001,SPC_04_086_F001_Gemini-3.1-Pro_V1lhl,place,South Asian,Sungei Kadut,SUPPORTED,False
+i336d10843b,p56255c3513,corrupted,SPC_04_086_F001,SPC_04_086_F001_Gemini-3.1-Pro_V1lhl,place,South Asian,Sungei Kadut,CONTRADICTED,False
+icf4bea82a2,pd2a7c1e5ba,original,SPC_04_105_F001,SPC_04_105_F001_Gemini-3.1-Pro_V1lhl,place,"Kandy, Sri Lanka",Sri Pada,SUPPORTED,False
+i449cf88d0e,pd2a7c1e5ba,corrupted,SPC_04_105_F001,SPC_04_105_F001_Gemini-3.1-Pro_V1lhl,place,"Kandy, Sri Lanka",Sri Pada,CONTRADICTED,False
+i7986c3a2b8,pec691b2ea4,original,SPC_04_122_F001,SPC_04_122_F001_Gemini-3.1-Pro_V1lhl,place,Sri Lanka,Galle,SUPPORTED,False
+iec8eb729bd,pec691b2ea4,corrupted,SPC_04_122_F001,SPC_04_122_F001_Gemini-3.1-Pro_V1lhl,place,Sri Lanka,Galle,CONTRADICTED,False
+ic5c49b22c2,p07b02cbc6e,original,SPC_02_019_F001,SPC_02_019_F001_Gemini-3.1-Pro_V1lhl,place,Singapore River,South Asian,SUPPORTED,False
+i1fcc7c3e49,p07b02cbc6e,corrupted,SPC_02_019_F001,SPC_02_019_F001_Gemini-3.1-Pro_V1lhl,place,Singapore River,South Asian,CONTRADICTED,False
+i54bb20b47e,p36b7889e1a,original,SPC_06_030_F001,SPC_06_030_F001_Gemini-3.1-Pro_V1lhl,place,Japan,Colombo Lake,SUPPORTED,True
+ic79b903b62,p36b7889e1a,corrupted,SPC_06_030_F001,SPC_06_030_F001_Gemini-3.1-Pro_V1lhl,place,Japan,Colombo Lake,CONTRADICTED,True
+i1be49ee2e3,pe09193b41c,original,SPC_04_048_F001,SPC_04_048_F001_Gemini-3.1-Pro_V1lhl,place,Myanmar,Blakang Mati,SUPPORTED,False
+i32d3494838,pe09193b41c,corrupted,SPC_04_048_F001,SPC_04_048_F001_Gemini-3.1-Pro_V1lhl,place,Myanmar,Blakang Mati,CONTRADICTED,False
+i87079f6e32,p62cc2bd293,original,SPC_04_107_F001,SPC_04_107_F001_Gemini-3.1-Pro_V1lhl,place,Sri Lanka,Collyer Quai,SUPPORTED,False
+ia0b9b3b517,p62cc2bd293,corrupted,SPC_04_107_F001,SPC_04_107_F001_Gemini-3.1-Pro_V1lhl,place,Sri Lanka,Collyer Quai,CONTRADICTED,False
+ifccf85d61f,p37b37be633,original,SPC_06_020_F001,SPC_06_020_F001_Gemini-3.1-Pro_V1lhl,place,Sepoy Lines / Outram area,Pulau Tikus,SUPPORTED,False
+ida13d06cd2,p37b37be633,corrupted,SPC_06_020_F001,SPC_06_020_F001_Gemini-3.1-Pro_V1lhl,place,Sepoy Lines / Outram area,Pulau Tikus,CONTRADICTED,False
+ib1dbbc0836,pd5fd524970,original,SPC_08_119_F001,SPC_08_119_F001_Gemini-3-Pro_V1lhl,place,Commercial Square,Loreto House Calcutta,SUPPORTED,True
+ie939a4aa3f,pd5fd524970,corrupted,SPC_08_119_F001,SPC_08_119_F001_Gemini-3-Pro_V1lhl,place,Commercial Square,Loreto House Calcutta,CONTRADICTED,True
+ibce8660ac1,p53737aa55c,original,SPC_08_026_F001,SPC_08_026_F001_Gemini-3.1-Pro_V1lhl,place,Tanjong Pagar docks,Tank Road,SUPPORTED,False
+i5d0134451a,p53737aa55c,corrupted,SPC_08_026_F001,SPC_08_026_F001_Gemini-3.1-Pro_V1lhl,place,Tanjong Pagar docks,Tank Road,CONTRADICTED,False
+ie9dba856f5,pc7c5ad3c4d,original,SPC_06_048_F001,SPC_06_048_F001_Gemini-3.1-Pro_V1lhl,place,Singapore's east coast,"Galle Road, Colpetty",SUPPORTED,False
+i63fd5b8d42,pc7c5ad3c4d,corrupted,SPC_06_048_F001,SPC_06_048_F001_Gemini-3.1-Pro_V1lhl,place,Singapore's east coast,"Galle Road, Colpetty",CONTRADICTED,False
+i68abac558a,pfe4e251095,original,SPC_06_100_F001,SPC_06_100_F001_Gemini-3.1-Pro_V1lhl,place,Japan,Haram al-Sharif,SUPPORTED,False
+ib8f88088ca,pfe4e251095,corrupted,SPC_06_100_F001,SPC_06_100_F001_Gemini-3.1-Pro_V1lhl,place,Japan,Haram al-Sharif,CONTRADICTED,False
+i7c63a1d501,p1dcced8acc,original,SPC_04_079_F001,SPC_04_079_F001_Gemini-3.1-Pro_V1lhl,place,United States,St. James area,SUPPORTED,False
+i7f3181910e,p1dcced8acc,corrupted,SPC_04_079_F001,SPC_04_079_F001_Gemini-3.1-Pro_V1lhl,place,United States,St. James area,CONTRADICTED,False
+ie1ba1342bf,pe013795210,original,SPC_05_017_F001,SPC_05_017_F001_Gemini-3.1-Pro_V1lhl,place,Malaya,Aden peninsula,SUPPORTED,False
+iec7c96daeb,pe013795210,corrupted,SPC_05_017_F001,SPC_05_017_F001_Gemini-3.1-Pro_V1lhl,place,Malaya,Aden peninsula,CONTRADICTED,False
+i57a067cd47,p73c0d2cce5,original,SPC_08_084_F001,SPC_08_084_F001_Gemini-3.1-Pro_V1lhl,place,Keppel Harbour/Road,Berlin,SUPPORTED,False
+id4c1adb0e9,p73c0d2cce5,corrupted,SPC_08_084_F001,SPC_08_084_F001_Gemini-3.1-Pro_V1lhl,place,Keppel Harbour/Road,Berlin,CONTRADICTED,False
+ie6964840b7,pdaa94dd99d,original,SPC_02_120_F001,SPC_02_120_F001_Gemini-3.1-Pro_V1lhl,place,Beach Road,St. James,SUPPORTED,False
+i0ddd8eea3e,pdaa94dd99d,corrupted,SPC_02_120_F001,SPC_02_120_F001_Gemini-3.1-Pro_V1lhl,place,Beach Road,St. James,CONTRADICTED,False
+i017e6b32ea,p52c8c27ccf,original,SPC_05_172_F001,SPC_05_172_F001_Gemini-3.1-Pro_V1wyq,place,Southeast Asian,Raffles Place,SUPPORTED,False
+ia4d19f20a7,p52c8c27ccf,corrupted,SPC_05_172_F001,SPC_05_172_F001_Gemini-3.1-Pro_V1wyq,place,Southeast Asian,Raffles Place,CONTRADICTED,False
+ic931045280,p23013f84e8,original,SPC_04_025_F001,SPC_04_025_F001_Gemini-3.1-Pro_V1lhl,place,Yangon,Jalapahar,SUPPORTED,False
+i768d5968ec,p23013f84e8,corrupted,SPC_04_025_F001,SPC_04_025_F001_Gemini-3.1-Pro_V1lhl,place,Yangon,Jalapahar,CONTRADICTED,False
+i07ed21ebdb,p3af68bc184,original,SPC_02_100_F001,SPC_02_100_F001_Gemini-3.1-Pro_V1lhl,place,Esplanade,St Andrew's Road,SUPPORTED,False
+i6753112d42,p3af68bc184,corrupted,SPC_02_100_F001,SPC_02_100_F001_Gemini-3.1-Pro_V1lhl,place,Esplanade,St Andrew's Road,CONTRADICTED,False
+i2e91cb4b63,p9602cfc8c4,original,SPC_08_035_F001,SPC_08_035_F001_Gemini-3.1-Pro_V1lhl,place,Empress Place,Johnston’s Pier,SUPPORTED,False
+i3751618124,p9602cfc8c4,corrupted,SPC_08_035_F001,SPC_08_035_F001_Gemini-3.1-Pro_V1lhl,place,Empress Place,Johnston’s Pier,CONTRADICTED,False
+ie21609b3eb,p6249737c23,original,SPC_04_033_F001,SPC_04_033_F001_Gemini-3.1-Pro_V1lhl,place,Mawlamyine,Dry Dock Tanjong Pagar,SUPPORTED,False
+iad1c56a8ec,p6249737c23,corrupted,SPC_04_033_F001,SPC_04_033_F001_Gemini-3.1-Pro_V1lhl,place,Mawlamyine,Dry Dock Tanjong Pagar,CONTRADICTED,False
+i8d2ced1eb2,p57926b3885,original,SPC_07_063_F001,SPC_07_063_F001_Gemini-3.1-Pro_V1lhl,place,Hongkong,Pettah,SUPPORTED,False
+i8cb797dd9f,p57926b3885,corrupted,SPC_07_063_F001,SPC_07_063_F001_Gemini-3.1-Pro_V1lhl,place,Hongkong,Pettah,CONTRADICTED,False
+i788e7728a6,p8480d57779,original,SPC_05_044_F001,SPC_05_044_F001_Gemini-3.1-Pro_V1lhl,place,Padang,Sungei Kadut,SUPPORTED,True
+i9e7a65f362,p8480d57779,corrupted,SPC_05_044_F001,SPC_05_044_F001_Gemini-3.1-Pro_V1lhl,place,Padang,Sungei Kadut,CONTRADICTED,True
+i6ae62f7e0c,pd841d68ed7,original,SPC_08_084_F001,SPC_08_084_F001_Gemini-3.1-Pro_V1lhl,place,Keppel harbor,China,SUPPORTED,False
+iacb8dc8d5f,pd841d68ed7,corrupted,SPC_08_084_F001,SPC_08_084_F001_Gemini-3.1-Pro_V1lhl,place,Keppel harbor,China,CONTRADICTED,False
+i589af4e519,p041a9a9bfe,original,SPC_07_073_F001,SPC_07_073_F001_Gemini-3.1-Pro_V1lhl,place,British Empire,Aden,SUPPORTED,False
+ic0dc037494,p041a9a9bfe,corrupted,SPC_07_073_F001,SPC_07_073_F001_Gemini-3.1-Pro_V1lhl,place,British Empire,Aden,CONTRADICTED,False
+ie9ee522143,p6345ad9e8e,original,SPC_02_076_F001,SPC_02_076_F001_Gemini-3.1-Pro_V1lhl,place,Outer Roads,Connaught Road,SUPPORTED,False
+ide6c9940f9,p6345ad9e8e,corrupted,SPC_02_076_F001,SPC_02_076_F001_Gemini-3.1-Pro_V1lhl,place,Outer Roads,Connaught Road,CONTRADICTED,False
+i1b33032403,p61cd022623,original,SPC_02_056_F001,SPC_02_056_F001_Gemini-3.1-Pro_V1lhl,place,Esplanade,Pulo Brani,SUPPORTED,False
+i9c155126e4,p61cd022623,corrupted,SPC_02_056_F001,SPC_02_056_F001_Gemini-3.1-Pro_V1lhl,place,Esplanade,Pulo Brani,CONTRADICTED,False
+ife5495b25c,p6bd995381e,original,SPC_07_106_F001,SPC_07_106_F001_Gemini-3.1-Pro_V1lhl,place,North Boat Quay/Empress Place area,George Town,SUPPORTED,False
+if9736da5b8,p6bd995381e,corrupted,SPC_07_106_F001,SPC_07_106_F001_Gemini-3.1-Pro_V1lhl,place,North Boat Quay/Empress Place area,George Town,CONTRADICTED,False
+iac59f7800b,pec0f112269,original,SPC_02_097_F001,SPC_02_097_F001_Gemini-3.1-Pro_V1lhl,place,Beach Road,Galle Face Green,SUPPORTED,False
+i8581aa22d2,pec0f112269,corrupted,SPC_02_097_F001,SPC_02_097_F001_Gemini-3.1-Pro_V1lhl,place,Beach Road,Galle Face Green,CONTRADICTED,False
+ifda7950948,paa91ce3241,original,SPC_06_054_F001,SPC_06_054_F001_Gemini-3.1-Pro_V1lhl,place,Malaya,Colombo’s,SUPPORTED,False
+i31b01734c3,paa91ce3241,corrupted,SPC_06_054_F001,SPC_06_054_F001_Gemini-3.1-Pro_V1lhl,place,Malaya,Colombo’s,CONTRADICTED,False
+ieae973ec54,p8d46070f78,original,SPC_04_070_F001,SPC_04_070_F001_Gemini-3.1-Pro_V1lhl,place,South Asian,Upper Lake Road,SUPPORTED,False
+ib83af4fc75,p8d46070f78,corrupted,SPC_04_070_F001,SPC_04_070_F001_Gemini-3.1-Pro_V1lhl,place,South Asian,Upper Lake Road,CONTRADICTED,False
+i4ef6df41ef,p974c1558f2,original,SPC_03_025_F001,SPC_03_025_F001_Gemini-3.1-Pro_V1lhl,place,Singapore River mouth,CHANGE ALLEY,SUPPORTED,False
+i26f189f6c1,p974c1558f2,corrupted,SPC_03_025_F001,SPC_03_025_F001_Gemini-3.1-Pro_V1lhl,place,Singapore River mouth,CHANGE ALLEY,CONTRADICTED,False
+i401ace1e0c,pfad4b51c42,original,SPC_04_112_F001,SPC_04_112_F001_Gemini-3.1-Pro_V1lhl,place,modern-day Sri Lanka,Victoria Street,SUPPORTED,False
+ife52b4f8a6,pfad4b51c42,corrupted,SPC_04_112_F001,SPC_04_112_F001_Gemini-3.1-Pro_V1lhl,place,modern-day Sri Lanka,Victoria Street,CONTRADICTED,False
+i639443e9d9,pd34997031d,original,SPC_04_059_F001,SPC_04_059_F001_Gemini-3.1-Pro_V1lhl,place,Burma,High Street/Parliament Lane,SUPPORTED,False
+ieaacc5ad32,pd34997031d,corrupted,SPC_04_059_F001,SPC_04_059_F001_Gemini-3.1-Pro_V1lhl,place,Burma,High Street/Parliament Lane,CONTRADICTED,False
+i3589fefeed,p32561ff8f5,original,SPC_08_004_F001,SPC_08_004_F001_Gemini-3.1-Pro_V1lhl,place,Fullerton Square,China,SUPPORTED,False
+i9f9a3370a7,p32561ff8f5,corrupted,SPC_08_004_F001,SPC_08_004_F001_Gemini-3.1-Pro_V1lhl,place,Fullerton Square,China,CONTRADICTED,False
+i79918863c2,pd1a31550c3,original,SPC_08_027_F001,SPC_08_027_F001_Gemini-3.1-Pro_V1lhl,place,North Bridge Road,Straits,SUPPORTED,True
+ie071680bcc,pd1a31550c3,corrupted,SPC_08_027_F001,SPC_08_027_F001_Gemini-3.1-Pro_V1lhl,place,North Bridge Road,Straits,CONTRADICTED,True
+ib812328aee,p3ab9f3ab5e,original,SPC_02_129_F001,SPC_02_129_F001_Gemini-3.1-Pro_V1lhl,place,North Bridge Road,Japan,SUPPORTED,False
+i883adcf286,p3ab9f3ab5e,corrupted,SPC_02_129_F001,SPC_02_129_F001_Gemini-3.1-Pro_V1lhl,place,North Bridge Road,Japan,CONTRADICTED,False
+ib47c1f7cf0,p206923bd71,original,SPC_02_023_F001,SPC_02_023_F001_Gemini-3.1-Pro_V1lhl,place,mouth of the Singapore River,Cecil Street,SUPPORTED,True
+i0ca466ea27,p206923bd71,corrupted,SPC_02_023_F001,SPC_02_023_F001_Gemini-3.1-Pro_V1lhl,place,mouth of the Singapore River,Cecil Street,CONTRADICTED,True
+i83d41bcfd0,pfcdd596fb4,original,SPC_06_028_F001,SPC_06_028_F001_Gemini-3.1-Pro_V1lhl,place,Chinatown district,Bogambara Lake,SUPPORTED,False
+iaa11f944e9,pfcdd596fb4,corrupted,SPC_06_028_F001,SPC_06_028_F001_Gemini-3.1-Pro_V1lhl,place,Chinatown district,Bogambara Lake,CONTRADICTED,False
+ic00a07441f,p6850b7f738,original,SPC_04_149_F001,SPC_04_149_F001_Gemini-3.1-Pro_V1lhl,place,Red Sea route,Esplanade,SUPPORTED,False
+ia61382eca9,p6850b7f738,corrupted,SPC_04_149_F001,SPC_04_149_F001_Gemini-3.1-Pro_V1lhl,place,Red Sea route,Esplanade,CONTRADICTED,False
+ic35b43be7d,p4a3b7dad40,original,SPC_07_029_F001,SPC_07_029_F001_Gemini-3.1-Pro_V1lhl,place,Collyer Quay,St. James promontory,SUPPORTED,False
+i1bc52cb74a,p4a3b7dad40,corrupted,SPC_07_029_F001,SPC_07_029_F001_Gemini-3.1-Pro_V1lhl,place,Collyer Quay,St. James promontory,CONTRADICTED,False
+i2cd8c656d9,p44973f2f0c,original,SPC_08_068_F001,SPC_08_068_F001_Gemini-3-Pro_V1lhl,place,Singapore River,Farrer Park,SUPPORTED,False
+ib01760fafc,p44973f2f0c,corrupted,SPC_08_068_F001,SPC_08_068_F001_Gemini-3-Pro_V1lhl,place,Singapore River,Farrer Park,CONTRADICTED,False
+ib9d94d3a54,pa54b68beca,original,SPC_03_038_F001,SPC_03_038_F001_Gemini-3.1-Pro_V1lhl,place,Robinson Road,Sennett Estate,SUPPORTED,False
+ib88c849c09,pa54b68beca,corrupted,SPC_03_038_F001,SPC_03_038_F001_Gemini-3.1-Pro_V1lhl,place,Robinson Road,Sennett Estate,CONTRADICTED,False
+i6e7f51221c,p88b8c8663a,original,SPC_07_178_F001,SPC_07_178_F001_Gemini-3.1-Pro_V1lhl,place,Southeast Asia,Alkaff Lake Gardens,SUPPORTED,False
+ie44eafeb16,p88b8c8663a,corrupted,SPC_07_178_F001,SPC_07_178_F001_Gemini-3.1-Pro_V1lhl,place,Southeast Asia,Alkaff Lake Gardens,CONTRADICTED,False
+ieeab1cf411,p2cb7474218,original,SPC_02_093_F001,SPC_02_093_F001_Gemini-3.1-Pro_V1lhl,place,Padang,Pulau Tikus,SUPPORTED,False
+i802bc03061,p2cb7474218,corrupted,SPC_02_093_F001,SPC_02_093_F001_Gemini-3.1-Pro_V1lhl,place,Padang,Pulau Tikus,CONTRADICTED,False
+i54bdfb19e5,p6947335d9a,original,SPC_08_015_F001,SPC_08_015_F001_Gemini-3.1-Pro_V1lhl,place,Malaya,Kangchenjunga range,SUPPORTED,False
+i00baedc6f1,p6947335d9a,corrupted,SPC_08_015_F001,SPC_08_015_F001_Gemini-3.1-Pro_V1lhl,place,Malaya,Kangchenjunga range,CONTRADICTED,False
+i974c5c9e08,pd86c784737,original,SPC_07_030_F001,SPC_07_030_F001_Gemini-3.1-Pro_V1lhl,place,Esplanade,Qutb complex,SUPPORTED,True
+ifef7d60812,pd86c784737,corrupted,SPC_07_030_F001,SPC_07_030_F001_Gemini-3.1-Pro_V1lhl,place,Esplanade,Qutb complex,CONTRADICTED,True
+i0f80cde748,pe5071948f0,original,SPC_04_099_F001,SPC_04_099_F001_Gemini-3.1-Pro_V1lhl,place,Sri Lanka,Tanjong Pagar,SUPPORTED,False
+ibbc71b2006,pe5071948f0,corrupted,SPC_04_099_F001,SPC_04_099_F001_Gemini-3.1-Pro_V1lhl,place,Sri Lanka,Tanjong Pagar,CONTRADICTED,False
+ie4239736f8,pb237da39b8,original,SPC_07_088_F001,SPC_07_088_F001_Gemini-3.1-Pro_V1lhl,place,Rock of Gibraltar,Chulia Street,SUPPORTED,False
+i9c6ee4d03c,pb237da39b8,corrupted,SPC_07_088_F001,SPC_07_088_F001_Gemini-3.1-Pro_V1lhl,place,Rock of Gibraltar,Chulia Street,CONTRADICTED,False
+ie27861ade7,p520a0dcbf7,original,SPC_05_014_F001,SPC_05_014_F001_Gemini-3.1-Pro_V1lhl,place,central area of Singapore,United Provinces,SUPPORTED,False
+ie0f5c5ae5f,p520a0dcbf7,corrupted,SPC_05_014_F001,SPC_05_014_F001_Gemini-3.1-Pro_V1lhl,place,central area of Singapore,United Provinces,CONTRADICTED,False
+i02b8e6ec5a,p1cc8a909a4,original,SPC_05_167_F001,SPC_05_167_F001_Gemini-3.1-Pro_V1lhl,place,Inner/Outer Roads,Angkor Thom,SUPPORTED,False
+id79e271fca,p1cc8a909a4,corrupted,SPC_05_167_F001,SPC_05_167_F001_Gemini-3.1-Pro_V1lhl,place,Inner/Outer Roads,Angkor Thom,CONTRADICTED,False
+i033cb8e828,p15a990bc79,original,SPC_04_030_F001,SPC_04_030_F001_Gemini-3.1-Pro_V1lhl,place,Yangon,HIGH STREET,SUPPORTED,False
+i65d4a5f11c,p15a990bc79,corrupted,SPC_04_030_F001,SPC_04_030_F001_Gemini-3.1-Pro_V1lhl,place,Yangon,HIGH STREET,CONTRADICTED,False
+ic4565c462c,ped87aab7cb,original,SPC_05_125_F001,SPC_05_125_F001_Gemini-3.1-Pro_V1lhl,place,Blackmore Drive,St. James promontory,SUPPORTED,False
+id3dd22e39e,ped87aab7cb,corrupted,SPC_05_125_F001,SPC_05_125_F001_Gemini-3.1-Pro_V1lhl,place,Blackmore Drive,St. James promontory,CONTRADICTED,False
+i57b8b48cdf,pe8659f1205,original,SPC_07_097_F001,SPC_07_097_F001_Gemini-3.1-Pro_V1lhl,place,Chinatown,BENTOTA,SUPPORTED,False
+i72d38f1808,pe8659f1205,corrupted,SPC_07_097_F001,SPC_07_097_F001_Gemini-3.1-Pro_V1lhl,place,Chinatown,BENTOTA,CONTRADICTED,False
+idebfaababf,pcdd2a669ba,original,SPC_04_051_F001,SPC_04_051_F001_Gemini-3.1-Pro_V1lhl,place,modern-day Myanmar,Dhoby Ghaut,SUPPORTED,False
+ie8f3773586,pcdd2a669ba,corrupted,SPC_04_051_F001,SPC_04_051_F001_Gemini-3.1-Pro_V1lhl,place,modern-day Myanmar,Dhoby Ghaut,CONTRADICTED,False
+i2367957dba,pf9b835ff6b,original,SPC_06_015_F001,SPC_06_015_F001_Gemini-3.1-Pro_V1lhl,place,Hylam Street and Malay Street,Crown Colonies,SUPPORTED,False
+i15fc5d48de,pf9b835ff6b,corrupted,SPC_06_015_F001,SPC_06_015_F001_Gemini-3.1-Pro_V1lhl,place,Hylam Street and Malay Street,Crown Colonies,CONTRADICTED,False
+i3e09bb60e0,pfdca37a434,original,SPC_04_115_F001,SPC_04_115_F001_Gemini-3.1-Pro_V1lhl,place,Fort district,Serangoon area,SUPPORTED,False
+i47fa551d74,pfdca37a434,corrupted,SPC_04_115_F001,SPC_04_115_F001_Gemini-3.1-Pro_V1lhl,place,Fort district,Serangoon area,CONTRADICTED,False
+i6ac4d4ade2,pb7b53c80d7,original,SPC_05_043_F001,SPC_05_043_F001_Gemini-3.1-Pro_V1lhl,place,Straits Settlements,Borneo,SUPPORTED,False
+i8cc75a3a5c,pb7b53c80d7,corrupted,SPC_05_043_F001,SPC_05_043_F001_Gemini-3.1-Pro_V1lhl,place,Straits Settlements,Borneo,CONTRADICTED,False
+i054aca545c,pbf0f23dad5,original,SPC_02_042_F001,SPC_02_042_F001_Gemini-3.1-Pro_V1lhl,place,Singapore River mouth,Queen Street,SUPPORTED,False
+icb6ef44e3a,pbf0f23dad5,corrupted,SPC_02_042_F001,SPC_02_042_F001_Gemini-3.1-Pro_V1lhl,place,Singapore River mouth,Queen Street,CONTRADICTED,False
+ib5fcf68a5f,p451c82a93a,original,SPC_07_059_F001,SPC_07_059_F001_Gemini-3.1-Pro_V1lhl,place,Coleman Street,Outer Roads,SUPPORTED,False
+i740c83e170,p451c82a93a,corrupted,SPC_07_059_F001,SPC_07_059_F001_Gemini-3.1-Pro_V1lhl,place,Coleman Street,Outer Roads,CONTRADICTED,False
+i6b1edf7ce6,p77149a7b2f,original,SPC_04_024_F001,SPC_04_024_F001_Gemini-3.1-Pro_V1lhl,place,Myanmar,Dempsey Hill,SUPPORTED,False
+i4621bc28b1,p77149a7b2f,corrupted,SPC_04_024_F001,SPC_04_024_F001_Gemini-3.1-Pro_V1lhl,place,Myanmar,Dempsey Hill,CONTRADICTED,False
+icb6370c7f1,p6b153b86c2,original,SPC_07_010_F001,SPC_07_010_F001_Gemini-3.1-Pro_V1lhl,place,Singapore River,"Kandy, Sri Lanka",SUPPORTED,False
+i442f3bc6fb,p6b153b86c2,corrupted,SPC_07_010_F001,SPC_07_010_F001_Gemini-3.1-Pro_V1lhl,place,Singapore River,"Kandy, Sri Lanka",CONTRADICTED,False
+i59988a76f9,pfd42d63883,original,SPC_02_031_F001,SPC_02_031_F001_Gemini-3.1-Pro_V1lhl,place,Southeast Asian,Colombo Street,SUPPORTED,True
+i07596cd6b5,pfd42d63883,corrupted,SPC_02_031_F001,SPC_02_031_F001_Gemini-3.1-Pro_V1lhl,place,Southeast Asian,Colombo Street,CONTRADICTED,True
+id3f22c5033,pa251df35d4,original,SPC_02_063_F001,SPC_02_063_F001_Gemini-3-Pro_V1lhl,place,Commercial Square,Marseille,SUPPORTED,True
+icf35ae8461,pa251df35d4,corrupted,SPC_02_063_F001,SPC_02_063_F001_Gemini-3-Pro_V1lhl,place,Commercial Square,Marseille,CONTRADICTED,True
+i424e1ca4c7,pe52bec9e2d,original,SPC_04_063_F001,SPC_04_063_F001_Gemini-3.1-Pro_V1lhl,place,modern-day Sri Lanka,Southeast Asia or East Asia,SUPPORTED,False
+i92197f1c2c,pe52bec9e2d,corrupted,SPC_04_063_F001,SPC_04_063_F001_Gemini-3.1-Pro_V1lhl,place,modern-day Sri Lanka,Southeast Asia or East Asia,CONTRADICTED,False
+i6b3e965215,p2e974a65d0,original,SPC_06_176_F001,SPC_06_176_F001_Gemini-3.1-Pro_V1lhl,place,Dutch East Indies,"820, GEYLANG ROAD",SUPPORTED,False
+i45e90d206a,p2e974a65d0,corrupted,SPC_06_176_F001,SPC_06_176_F001_Gemini-3.1-Pro_V1lhl,place,Dutch East Indies,"820, GEYLANG ROAD",CONTRADICTED,False
+ic010c65c91,p334b08db4d,original,SPC_02_137_F001,SPC_02_137_F001_Gemini-3.1-Pro_V1lhl,place,Esplanade,Gibraltar,SUPPORTED,True
+i591136d5f1,p334b08db4d,corrupted,SPC_02_137_F001,SPC_02_137_F001_Gemini-3.1-Pro_V1lhl,place,Esplanade,Gibraltar,CONTRADICTED,True
+i032fdfeb6b,pfd085a1aaa,original,SPC_07_129_F001,SPC_07_129_F001_Gemini-3-Pro_V1lhl,place,Straits Settlements,Indien,SUPPORTED,True
+i20b801abcf,pfd085a1aaa,corrupted,SPC_07_129_F001,SPC_07_129_F001_Gemini-3-Pro_V1lhl,place,Straits Settlements,Indien,CONTRADICTED,True
+i2ba7af6332,p14b62f4759,original,SPC_03_044_F001,SPC_03_044_F001_Gemini-3.1-Pro_V1lhl,place,Marina Bay financial district,Neil Road,SUPPORTED,False
+i98f894f7a8,p14b62f4759,corrupted,SPC_03_044_F001,SPC_03_044_F001_Gemini-3.1-Pro_V1lhl,place,Marina Bay financial district,Neil Road,CONTRADICTED,False
+iee7614c682,p22823aa385,original,SPC_04_116_F001,SPC_04_116_F001_Gemini-3.1-Pro_V1lhl,place,British Ceylon,America,SUPPORTED,False
+i1960526b58,p22823aa385,corrupted,SPC_04_116_F001,SPC_04_116_F001_Gemini-3.1-Pro_V1lhl,place,British Ceylon,America,CONTRADICTED,False
+ide9eddbde7,pdff14716ca,original,SPC_04_073_F001,SPC_04_073_F001_Gemini-3.1-Pro_V1lhl,place,South Asia,Geylang,SUPPORTED,False
+i87c6043aac,pdff14716ca,corrupted,SPC_04_073_F001,SPC_04_073_F001_Gemini-3.1-Pro_V1lhl,place,South Asia,Geylang,CONTRADICTED,False
+i554f61ac96,p580dd99348,original,SPC_06_059_F001,SPC_06_059_F001_Gemini-3.1-Pro_V1lhl,place,Dutch East Indies,BOMBAY,SUPPORTED,False
+ib19dc70fec,p580dd99348,corrupted,SPC_06_059_F001,SPC_06_059_F001_Gemini-3.1-Pro_V1lhl,place,Dutch East Indies,BOMBAY,CONTRADICTED,False
+if1b110bfa4,pb3fa839a7e,original,SPC_07_185_F001,SPC_07_185_F001_Gemini-3.1-Pro_V1lhl,place,Malay state of Johor,Ayutthaya,SUPPORTED,False
+i72ca5f9db8,pb3fa839a7e,corrupted,SPC_07_185_F001,SPC_07_185_F001_Gemini-3.1-Pro_V1lhl,place,Malay state of Johor,Ayutthaya,CONTRADICTED,False
+ib4955fae13,p20f5cde544,original,SPC_04_053_F001,SPC_04_053_F001_Gemini-3.1-Pro_V1lhl,place,Kandawgyi Lake,Observatory Hill,SUPPORTED,False
+ie1fe22278f,p20f5cde544,corrupted,SPC_04_053_F001,SPC_04_053_F001_Gemini-3.1-Pro_V1lhl,place,Kandawgyi Lake,Observatory Hill,CONTRADICTED,False
+i49d30fb242,p63e90963c6,original,SPC_08_031_F001,SPC_08_031_F001_Gemini-3-Pro_V1lhl,place,Malacca,Woodsville,SUPPORTED,True
+i8512536beb,p63e90963c6,corrupted,SPC_08_031_F001,SPC_08_031_F001_Gemini-3-Pro_V1lhl,place,Malacca,Woodsville,CONTRADICTED,True
+ia4ad0e4467,pd3027cb76f,original,SPC_04_026_F001,SPC_04_026_F001_Gemini-3.1-Pro_V1lhl,place,British India,Kolkata,SUPPORTED,False
+i2f34e28357,pd3027cb76f,corrupted,SPC_04_026_F001,SPC_04_026_F001_Gemini-3.1-Pro_V1lhl,place,British India,Kolkata,CONTRADICTED,False
+i30bca01ea8,p69919170e5,original,SPC_07_049_F001,SPC_07_049_F001_Gemini-3-Pro_V1lhl,place,Singapore River,Pulau Brani,SUPPORTED,False
+i6e1cfe01b8,p69919170e5,corrupted,SPC_07_049_F001,SPC_07_049_F001_Gemini-3-Pro_V1lhl,place,Singapore River,Pulau Brani,CONTRADICTED,False
+ic5c843fa20,p0c440a2065,original,SPC_04_154_F001,SPC_04_154_F001_Gemini-3.1-Pro_V1lhl,place,Arabian Peninsula,downtown Rangoon,SUPPORTED,False
+ib4eb3843a8,p0c440a2065,corrupted,SPC_04_154_F001,SPC_04_154_F001_Gemini-3.1-Pro_V1lhl,place,Arabian Peninsula,downtown Rangoon,CONTRADICTED,False
+ibcd80e75fd,p610bda15a7,original,SPC_02_021_F001,SPC_02_021_F001_Gemini-3.1-Pro_V1lhl,place,Singapore River,Temple Mount,SUPPORTED,False
+i7c5a52bf5c,p610bda15a7,corrupted,SPC_02_021_F001,SPC_02_021_F001_Gemini-3.1-Pro_V1lhl,place,Singapore River,Temple Mount,CONTRADICTED,False
+i9ef90e2866,p82ccdf3eb0,original,SPC_02_078_F001,SPC_02_078_F001_Gemini-3.1-Pro_V1lhl,place,outer roads,"Yangon, Myanmar",SUPPORTED,False
+i6b51734a49,p82ccdf3eb0,corrupted,SPC_02_078_F001,SPC_02_078_F001_Gemini-3.1-Pro_V1lhl,place,outer roads,"Yangon, Myanmar",CONTRADICTED,False
+id585e389f9,p1c98b4ad5e,original,SPC_04_131_F001,SPC_04_131_F001_Gemini-3.1-Pro_V1lhl,place,Deccan region,Southeast Asia or East Asia,SUPPORTED,False
+idde4f4716c,p1c98b4ad5e,corrupted,SPC_04_131_F001,SPC_04_131_F001_Gemini-3.1-Pro_V1lhl,place,Deccan region,Southeast Asia or East Asia,CONTRADICTED,False
+i2933893490,pb32211c361,original,SPC_05_027_F001,SPC_05_027_F001_Gemini-3.1-Pro_V1lhl,place,Tanglin Barracks estate,Galle Face Green,SUPPORTED,False
+i4e875622fc,pb32211c361,corrupted,SPC_05_027_F001,SPC_05_027_F001_Gemini-3.1-Pro_V1lhl,place,Tanglin Barracks estate,Galle Face Green,CONTRADICTED,False
+i9514693f36,p6c49a7e31c,original,SPC_02_140_F001,SPC_02_140_F001_Gemini-3.1-Pro_V1lhl,place,Singapore River,Rue de Galle,SUPPORTED,False
+ic668f04a7c,p6c49a7e31c,corrupted,SPC_02_140_F001,SPC_02_140_F001_Gemini-3.1-Pro_V1lhl,place,Singapore River,Rue de Galle,CONTRADICTED,False
+i34b663b3e3,p2cf898232a,original,SPC_04_054_F001,SPC_04_054_F001_Gemini-3.1-Pro_V1lhl,place,lower Burma,Rome,SUPPORTED,False
+ib37094ad0c,p2cf898232a,corrupted,SPC_04_054_F001,SPC_04_054_F001_Gemini-3.1-Pro_V1lhl,place,lower Burma,Rome,CONTRADICTED,False
+i318a8d2957,pccc460a818,original,SPC_04_057_F001,SPC_04_057_F001_Gemini-3.1-Pro_V1lhl,place,Myanmar,South Bridge road,SUPPORTED,False
+idd6873f8ec,pccc460a818,corrupted,SPC_04_057_F001,SPC_04_057_F001_Gemini-3.1-Pro_V1lhl,place,Myanmar,South Bridge road,CONTRADICTED,False
+iff63715932,pec320b7f22,original,SPC_05_203_F001,SPC_05_203_F001_Gemini-3.1-Pro_V1lhl,place,Fort Canning,Sophia Road,SUPPORTED,False
+ic40af2a1ea,pec320b7f22,corrupted,SPC_05_203_F001,SPC_05_203_F001_Gemini-3.1-Pro_V1lhl,place,Fort Canning,Sophia Road,CONTRADICTED,False
+i58ecd1870f,pea72ad7144,original,SPC_04_053_F001,SPC_04_053_F001_Gemini-3.1-Pro_V1lhl,place,Yangon,Marina Bay financial district,SUPPORTED,False
+i30ef268ba4,pea72ad7144,corrupted,SPC_04_053_F001,SPC_04_053_F001_Gemini-3.1-Pro_V1lhl,place,Yangon,Marina Bay financial district,CONTRADICTED,False
+i7f8c1b12f6,pcdde3f4ec1,original,SPC_06_010_F001,SPC_06_010_F001_Gemini-3.1-Pro_V1lhl,place,Anson Road,Collyer Quay,SUPPORTED,False
+i00d9724740,pcdde3f4ec1,corrupted,SPC_06_010_F001,SPC_06_010_F001_Gemini-3.1-Pro_V1lhl,place,Anson Road,Collyer Quay,CONTRADICTED,False
+i34ac6ddea5,p14c2b88c7f,original,SPC_08_079_F001,SPC_08_079_F001_Gemini-3.1-Pro_V1gxy,place,southern coast of early Singapore,Penang,SUPPORTED,False
+ic9f3caee1d,p14c2b88c7f,corrupted,SPC_08_079_F001,SPC_08_079_F001_Gemini-3.1-Pro_V1gxy,place,southern coast of early Singapore,Penang,CONTRADICTED,False

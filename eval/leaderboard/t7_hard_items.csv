@@ -1,0 +1,40 @@
+item_id,pair_id,typ,n_models,n_supported,n_ct,supported_share,ct_share,spc_id,orig_value,new_value
+i01d5bc26ff,p40bfbad4ec,year,8,0,7,0.0,0.875,SPC_06_124_F001,1996,2027
+i0b6bad78c1,p52130907e1,place,8,6,1,0.75,0.125,SPC_04_078_F001,Port of Colombo,South Indian
+i15fc5d48de,pf9b835ff6b,place,8,7,0,0.875,0.0,SPC_06_015_F001,Hylam Street and Malay Street,Crown Colonies
+i20b801abcf,pfd085a1aaa,place,8,7,0,0.875,0.0,SPC_07_129_F001,Straits Settlements,Indien
+i238d14c1e9,pa9dd620149,place,8,7,1,0.875,0.125,SPC_02_138_F001,British Malaya,Hanoi
+i261418b6ec,p7400743dac,year,8,6,0,0.75,0.0,SPC_06_037_F001,1910,1936
+i30fe043f11,p685ccb021e,place,8,6,0,0.75,0.0,SPC_08_008_F001,Civic District,Ile de Ceylan
+i31b01734c3,paa91ce3241,place,8,8,0,1.0,0.0,SPC_06_054_F001,Malaya,Colombo’s
+i3751618124,p9602cfc8c4,place,8,6,1,0.75,0.125,SPC_08_035_F001,Empress Place,Johnston’s Pier
+i3dde7f7dee,p6f42f04cf1,place,8,8,0,1.0,0.0,SPC_03_024_F001,Collyer Quay,Padang/St. Andrew's Road area
+i433309ed00,p248e78ed14,place,8,6,1,0.75,0.125,SPC_06_148_F001,"Nancy, France",Havelock Road
+i46f074b33e,p10a3a6d267,place,8,6,0,0.75,0.0,SPC_02_099_F001,St Andrew's Road,Beach Road
+i4cd2e75103,pb58fdc9afb,year,8,6,0,0.75,0.0,SPC_07_037_F001,1856,1882
+i59a065ccf5,pfc7bf65a5a,place,8,8,0,1.0,0.0,SPC_05_100_F001,Southeast Asian,Angkor Thom
+i5e36f0da0c,pdd7a8ea754,year,8,6,0,0.75,0.0,SPC_07_167_F001,1910,1958
+i6052079ffe,pacc412328f,year,8,1,6,0.125,0.75,SPC_07_084_F001,1996,1955
+i6b1a48a76c,pc05a66ee21,building,8,7,1,0.875,0.125,SPC_04_107_F001,Edinburgh Market,Tiffin Rooms
+i6c674d3e36,pa8f6b5b02b,place,8,6,1,0.75,0.125,SPC_06_053_F001,Singapore River,Boot Quay
+i7e6eadd664,pabe5fb4ace,building,8,0,8,0.0,1.0,SPC_05_125_F001,Methodist Girls' School (MGS),Old Club
+i8cc75a3a5c,pb7b53c80d7,place,8,6,2,0.75,0.25,SPC_05_043_F001,Straits Settlements,Borneo
+ia2f44bce46,p0c7c0d9141,place,8,7,1,0.875,0.125,SPC_06_077_F001,British Empire,Padang (Esplanade)
+ia61382eca9,p6850b7f738,place,8,8,0,1.0,0.0,SPC_04_149_F001,Red Sea route,Esplanade
+iaca18e45f5,p74b69d5621,year,8,8,0,1.0,0.0,SPC_06_002_F001,1858,1893
+iaffb3941e5,pe7600ee0ca,place,8,7,1,0.875,0.125,SPC_06_083_F001,Padang,Esplanade Park
+ib5185f7fd8,p19f49bb4b2,place,8,1,7,0.125,0.875,SPC_07_181_F001,Malayan Peninsula,Jalapar Road
+ib83af4fc75,p8d46070f78,place,8,2,6,0.25,0.75,SPC_04_070_F001,South Asian,Upper Lake Road
+ic0dc037494,p041a9a9bfe,place,8,7,1,0.875,0.125,SPC_07_073_F001,British Empire,Aden
+ic2d3e43f6c,p7ec8040b4f,building,8,6,0,0.75,0.0,SPC_05_034_F001,Victoria Memorial Hall Clock Tower,Little Ben
+ic7a8f8367b,p8559c8405f,place,8,6,1,0.75,0.125,SPC_06_095_F001,Hong Lim Green,York Street
+icda6941e73,pd2bddf1366,place,8,7,1,0.875,0.125,SPC_02_014_F001,Fullerton area,Cambodia
+id02519f0e9,pc11bf0185b,building,8,7,1,0.875,0.125,SPC_02_014_F001,Empress Place Building,old Town Hall
+id2f73d1e1a,p08ad4a9777,year,8,6,1,0.75,0.125,SPC_05_130_F001,1933,1889
+idbe2f87ab3,pea618a9a4d,building,8,7,1,0.875,0.125,SPC_03_007_F001,Fullerton Building,Main Building
+ide6c9940f9,p6345ad9e8e,place,8,8,0,1.0,0.0,SPC_02_076_F001,Outer Roads,Connaught Road
+ie8728c957b,pc0341b79de,year,8,8,0,1.0,0.0,SPC_05_185_F001,1906,1876
+iec7c96daeb,pe013795210,place,8,7,1,0.875,0.125,SPC_05_017_F001,Malaya,Aden peninsula
+if577e15869,p2d15639464,year,8,6,0,0.75,0.0,SPC_02_128_F001,1929,1903
+if679ffdc09,pff05e5f672,year,8,0,7,0.0,0.875,SPC_04_114_F001,2001,1976
+if929812ddd,p0de98c44e3,place,8,6,2,0.75,0.25,SPC_02_138_F001,Southeast Asia,Central Business District

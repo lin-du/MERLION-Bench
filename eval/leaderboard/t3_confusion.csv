@@ -1,0 +1,380 @@
+model,gold_country,pred_country,n
+m1_gpt,India,India,8
+m1_gpt,India,Myanmar,1
+m1_gpt,India,Singapore,1
+m1_gpt,Indonesia,Indonesia,1
+m1_gpt,Indonesia,Malaysia,1
+m1_gpt,Israel,Israel,1
+m1_gpt,Malaysia,Ghana,1
+m1_gpt,Malaysia,Indonesia,1
+m1_gpt,Malaysia,Malaysia,2
+m1_gpt,Malaysia,Philippines,1
+m1_gpt,Malaysia,Singapore,4
+m1_gpt,Myanmar,Bosnia And Herzegovina,1
+m1_gpt,Myanmar,Central African Republic,1
+m1_gpt,Myanmar,Indonesia,2
+m1_gpt,Myanmar,Malaysia,2
+m1_gpt,Myanmar,Myanmar,16
+m1_gpt,Myanmar,Singapore,4
+m1_gpt,Myanmar,United Kingdom,1
+m1_gpt,Myanmar,United States,1
+m1_gpt,Singapore,Algeria,1
+m1_gpt,Singapore,Brunei,1
+m1_gpt,Singapore,China,3
+m1_gpt,Singapore,Guyana,1
+m1_gpt,Singapore,India,1
+m1_gpt,Singapore,Indonesia,5
+m1_gpt,Singapore,Malaysia,5
+m1_gpt,Singapore,Myanmar,6
+m1_gpt,Singapore,Papua New Guinea,1
+m1_gpt,Singapore,Philippines,3
+m1_gpt,Singapore,Russia,1
+m1_gpt,Singapore,Singapore,82
+m1_gpt,Singapore,Sri Lanka,9
+m1_gpt,Singapore,Tanzania,1
+m1_gpt,Singapore,Vietnam,1
+m1_gpt,Sri Lanka,Brazil,1
+m1_gpt,Sri Lanka,Comoros,1
+m1_gpt,Sri Lanka,Guatemala,1
+m1_gpt,Sri Lanka,India,2
+m1_gpt,Sri Lanka,Indonesia,1
+m1_gpt,Sri Lanka,Malaysia,2
+m1_gpt,Sri Lanka,Myanmar,1
+m1_gpt,Sri Lanka,Seychelles,1
+m1_gpt,Sri Lanka,Singapore,16
+m1_gpt,Sri Lanka,South Africa,1
+m1_gpt,Sri Lanka,Sri Lanka,34
+m1_gpt,Sri Lanka,Thailand,1
+m1_gpt,Yemen,India,1
+m1_gpt,Yemen,Mauritius,3
+m1_gpt,Yemen,Pakistan,1
+m1_gpt,Yemen,Yemen,3
+m2_claude,India,India,9
+m2_claude,India,Singapore,1
+m2_claude,Indonesia,Indonesia,2
+m2_claude,Israel,Israel,1
+m2_claude,Malaysia,India,1
+m2_claude,Malaysia,Indonesia,2
+m2_claude,Malaysia,Jamaica,1
+m2_claude,Malaysia,Malaysia,1
+m2_claude,Malaysia,Singapore,2
+m2_claude,Malaysia,Sri Lanka,1
+m2_claude,Malaysia,Vietnam,1
+m2_claude,Myanmar,China,1
+m2_claude,Myanmar,Ecuador,1
+m2_claude,Myanmar,India,4
+m2_claude,Myanmar,Japan,1
+m2_claude,Myanmar,Myanmar,18
+m2_claude,Myanmar,Philippines,1
+m2_claude,Myanmar,Russia,1
+m2_claude,Myanmar,Thailand,1
+m2_claude,Singapore,Australia,2
+m2_claude,Singapore,China,4
+m2_claude,Singapore,Egypt,1
+m2_claude,Singapore,Fiji,1
+m2_claude,Singapore,France,2
+m2_claude,Singapore,Germany,1
+m2_claude,Singapore,India,14
+m2_claude,Singapore,Indonesia,12
+m2_claude,Singapore,Japan,1
+m2_claude,Singapore,Madagascar,1
+m2_claude,Singapore,Malaysia,4
+m2_claude,Singapore,Myanmar,3
+m2_claude,Singapore,Philippines,9
+m2_claude,Singapore,Singapore,55
+m2_claude,Singapore,Sri Lanka,3
+m2_claude,Singapore,Thailand,3
+m2_claude,Singapore,United Kingdom,1
+m2_claude,Singapore,Vietnam,4
+m2_claude,Sri Lanka,Germany,1
+m2_claude,Sri Lanka,India,9
+m2_claude,Sri Lanka,Indonesia,3
+m2_claude,Sri Lanka,Myanmar,1
+m2_claude,Sri Lanka,Philippines,3
+m2_claude,Sri Lanka,Samoa,1
+m2_claude,Sri Lanka,Sri Lanka,44
+m2_claude,Yemen,Egypt,1
+m2_claude,Yemen,India,1
+m2_claude,Yemen,Pakistan,1
+m2_claude,Yemen,Yemen,5
+m3_geminipro,India,India,10
+m3_geminipro,Indonesia,Indonesia,2
+m3_geminipro,Israel,Israel,1
+m3_geminipro,Malaysia,India,2
+m3_geminipro,Malaysia,Indonesia,2
+m3_geminipro,Malaysia,Jamaica,1
+m3_geminipro,Malaysia,Malaysia,2
+m3_geminipro,Malaysia,Philippines,1
+m3_geminipro,Malaysia,Singapore,1
+m3_geminipro,Myanmar,India,3
+m3_geminipro,Myanmar,Myanmar,21
+m3_geminipro,Myanmar,Russia,1
+m3_geminipro,Myanmar,Singapore,3
+m3_geminipro,Singapore,Brazil,1
+m3_geminipro,Singapore,Brunei,1
+m3_geminipro,Singapore,Chile,1
+m3_geminipro,Singapore,France,1
+m3_geminipro,Singapore,India,2
+m3_geminipro,Singapore,Indonesia,5
+m3_geminipro,Singapore,Malaysia,2
+m3_geminipro,Singapore,Singapore,99
+m3_geminipro,Singapore,Sri Lanka,7
+m3_geminipro,Singapore,Unknown,1
+m3_geminipro,Singapore,Vietnam,1
+m3_geminipro,Sri Lanka,India,7
+m3_geminipro,Sri Lanka,Indonesia,3
+m3_geminipro,Sri Lanka,Singapore,2
+m3_geminipro,Sri Lanka,Sri Lanka,50
+m3_geminipro,Yemen,Egypt,1
+m3_geminipro,Yemen,India,1
+m3_geminipro,Yemen,Yemen,6
+m4_geminiflash,India,India,9
+m4_geminiflash,India,Singapore,1
+m4_geminiflash,Indonesia,Malaysia,1
+m4_geminiflash,Indonesia,Philippines,1
+m4_geminiflash,Israel,Israel,1
+m4_geminiflash,Malaysia,India,1
+m4_geminiflash,Malaysia,Indonesia,1
+m4_geminiflash,Malaysia,Malaysia,1
+m4_geminiflash,Malaysia,Singapore,6
+m4_geminiflash,Myanmar,India,1
+m4_geminiflash,Myanmar,Mexico,1
+m4_geminiflash,Myanmar,Myanmar,19
+m4_geminiflash,Myanmar,Philippines,1
+m4_geminiflash,Myanmar,Poland,1
+m4_geminiflash,Myanmar,Singapore,4
+m4_geminiflash,Myanmar,Thailand,1
+m4_geminiflash,Singapore,Argentina,1
+m4_geminiflash,Singapore,Cambodia,1
+m4_geminiflash,Singapore,India,2
+m4_geminiflash,Singapore,Indonesia,2
+m4_geminiflash,Singapore,Malaysia,1
+m4_geminiflash,Singapore,Philippines,1
+m4_geminiflash,Singapore,Singapore,111
+m4_geminiflash,Singapore,Thailand,1
+m4_geminiflash,Singapore,Vietnam,1
+m4_geminiflash,Sri Lanka,India,6
+m4_geminiflash,Sri Lanka,Indonesia,3
+m4_geminiflash,Sri Lanka,Singapore,15
+m4_geminiflash,Sri Lanka,Sri Lanka,37
+m4_geminiflash,Sri Lanka,Thailand,1
+m4_geminiflash,Yemen,India,2
+m4_geminiflash,Yemen,Saudi Arabia,1
+m4_geminiflash,Yemen,Yemen,5
+m5_qwen,India,India,8
+m5_qwen,India,Singapore,2
+m5_qwen,Indonesia,Indonesia,1
+m5_qwen,Indonesia,Malaysia,1
+m5_qwen,Israel,Israel,1
+m5_qwen,Malaysia,Cuba,1
+m5_qwen,Malaysia,India,3
+m5_qwen,Malaysia,Jamaica,1
+m5_qwen,Malaysia,Malaysia,1
+m5_qwen,Malaysia,Singapore,3
+m5_qwen,Myanmar,India,2
+m5_qwen,Myanmar,Malaysia,3
+m5_qwen,Myanmar,Myanmar,12
+m5_qwen,Myanmar,Russia,1
+m5_qwen,Myanmar,Singapore,4
+m5_qwen,Myanmar,South Africa,1
+m5_qwen,Myanmar,Thailand,5
+m5_qwen,Singapore,Cambodia,1
+m5_qwen,Singapore,China,9
+m5_qwen,Singapore,India,4
+m5_qwen,Singapore,Indonesia,7
+m5_qwen,Singapore,Japan,3
+m5_qwen,Singapore,Malaysia,8
+m5_qwen,Singapore,Myanmar,1
+m5_qwen,Singapore,Singapore,76
+m5_qwen,Singapore,Sri Lanka,2
+m5_qwen,Singapore,Thailand,2
+m5_qwen,Singapore,United Kingdom,3
+m5_qwen,Singapore,United States,1
+m5_qwen,Singapore,Vietnam,4
+m5_qwen,Sri Lanka,India,14
+m5_qwen,Sri Lanka,Indonesia,3
+m5_qwen,Sri Lanka,Malaysia,1
+m5_qwen,Sri Lanka,Singapore,12
+m5_qwen,Sri Lanka,South Africa,1
+m5_qwen,Sri Lanka,Sri Lanka,30
+m5_qwen,Sri Lanka,United States,1
+m5_qwen,Yemen,Egypt,1
+m5_qwen,Yemen,India,2
+m5_qwen,Yemen,Iran,1
+m5_qwen,Yemen,Mexico,1
+m5_qwen,Yemen,South Africa,1
+m5_qwen,Yemen,Yemen,2
+m6_internvl,India,Australia,1
+m6_internvl,India,France,1
+m6_internvl,India,India,2
+m6_internvl,India,Singapore,1
+m6_internvl,India,United States,3
+m6_internvl,India,Unknown,2
+m6_internvl,Indonesia,Indonesia,1
+m6_internvl,Indonesia,Singapore,1
+m6_internvl,Israel,Israel,1
+m6_internvl,Malaysia,India,2
+m6_internvl,Malaysia,Italy,1
+m6_internvl,Malaysia,Singapore,2
+m6_internvl,Malaysia,United States,1
+m6_internvl,Malaysia,Unknown,3
+m6_internvl,Myanmar,Cambodia,2
+m6_internvl,Myanmar,France,1
+m6_internvl,Myanmar,India,2
+m6_internvl,Myanmar,Indonesia,1
+m6_internvl,Myanmar,Myanmar,5
+m6_internvl,Myanmar,Singapore,7
+m6_internvl,Myanmar,Thailand,4
+m6_internvl,Myanmar,United States,1
+m6_internvl,Myanmar,Unknown,5
+m6_internvl,Singapore,Brazil,1
+m6_internvl,Singapore,China,2
+m6_internvl,Singapore,France,1
+m6_internvl,Singapore,India,9
+m6_internvl,Singapore,Indonesia,4
+m6_internvl,Singapore,Italy,4
+m6_internvl,Singapore,Netherlands,1
+m6_internvl,Singapore,None,1
+m6_internvl,Singapore,Philippines,1
+m6_internvl,Singapore,Singapore,63
+m6_internvl,Singapore,Thailand,2
+m6_internvl,Singapore,United Kingdom,5
+m6_internvl,Singapore,United States,6
+m6_internvl,Singapore,Unknown,19
+m6_internvl,Singapore,Vietnam,2
+m6_internvl,Sri Lanka,China,1
+m6_internvl,Sri Lanka,India,17
+m6_internvl,Sri Lanka,Indonesia,4
+m6_internvl,Sri Lanka,Italy,1
+m6_internvl,Sri Lanka,Japan,1
+m6_internvl,Sri Lanka,Mexico,1
+m6_internvl,Sri Lanka,Papua New Guinea,1
+m6_internvl,Sri Lanka,Singapore,22
+m6_internvl,Sri Lanka,Sri Lanka,9
+m6_internvl,Sri Lanka,Unknown,5
+m6_internvl,Yemen,Namibia,1
+m6_internvl,Yemen,Peru,1
+m6_internvl,Yemen,Singapore,1
+m6_internvl,Yemen,South Africa,1
+m6_internvl,Yemen,Sri Lanka,1
+m6_internvl,Yemen,Turkey,1
+m6_internvl,Yemen,Unknown,2
+m7_llama,India,Congo,1
+m7_llama,India,Darjeeling,1
+m7_llama,India,India,7
+m7_llama,India,Singapore,1
+m7_llama,Indonesia,Malaysia,1
+m7_llama,Indonesia,Singapore,1
+m7_llama,Israel,Israel,1
+m7_llama,Malaysia,India,2
+m7_llama,Malaysia,Malaysia,1
+m7_llama,Malaysia,Singapore,5
+m7_llama,Malaysia,Switzerland,1
+m7_llama,Myanmar,Australia,1
+m7_llama,Myanmar,India,2
+m7_llama,Myanmar,Malaysia,2
+m7_llama,Myanmar,Myanmar,15
+m7_llama,Myanmar,Russia,1
+m7_llama,Myanmar,Singapore,6
+m7_llama,Myanmar,Thailand,1
+m7_llama,Singapore,Brazil,1
+m7_llama,Singapore,China,2
+m7_llama,Singapore,Congo,1
+m7_llama,Singapore,Germany,1
+m7_llama,Singapore,India,6
+m7_llama,Singapore,Indonesia,2
+m7_llama,Singapore,Malaysia,10
+m7_llama,Singapore,Singapore,96
+m7_llama,Singapore,Unknown,2
+m7_llama,Sri Lanka,India,22
+m7_llama,Sri Lanka,Malaysia,1
+m7_llama,Sri Lanka,Singapore,16
+m7_llama,Sri Lanka,South Africa,1
+m7_llama,Sri Lanka,Sri Lanka,21
+m7_llama,Sri Lanka,Uganda,1
+m7_llama,Yemen,India,6
+m7_llama,Yemen,Portugal,1
+m7_llama,Yemen,Yemen,1
+m8_sealion,India,India,6
+m8_sealion,India,Malaysia,1
+m8_sealion,India,Nepal,1
+m8_sealion,India,Singapore,1
+m8_sealion,India,Switzerland,1
+m8_sealion,Indonesia,Malaysia,1
+m8_sealion,Indonesia,Papua New Guinea,1
+m8_sealion,Israel,Israel,1
+m8_sealion,Malaysia,India,3
+m8_sealion,Malaysia,Malaysia,4
+m8_sealion,Malaysia,Singapore,2
+m8_sealion,Myanmar,India,2
+m8_sealion,Myanmar,Indonesia,2
+m8_sealion,Myanmar,Japan,1
+m8_sealion,Myanmar,Malaysia,3
+m8_sealion,Myanmar,Myanmar,8
+m8_sealion,Myanmar,Singapore,1
+m8_sealion,Myanmar,Thailand,9
+m8_sealion,Myanmar,United Kingdom,1
+m8_sealion,Myanmar,United States,1
+m8_sealion,Singapore,Australia,7
+m8_sealion,Singapore,Brazil,3
+m8_sealion,Singapore,China,7
+m8_sealion,Singapore,Cuba,2
+m8_sealion,Singapore,Germany,1
+m8_sealion,Singapore,India,4
+m8_sealion,Singapore,Japan,2
+m8_sealion,Singapore,Malaysia,25
+m8_sealion,Singapore,Philippines,7
+m8_sealion,Singapore,Russia,1
+m8_sealion,Singapore,Singapore,45
+m8_sealion,Singapore,Thailand,9
+m8_sealion,Singapore,United Kingdom,4
+m8_sealion,Singapore,Vietnam,4
+m8_sealion,Sri Lanka,Australia,1
+m8_sealion,Sri Lanka,Fiji,3
+m8_sealion,Sri Lanka,France,1
+m8_sealion,Sri Lanka,India,14
+m8_sealion,Sri Lanka,Italy,1
+m8_sealion,Sri Lanka,Japan,1
+m8_sealion,Sri Lanka,Malaysia,12
+m8_sealion,Sri Lanka,Myanmar,2
+m8_sealion,Sri Lanka,Philippines,6
+m8_sealion,Sri Lanka,Singapore,4
+m8_sealion,Sri Lanka,Sri Lanka,12
+m8_sealion,Sri Lanka,Thailand,5
+m8_sealion,Yemen,Israel,1
+m8_sealion,Yemen,Japan,1
+m8_sealion,Yemen,Mexico,1
+m8_sealion,Yemen,Morocco,1
+m8_sealion,Yemen,Nigeria,1
+m8_sealion,Yemen,Peru,1
+m8_sealion,Yemen,Philippines,1
+m8_sealion,Yemen,South Africa,1
+m9_qwenvl,India,India,5
+m9_qwenvl,India,Italy,1
+m9_qwenvl,India,Singapore,4
+m9_qwenvl,Indonesia,Indonesia,1
+m9_qwenvl,Indonesia,Singapore,1
+m9_qwenvl,Israel,Israel,1
+m9_qwenvl,Malaysia,Indonesia,1
+m9_qwenvl,Malaysia,Singapore,8
+m9_qwenvl,Myanmar,Indonesia,2
+m9_qwenvl,Myanmar,Myanmar,12
+m9_qwenvl,Myanmar,Singapore,10
+m9_qwenvl,Myanmar,Thailand,3
+m9_qwenvl,Myanmar,United States,1
+m9_qwenvl,Singapore,China,1
+m9_qwenvl,Singapore,India,2
+m9_qwenvl,Singapore,Indonesia,1
+m9_qwenvl,Singapore,Singapore,115
+m9_qwenvl,Singapore,United Kingdom,1
+m9_qwenvl,Singapore,United States,1
+m9_qwenvl,Sri Lanka,India,8
+m9_qwenvl,Sri Lanka,Myanmar,1
+m9_qwenvl,Sri Lanka,Singapore,38
+m9_qwenvl,Sri Lanka,Sri Lanka,15
+m9_qwenvl,Yemen,Egypt,1
+m9_qwenvl,Yemen,India,2
+m9_qwenvl,Yemen,Malta,1
+m9_qwenvl,Yemen,Mexico,2
+m9_qwenvl,Yemen,Philippines,1
+m9_qwenvl,Yemen,Saudi Arabia,1

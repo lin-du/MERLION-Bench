@@ -1,0 +1,347 @@
+- [m1_gpt] SPC_03_009_F001: 298/236
+- [m1_gpt] SPC_06_122_F001: HONGKONG & SHANGHAI
+- [m1_gpt] SPC_05_168_F001: BANGKOK
+- [m1_gpt] SPC_03_031_F001: M; M
+- [m1_gpt] SPC_04_104_F001: c.)
+- [m1_gpt] SPC_07_105_F001: R
+- [m1_gpt] SPC_07_049_F001: CAVENAGH BRIDGE
+- [m1_gpt] SPC_08_030_F001: BANK
+- [m1_gpt] SPC_08_037_F001: TYNE 2
+- [m1_gpt] SPC_08_115_F001: LA INSULAR
+- [m1_gpt] SPC_07_059_F001: au; Collignon
+- [m1_gpt] SPC_05_139_F001: CHIN JOO SENG
+- [m1_gpt] SPC_02_096_F001: ST JOSEPH'S INSTITUTION
+- [m1_gpt] SPC_04_126_F001: VI
+- [m1_gpt] SPC_03_037_F001: r
+- [m1_gpt] SPC_05_010_F001: 24550
+- [m1_gpt] SPC_04_146_F001: NER
+- [m2_claude] SPC_02_026_F001: Looking at the image, most of the text at the top has been redacted with black bars. The only partia
+- [m2_claude] SPC_07_117_F001: Looking carefully at the image, I can see faint text in the bottom left corner of the photograph.
+- [m2_claude] SPC_05_180_F001: Looking carefully at the image, I can see there is some faint text on a wall in the lower left area 
+- [m2_claude] SPC_03_052_F001: Looking at the image carefully, I can see partial text in the upper right corner.; Gr
+- [m2_claude] SPC_06_015_F001: RESTAURANT
+- [m2_claude] SPC_04_104_F001: c.); The only legible text visible is "c.)" near the top right of the image, appearing just below th
+- [m2_claude] SPC_04_015_F001: There appears to be some faint text at the bottom of the photograph, likely a printed caption, but i
+- [m2_claude] SPC_05_160_F001: Looking carefully at this historical photograph, I can identify the following legible text:; 30
+- [m2_claude] SPC_06_105_F001: The shopfronts and signs in the distance are too small and blurred to read clearly.
+- [m2_claude] SPC_02_058_F001: Looking carefully at the image, I can identify the following legible text:; 3126
+- [m2_claude] SPC_06_081_F001: Looking carefully at this historical photograph, I can identify the following legible text:; H. A. &
+- [m2_claude] SPC_07_049_F001: Looking carefully at the image, I can see faint lettering on a sign in the middle-left area of the p
+- [m2_claude] SPC_08_030_F001: Looking carefully at the image, I can identify the following legible text:; DRESSING S
+- [m2_claude] SPC_08_037_F001: GP38
+- [m2_claude] SPC_06_126_F001: Looking carefully at the image, I can identify the following legible text:; STORE
+- [m2_claude] SPC_07_059_F001: Looking carefully at the image, I can identify the following legible text:; Lollingu
+- [m2_claude] SPC_05_139_F001: CHOA JEE KONG
+- [m2_claude] SPC_06_072_F001: Looking carefully at the image, I can identify the following legible text:; The bottom right corner 
+- [m2_claude] SPC_02_024_F001: Looking carefully at the image, most of the text at the bottom appears to be obscured by black redac
+- [m2_claude] SPC_08_112_F001: Based on my examination of this historical photograph, the only potentially legible text I can ident
+- [m2_claude] SPC_05_010_F001: Looking carefully at the image, I can see faint text near the bottom of the photograph.; 68A50
+- [m2_claude] SPC_02_062_F001: Looking carefully at this image, I can identify the following legible text:; CAFE (partially visible
+- [m3_geminipro] SPC_02_026_F001: l f e d ' e.
+- [m3_geminipro] SPC_05_168_F001: BANGKOK
+- [m3_geminipro] SPC_05_139_F001: CHUA JEE SIONG; S1590
+- [m4_geminiflash] SPC_07_194_F001: 天洋丸
+- [m4_geminiflash] SPC_07_148_F001: Based on the photograph provided, here is the legible text:; 春田商會
+- [m4_geminiflash] SPC_07_117_F001: Moor Street, Chulia, Penang
+- [m4_geminiflash] SPC_05_180_F001: DUNCAN; SCH
+- [m4_geminiflash] SPC_07_024_F001: Based on the image provided, here is the legible text:; BOUSTEAD
+- [m4_geminiflash] SPC_04_034_F001: The only legible text in the image is located in the black box at the bottom:; THE WHITE ELEPHANT, B
+- [m4_geminiflash] SPC_05_168_F001: BANGKOK
+- [m4_geminiflash] SPC_04_104_F001: The text visible in the image is:; (c.)
+- [m4_geminiflash] SPC_06_105_F001: The following text is visible in the photograph:; SINGAPORE
+- [m4_geminiflash] SPC_08_092_F001: Based on the image provided, there is one piece of partially legible text visible on the wall of the
+- [m4_geminiflash] SPC_03_004_F001: Based on the image provided, the only legible text is located on the base of the fountain in the low
+- [m4_geminiflash] SPC_06_081_F001: Based on the image provided, here is the legible text:; L. H. A. CAREL
+- [m4_geminiflash] SPC_07_049_F001: Based on the image provided, the only legible text is located on the side of the building behind the
+- [m4_geminiflash] SPC_08_030_F001: Based on the image provided, the text visible on the building sign is:; THE
+- [m4_geminiflash] SPC_07_107_F001: RAFFLES HOTEL
+- [m4_geminiflash] SPC_07_174_F001: Main Road, Bukit Mertajam
+- [m4_geminiflash] SPC_06_126_F001: Based on the photograph provided, here is the legible text:; GENERAL STORES
+- [m4_geminiflash] SPC_06_017_F001: YMCA
+- [m4_geminiflash] SPC_05_139_F001: CHUA JEE SIONG
+- [m4_geminiflash] SPC_08_056_F001: C4846
+- [m4_geminiflash] SPC_07_088_F001: Based on the provided image, here is the legible text transcribed verbatim:; CARL LEYS
+- [m5_qwen] SPC_03_052_F001: Gr
+- [m5_qwen] SPC_04_104_F001: c.)
+- [m5_qwen] SPC_05_139_F001: CHUA JEE BONG
+- [m6_internvl] SPC_04_055_F001: After carefully examining the photograph, there does not appear to be any legible text on signs, sho
+- [m6_internvl] SPC_06_014_F001: Upon close inspection of the photograph, the following piece of legible text is visible:
+- [m6_internvl] SPC_06_086_F001: After carefully examining the photograph, there does not appear to be any legible text such as signs
+- [m6_internvl] SPC_07_034_F001: Here is the legible text visible in the collage:; D.E.I.
+- [m6_internvl] SPC_02_145_F001: After carefully examining the photograph, there does not appear to be any legible text visible on si
+- [m6_internvl] SPC_05_107_F001: In the photograph provided, the following legible text is visible:; ENTR
+- [m6_internvl] SPC_04_148_F001: Upon close inspection of the photograph, the following piece of legible text is visible on the side 
+- [m6_internvl] SPC_05_164_F001: After carefully examining the photograph, there does not appear to be any legible text visible on si
+- [m6_internvl] SPC_04_116_F001: After carefully examining the photograph, there does not appear to be any legible text visible, such
+- [m6_internvl] SPC_07_148_F001: After carefully examining the photograph, the following piece of legible text is visible:
+- [m6_internvl] SPC_05_178_F001: After carefully examining the photograph, there does not appear to be any legible text visible on si
+- [m6_internvl] SPC_07_138_F001: Upon close examination of the photograph, the following legible text is visible:; D.E.I (appears on 
+- [m6_internvl] SPC_06_124_F001: After carefully examining the photograph, there does not appear to be any legible text visible on si
+- [m6_internvl] SPC_05_012_F001: Upon close inspection of the photograph, there does not appear to be any legible text such as signs,
+- [m6_internvl] SPC_02_072_F001: After carefully examining the photograph, the following piece of legible text is visible:; GRAND HOT
+- [m6_internvl] SPC_07_106_F001: After carefully examining the photograph, there does not appear to be any legible text visible on si
+- [m6_internvl] SPC_05_167_F001: After carefully examining the photograph, the following legible text is visible:; K.P.M.
+- [m6_internvl] SPC_07_095_F001: After carefully examining the photograph, there does not appear to be any legible text such as signs
+- [m6_internvl] SPC_07_079_F001: After closely examining the photograph, there does not appear to be any legible text such as signs, 
+- [m6_internvl] SPC_07_156_F001: After carefully examining the photograph, there does not appear to be any legible text visible, such
+- [m6_internvl] SPC_06_003_F001: Upon close examination of the photograph, the following legible text is visible:
+- [m6_internvl] SPC_02_115_F001: The legible text visible in this photograph is found at the bottom center of the image. Here it is t
+- [m6_internvl] SPC_05_191_F001: Here is the legible text visible in the photograph:; 大世界
+- [m6_internvl] SPC_06_094_F001: Upon close examination of the photograph, the following piece of legible text is visible:; VINH LONG
+- [m6_internvl] SPC_06_083_F001: Upon close inspection of the photograph, the following legible text is visible:; Hotel de la Paix" (
+- [m6_internvl] SPC_07_010_F001: After closely examining the photograph, the following pieces of legible text are visible:
+- [m6_internvl] SPC_07_117_F001: Upon close examination of the photograph, the following legible text is visible:; ARCHITECTURAL ENSE
+- [m6_internvl] SPC_05_184_F001: Upon close inspection of the photograph, the following legible text can be identified:
+- [m6_internvl] SPC_06_062_F001: After carefully examining the photograph, there does not appear to be any legible text visible on si
+- [m6_internvl] SPC_07_121_F001: Upon close examination of the photograph, the following legible text can be identified:
+- [m6_internvl] SPC_02_016_F001: Here is the legible text visible in the photograph:; KIM HONG
+- [m6_internvl] SPC_06_152_F001: Upon close examination of the photograph, the following legible text can be identified:; FOH KIEN
+- [m6_internvl] SPC_04_135_F001: Upon close examination of the photograph, the following legible text is visible:
+- [m6_internvl] SPC_04_090_F001: Upon close inspection of the photograph, the following legible text is visible:; BOSSERMANN
+- [m6_internvl] SPC_03_052_F001: In the provided photograph, the only visible legible text appears in the upper right corner. Here is
+- [m6_internvl] SPC_06_044_F001: After carefully examining the photograph, there does not appear to be any legible text visible on si
+- [m6_internvl] SPC_07_024_F001: Here is the legible text visible in the photograph:; KWANGTUNG
+- [m6_internvl] SPC_06_195_F001: Upon close examination of the photograph, the following legible text is visible:; On the building in
+- [m6_internvl] SPC_03_009_F001: After carefully examining the photograph, the following are the legible pieces of text visible:
+- [m6_internvl] SPC_04_107_F001: Upon close examination of the photograph, the following legible text is visible:
+- [m6_internvl] SPC_04_034_F001: In the photograph provided, the following piece of legible text is visible on the structure being ca
+- [m6_internvl] SPC_04_004_F001: Here is the legible text visible in the photograph:; BANK
+- [m6_internvl] SPC_06_073_F001: After closely examining the photograph, the following piece of legible text is visible:; PHOTOGRAPHI
+- [m6_internvl] SPC_07_188_F001: After carefully examining the photograph, there does not appear to be any legible text visible on si
+- [m6_internvl] SPC_08_086_F001: Here is the legible text visible in the photograph:; HOTEL
+- [m6_internvl] SPC_08_068_F001: Upon close examination of the photograph, the following legible text is visible:; POS
+- [m6_internvl] SPC_06_021_F001: After carefully examining the photograph, there does not appear to be any legible text visible on si
+- [m6_internvl] SPC_08_082_F001: In the provided photograph, there is a piece of text visible at the bottom right corner. Here is the
+- [m6_internvl] SPC_07_152_F001: Upon close inspection of the photograph, there does not appear to be any legible text such as signs,
+- [m6_internvl] SPC_06_178_F001: After carefully examining the photograph, the following are the legible pieces of text visible:
+- [m6_internvl] SPC_07_100_F001: Here is the legible text visible in the photograph:; POSTES
+- [m6_internvl] SPC_08_020_F001: Upon close examination of the photograph, the following legible text can be identified:
+- [m6_internvl] SPC_07_145_F001: Upon close inspection of the photograph, there does not appear to be any legible text such as signs,
+- [m6_internvl] SPC_06_128_F001: Here is the legible text visible in the photograph:; THONAPOOT
+- [m6_internvl] SPC_07_127_F001: After closely examining the photograph, there does not appear to be any legible text visible, such a
+- [m6_internvl] SPC_06_015_F001: After carefully examining the photograph, there does not appear to be any legible text on signs, sho
+- [m6_internvl] SPC_07_076_F001: After closely examining the photograph, there does not appear to be any legible text such as signs, 
+- [m6_internvl] SPC_07_131_F001: After carefully examining the photograph, there does not appear to be any legible text such as signs
+- [m6_internvl] SPC_06_035_F001: Here is the legible text visible in the photograph:; Penang
+- [m6_internvl] SPC_06_002_F001: Upon close examination of the photograph, the following piece of legible text is visible:; RAFFLES H
+- [m6_internvl] SPC_05_193_F001: Here is the legible text visible in the photograph:; 大雄宝殿 (on the building in the center)
+- [m6_internvl] SPC_05_034_F001: Upon close examination of the photograph, the following legible text is visible:
+- [m6_internvl] SPC_06_057_F001: After carefully examining the photograph, there does not appear to be any legible text such as signs
+- [m6_internvl] SPC_05_196_F001: Here is the legible text visible in the photograph:; Wm. Jacks & Co.
+- [m6_internvl] SPC_06_095_F001: Upon close examination of the photograph, the following legible text can be identified:
+- [m6_internvl] SPC_04_104_F001: The only visible text in this photograph is part of a printed caption located in the upper right cor
+- [m6_internvl] SPC_03_049_F001: Here is the legible text visible in the photograph:
+- [m6_internvl] SPC_07_105_F001: After carefully examining the photograph, there does not appear to be any legible text such as signs
+- [m6_internvl] SPC_02_102_F001: After carefully examining the photograph, there does not appear to be any legible text visible on si
+- [m6_internvl] SPC_03_012_F001: Here is the legible text visible in the photograph:; HÔTEL DE L'UNIVERS
+- [m6_internvl] SPC_08_100_F001: Here is the legible text visible in the photograph:; MUSEUM
+- [m6_internvl] SPC_06_006_F001: After carefully examining the photograph, the following pieces of legible text are visible:; HOTEL
+- [m6_internvl] SPC_03_060_F001: Here is the legible text visible in the photograph:; HOTEL
+- [m6_internvl] SPC_02_098_F001: After closely examining the photograph, there does not appear to be any legible text visible on sign
+- [m6_internvl] SPC_06_092_F001: After carefully examining the photograph, there does not appear to be any legible text visible on si
+- [m6_internvl] SPC_08_099_F001: After carefully examining the photograph, there does not appear to be any legible text such as signs
+- [m6_internvl] SPC_05_141_F001: Here is the legible text visible in the photograph:; 1914
+- [m6_internvl] SPC_05_013_F001: Upon close examination of the photograph, the following piece of legible text is visible:; STERNBERG
+- [m6_internvl] SPC_04_013_F001: Upon close inspection of the photograph, the following legible text is visible on the building in th
+- [m6_internvl] SPC_02_084_F001: After carefully examining the photograph, there does not appear to be any legible text visible on si
+- [m6_internvl] SPC_02_095_F001: The only legible text visible in the photograph appears on the structure itself, above the pavilion.
+- [m6_internvl] SPC_06_019_F001: After closely examining the photograph, there does not appear to be any legible text such as signs, 
+- [m6_internvl] SPC_07_093_F001: After carefully examining the photograph, there does not appear to be any legible text visible on si
+- [m6_internvl] SPC_07_141_F001: After carefully examining the photograph, there does not appear to be any legible text such as signs
+- [m6_internvl] SPC_08_092_F001: After carefully examining the photograph, there does not appear to be any legible text visible on si
+- [m6_internvl] SPC_06_093_F001: After carefully examining the photograph, the following is the legible text visible:
+- [m6_internvl] SPC_07_135_F001: Upon close examination of the photograph, the following legible text is visible:
+- [m6_internvl] SPC_04_080_F001: In the photograph provided, the following piece of legible text is visible:; BULETIN
+- [m6_internvl] SPC_06_082_F001: After carefully examining the photograph, there does not appear to be any legible text visible on si
+- [m6_internvl] SPC_05_186_F001: Upon close examination of the photograph, the following piece of legible text is visible:; YCAFE
+- [m6_internvl] SPC_02_123_F001: After carefully examining the photograph, there does not appear to be any legible text visible on si
+- [m6_internvl] SPC_07_087_F001: Upon close inspection of the photograph, there does not appear to be any legible text such as signs,
+- [m6_internvl] SPC_02_014_F001: After carefully examining the photograph, there does not appear to be any legible text visible on si
+- [m6_internvl] SPC_06_081_F001: Here is the legible text visible in the photograph:; W. OON & CO.
+- [m6_internvl] SPC_04_009_F001: After carefully examining the photograph, the following legible text can be identified:; BANK
+- [m6_internvl] SPC_07_096_F001: Here is the legible text visible in the photograph:; Hotel de la Paix
+- [m6_internvl] SPC_06_136_F001: Upon close examination of the photograph, the following legible text can be identified:
+- [m6_internvl] SPC_07_060_F001: Here is the legible text visible in the photograph:; FEED
+- [m6_internvl] SPC_08_030_F001: Here is the legible text visible in the photograph:; LION
+- [m6_internvl] SPC_04_068_F001: Upon close examination of the image, the following legible text can be identified:; PARIS
+- [m6_internvl] SPC_02_070_F001: In the photograph provided, the following pieces of legible text are visible:; V.R.
+- [m6_internvl] SPC_02_071_F001: After carefully examining the photograph, the following is the only piece of legible text visible:
+- [m6_internvl] SPC_08_069_F001: After carefully examining the photograph, there does not appear to be any legible text visible on si
+- [m6_internvl] SPC_06_042_F001: After carefully examining the photograph, there does not appear to be any legible text visible on si
+- [m6_internvl] SPC_02_076_F001: After carefully examining the photograph, there does not appear to be any legible text such as signs
+- [m6_internvl] SPC_06_028_F001: After carefully examining the photograph, there does not appear to be any legible text visible on si
+- [m6_internvl] SPC_08_037_F001: From the provided photograph, the following legible text can be identified:; PP 28 (on the boat in t
+- [m6_internvl] SPC_07_107_F001: After carefully examining the image, there does not appear to be any legible text such as signs, sho
+- [m6_internvl] SPC_04_100_F001: After closely examining the photograph, there does not appear to be any legible text such as signs, 
+- [m6_internvl] SPC_06_029_F001: After carefully examining the photograph, there does not appear to be any legible text visible on si
+- [m6_internvl] SPC_08_115_F001: Here is the legible text visible in the photograph:; THE
+- [m6_internvl] SPC_08_120_F001: After carefully examining the photograph, there does not appear to be any legible text visible on si
+- [m6_internvl] SPC_05_189_F001: After carefully examining the photograph, there does not appear to be any legible text such as signs
+- [m6_internvl] SPC_03_014_F001: After carefully examining the photograph, the following legible text is visible:
+- [m6_internvl] SPC_02_088_F001: After carefully examining the photograph, there does not appear to be any legible text visible on si
+- [m6_internvl] SPC_06_065_F001: After carefully examining the photograph, there does not appear to be any legible text visible on si
+- [m6_internvl] SPC_05_073_F001: Upon close examination of the photograph, the following legible text is visible:
+- [m6_internvl] SPC_04_120_F001: After carefully examining the photograph, there does not appear to be any legible text such as signs
+- [m6_internvl] SPC_07_072_F001: Upon close inspection of the image, there does not appear to be any legible text such as signs, shop
+- [m6_internvl] SPC_05_038_F001: After carefully examining the photograph, there does not appear to be any legible text such as signs
+- [m6_internvl] SPC_06_126_F001: Here is the legible text visible in the photograph:; WATTS & CO.
+- [m6_internvl] SPC_02_131_F001: After carefully examining the photograph, there does not appear to be any legible text such as signs
+- [m6_internvl] SPC_04_119_F001: Upon close examination of the photograph, the following legible text can be identified:
+- [m6_internvl] SPC_07_011_F001: Here is the legible text visible in the photograph:; LION
+- [m6_internvl] SPC_02_135_F001: After carefully examining the photograph, there does not appear to be any legible text visible on si
+- [m6_internvl] SPC_05_166_F001: In this photograph, the following piece of legible text is visible:; WILLIAMSON & Co Ltd. (on the si
+- [m6_internvl] SPC_07_177_F001: After carefully examining the photograph, there does not appear to be any legible text on signs, sho
+- [m6_internvl] SPC_07_059_F001: The legible text visible in this collage of photographs is as follows:; an der
+- [m6_internvl] SPC_08_015_F001: After carefully examining the photograph, there does not appear to be any legible text such as signs
+- [m6_internvl] SPC_06_017_F001: Upon close examination of the photograph,the following piece of legible text is visible:; PERAK CLUB
+- [m6_internvl] SPC_05_139_F001: Here is the legible text visible in the photograph:; CHEVROLET
+- [m6_internvl] SPC_06_072_F001: After carefully examining the photograph, there does not appear to be any legible text visible on si
+- [m6_internvl] SPC_07_097_F001: Upon close examination of the photograph, the following legible text is visible:; TAI
+- [m6_internvl] SPC_05_137_F001: Upon close examination of the photograph, the following piece of legible text is visible:
+- [m6_internvl] SPC_07_030_F001: Upon close inspection of the image, there does not appear to be any legible text such as signs, shop
+- [m6_internvl] SPC_06_173_F001: After carefully examining the photograph, there does not appear to be any legible text visible on si
+- [m6_internvl] SPC_03_051_F001: After carefully examining the photograph, there does not appear to be any legible text visible such 
+- [m6_internvl] SPC_08_056_F001: Here is the legible text visible in the photograph:; POSTES
+- [m6_internvl] SPC_06_027_F001: After carefully examining the photograph, there does not appear to be any legible text visible on si
+- [m6_internvl] SPC_07_146_F001: After closely examining the photograph, the following legible text is visible in the form of a capti
+- [m6_internvl] SPC_02_096_F001: After carefully examining the photograph, the following legible text can be identified:
+- [m6_internvl] SPC_04_154_F001: After carefully examining the photograph, there does not appear to be any legible text visible, such
+- [m6_internvl] SPC_06_190_F001: Upon close examination of the photograph, the following legible text can be identified:; HOTEL DE L'
+- [m6_internvl] SPC_06_030_F001: Here is the legible text visible in the photograph:; THAIVID
+- [m6_internvl] SPC_08_039_F001: After carefully examining the photograph, there does not appear to be any legible text visible on si
+- [m6_internvl] SPC_03_057_F001: After carefully examining the photograph, the following is the only piece of legible text visible:
+- [m6_internvl] SPC_06_064_F001: After carefully examining the photograph, there does not appear to be any legible text visible on si
+- [m6_internvl] SPC_06_129_F001: Here is the legible text visible in the photograph:; BANK
+- [m6_internvl] SPC_08_119_F001: After carefully examining the photograph, the following are the legible pieces of text visible:
+- [m6_internvl] SPC_06_038_F001: After carefully examining the photograph, there does not appear to be any legible text visible on si
+- [m6_internvl] SPC_02_024_F001: Upon close examination of the photograph, the following legible text is visible:
+- [m6_internvl] SPC_07_088_F001: After carefully examining the collage for any legible text, here are the visible pieces transcribed:
+- [m6_internvl] SPC_02_085_F001: After carefully examining the photograph, there does not appear to be any legible text visible on si
+- [m6_internvl] SPC_06_063_F001: After carefully examining the photograph, the following is the legible text visible:
+- [m6_internvl] SPC_03_045_F001: After carefully examining the photograph, there does not appear to be any legible text such as signs
+- [m6_internvl] SPC_06_085_F001: After carefully examining the photograph, there does not appear to be any legible text such as signs
+- [m6_internvl] SPC_05_202_F001: After carefully examining the photograph, the following is the legible text that can be identified:
+- [m6_internvl] SPC_07_052_F001: Upon close examination of the photograph, the following pieces of legible text are visible:; KIM HEN
+- [m6_internvl] SPC_07_026_F001: Upon close examination of the image, the following legible text can be identified:; On the skeletal 
+- [m6_internvl] SPC_06_043_F001: After carefully examining the photograph, there does not appear to be any legible text such as signs
+- [m6_internvl] SPC_08_042_F001: After carefully examining the photograph, there does not appear to be any legible text visible on si
+- [m6_internvl] SPC_03_037_F001: Upon close inspection of the photograph, the following piece of legible text is visible:
+- [m6_internvl] SPC_08_044_F001: After carefully examining the photograph, there does not appear to be any legible text visible, such
+- [m6_internvl] SPC_06_180_F001: After carefully examining the photograph, there does not appear to be any legible text visible on si
+- [m6_internvl] SPC_05_149_F001: After carefully examining the photograph, there does not appear to be any legible text visible on si
+- [m6_internvl] SPC_04_143_F001: In the photograph provided, the following pieces of legible text can be identified:; IMPRIMERIE
+- [m6_internvl] SPC_03_002_F001: After carefully examining the photograph, there does not appear to be any legible text visible on si
+- [m6_internvl] SPC_04_121_F001: After carefully examining the photograph, the following are the pieces of legible text visible:
+- [m6_internvl] SPC_08_102_F001: After carefully examining the photograph, there does not appear to be any legible text such as signs
+- [m6_internvl] SPC_04_062_F001: After closely examining the photograph, there does not appear to be any legible text visible on sign
+- [m6_internvl] SPC_08_023_F001: Upon close inspection of the photograph, the following legible text is visible:
+- [m6_internvl] SPC_02_022_F001: Upon close examination of the photograph, there does not appear to be any legible text such as signs
+- [m6_internvl] SPC_02_122_F001: Here is the legible text visible in the photograph:; TEMPLE
+- [m6_internvl] SPC_07_104_F001: After carefully examining the photograph, the following legible text can be identified:
+- [m6_internvl] SPC_07_085_F001: Upon close inspection of the photograph, the following legible text appears in the upper left corner
+- [m6_internvl] SPC_08_062_F001: After closely examining the photograph, the following are the legible pieces of text visible:
+- [m6_internvl] SPC_07_027_F001: Here is the legible text visible in the photograph, transcribed verbatim:; PAGODE
+- [m6_internvl] SPC_06_033_F001: After carefully examining the photograph, there does not appear to be any legible text visible on si
+- [m6_internvl] SPC_06_091_F001: Here is the legible text visible in the photograph:; BANK
+- [m6_internvl] SPC_08_035_F001: After carefully examining the photograph, there does not appear to be any legible text visible on si
+- [m6_internvl] SPC_05_009_F001: Here is the legible text visible in the photograph:; PHARMACIE
+- [m6_internvl] SPC_05_010_F001: After carefully examining the photograph, there does not appear to be any legible text such as signs
+- [m6_internvl] SPC_02_116_F001: After carefully examining the photograph, the following piece of legible text is visible:
+- [m6_internvl] SPC_08_004_F001: After carefully examining the photograph, there does not appear to be any legible text visible on si
+- [m6_internvl] SPC_02_106_F001: After carefully examining the photograph, the following legible text is visible:; Hôtel de la Poste
+- [m6_internvl] SPC_08_017_F001: Upon close examination of the photograph, the following legible text is visible:; HOTEL
+- [m6_internvl] SPC_05_002_F001: After carefully examining the photograph, there does not appear to be any legible text visible on si
+- [m6_internvl] SPC_06_005_F001: Upon close examination of the photograph, the following legible text is visible:
+- [m6_internvl] SPC_07_128_F001: After carefully examining the photograph, there does not appear to be any legible text visible on si
+- [m6_internvl] SPC_02_109_F001: After closely examining the photograph, there does not appear to be any legible text visible on sign
+- [m6_internvl] SPC_06_040_F001: After carefully examining the photograph, there does not appear to be any legible text such as signs
+- [m6_internvl] SPC_03_043_F001: In the photograph provided, the only piece of legible text visible is on the spire of the building i
+- [m6_internvl] SPC_04_091_F001: Upon close inspection of the photograph, the following piece of legible text is visible:; SIAM
+- [m6_internvl] SPC_02_062_F001: Upon close inspection of the photograph, the following pieces of legible text are visible:; GALERIE
+- [m6_internvl] SPC_05_183_F001: After carefully examining the photograph, there does not appear to be any legible text visible on si
+- [m6_internvl] SPC_03_005_F001: After carefully examining the photograph, there does not appear to be any legible text visible on si
+- [m6_internvl] SPC_04_022_F001: In this photograph, the following piece of legible text is visible:; K. K. KERETAPI
+- [m6_internvl] SPC_07_155_F001: Upon close examination of the photograph, the following pieces of legible text can be identified:
+- [m7_llama] SPC_06_014_F001: The legible text visible in the photograph is:; KERRY
+- [m7_llama] SPC_08_070_F001: Therefore, the correct answer is: NONE
+- [m7_llama] SPC_07_034_F001: The image is a historical photograph from Southeast Asia, dated between 1880 and 1970. Upon careful 
+- [m7_llama] SPC_05_178_F001: The legible text visible in the photograph is:; BANKOK
+- [m7_llama] SPC_02_072_F001: The image is a sepia-toned photograph of a large dining room with many tables and chairs. The room h
+- [m7_llama] SPC_05_167_F001: The only legible text visible in the image is:; KELABAH
+- [m7_llama] SPC_07_010_F001: To accurately determine the legible text within the provided historical photograph from Southeast As
+- [m7_llama] SPC_07_117_F001: The image is a historical photograph from Southeast Asia, dated between 1880 and 1970. Upon careful 
+- [m7_llama] SPC_08_005_F001: VL-YZU
+- [m7_llama] SPC_05_180_F001: DUB
+- [m7_llama] SPC_02_016_F001: The image is a historical photograph from Southeast Asia, dated between 1880 and 1970. Upon careful 
+- [m7_llama] SPC_06_152_F001: The legible text visible in the image is:
+- [m7_llama] SPC_03_052_F001: The image is a historical photograph from Southeast Asia, dated between 1880 and 1970. Upon careful 
+- [m7_llama] SPC_07_080_F001: Therefore, the correct answer is: NONE
+- [m7_llama] SPC_07_024_F001: The legible text visible in the photograph is:; BOVRIL
+- [m7_llama] SPC_05_203_F001: Therefore, the correct answer is: NONE
+- [m7_llama] SPC_03_009_F001: P'929
+- [m7_llama] SPC_08_097_F001: The only legible text visible in the image is:; KAPAL API
+- [m7_llama] SPC_04_034_F001: G
+- [m7_llama] SPC_08_082_F001: The image is a black-and-white photograph of a tropical scene, featuring wooden houses on stilts ove
+- [m7_llama] SPC_07_152_F001: The image is a historical photograph from Southeast Asia, dated between 1880 and 1970. Upon careful 
+- [m7_llama] SPC_03_050_F001: The image is a historical photograph from Southeast Asia, dated between 1880 and 1970. Upon careful 
+- [m7_llama] SPC_04_002_F001: KUFY
+- [m7_llama] SPC_06_035_F001: MERC; MERC
+- [m7_llama] SPC_05_034_F001: The image is a historical photograph from Southeast Asia, dated between 1880 and 1970. Upon careful 
+- [m7_llama] SPC_05_168_F001: The legible text visible in the photograph is:; PAKETVO
+- [m7_llama] SPC_06_057_F001: The image is a historical photograph from Southeast Asia, dated between 1880 and 1970. Upon careful 
+- [m7_llama] SPC_05_196_F001: The only legible text visible in the photograph is:; BANK OF
+- [m7_llama] SPC_03_031_F001: The image is a historical photograph from Southeast Asia, dated between 1880 and 1970. Upon careful 
+- [m7_llama] SPC_04_104_F001: c.); q
+- [m7_llama] SPC_07_105_F001: R.
+- [m7_llama] SPC_03_012_F001: The image is a historical photograph from Southeast Asia, dated between 1880 and 1970. Upon careful 
+- [m7_llama] SPC_04_015_F001: The legible text visible in the photograph is:; L. Bourgoin & Cie, Saigon
+- [m7_llama] SPC_08_100_F001: The image is a historical photograph from Southeast Asia, dated between 1880 and 1970. Upon careful 
+- [m7_llama] SPC_05_014_F001: The legible text visible in the photograph is:; SIM LIT
+- [m7_llama] SPC_05_013_F001: The image is a historical photograph from Southeast Asia, dated between 1880 and 1970. Upon careful 
+- [m7_llama] SPC_05_156_F001: DK
+- [m7_llama] SPC_02_084_F001: The image is a historical photograph from Southeast Asia, dated between 1880 and 1970. Upon careful 
+- [m7_llama] SPC_07_093_F001: Therefore, the answer to the question is: NONE.
+- [m7_llama] SPC_06_093_F001: Therefore, the correct answer is: NONE
+- [m7_llama] SPC_02_077_F001: The only legible text visible in the image is:
+- [m7_llama] SPC_07_081_F001: The image is a historical photograph from Southeast Asia, dated between 1880 and 1970. Upon careful 
+- [m7_llama] SPC_02_058_F001: 1853; ST-CO.
+- [m7_llama] SPC_06_082_F001: The image is a historical photograph from Southeast Asia, dated between 1880 and 1970. Upon careful 
+- [m7_llama] SPC_06_081_F001: The image is a historical photograph from Southeast Asia, dated between 1880 and 1970. Upon careful 
+- [m7_llama] SPC_07_096_F001: The only legible text visible in the image is "BUBU" on the building.; BUBU
+- [m7_llama] SPC_03_022_F001: B T INT.
+- [m7_llama] SPC_07_060_F001: The image is a historical illustration of a port scene, featuring various buildings and vessels. The
+- [m7_llama] SPC_08_030_F001: The legible text visible in the photograph is:; CHICKEN RICE
+- [m7_llama] SPC_04_068_F001: The image is a historical postcard featuring three sepia-toned photographs. The photographs depict v
+- [m7_llama] SPC_02_110_F001: The image is a historical photograph from Southeast Asia, dated between 1880 and 1970. Upon careful 
+- [m7_llama] SPC_06_042_F001: The only legible text visible in the image is:; S.S. KIANGSE
+- [m7_llama] SPC_08_037_F001: G.F.33
+- [m7_llama] SPC_07_107_F001: The image is a historical photograph of a large building in Southeast Asia, taken between 1880 and 1
+- [m7_llama] SPC_07_174_F001: The image is a historical photograph from Southeast Asia, dated between 1880 and 1970. Upon careful 
+- [m7_llama] SPC_03_014_F001: The image is a historical photograph from Southeast Asia, dated between 1880 and 1970. Upon careful 
+- [m7_llama] SPC_04_110_F001: The image contains the following legible text:
+- [m7_llama] SPC_06_126_F001: RENAULT C.
+- [m7_llama] SPC_07_037_F001: Therefore, the correct answer is: NONE
+- [m7_llama] SPC_07_059_F001: The image is a vintage postcard featuring three black-and-white photographs of various scenes, inclu
+- [m7_llama] SPC_05_139_F001: Chew Joo Seng
+- [m7_llama] SPC_06_072_F001: RYGZ1
+- [m7_llama] SPC_08_056_F001: S. CHANG & CO.
+- [m7_llama] SPC_02_096_F001: ISTANA BANDAR; H. RIJCKLOFF VAN GOENS
+- [m7_llama] SPC_04_070_F001: The image is a historical illustration, not a photograph, and it does not contain any legible text. 
+- [m7_llama] SPC_06_190_F001: HOTEL
+- [m7_llama] SPC_06_031_F001: The image is a historical photograph from Southeast Asia, dated between 1880 and 1970. Upon careful 
+- [m7_llama] SPC_02_017_F001: The image is a historical photograph from Southeast Asia, dated between 1880 and 1970. Upon careful 
+- [m7_llama] SPC_02_067_F001: The image is a sepia-toned photograph of a large building with a carriage in front of it. The buildi
+- [m7_llama] SPC_07_026_F001: The image is a vintage postcard featuring three black-and-white photographs. The top-left photograph
+- [m7_llama] SPC_02_122_F001: The image is a sepia-toned photograph of a street scene in Southeast Asia, likely taken between 1880
+- [m7_llama] SPC_07_109_F001: The legible text visible in the photograph is:; 163 165
+- [m7_llama] SPC_08_062_F001: The image is a historical photograph from Southeast Asia, dated between 1880 and 1970. Upon careful 
+- [m7_llama] SPC_07_027_F001: The image contains a historical photograph from Southeast Asia, dated between 1880 and 1970. Upon ca
+- [m7_llama] SPC_05_148_F001: The image contains the following legible text:; If we were to list every piece of legible text, it w
+- [m7_llama] SPC_05_009_F001: The image is a historical photograph from Southeast Asia, dated between 1880 and 1970. Upon careful 
+- [m7_llama] SPC_04_146_F001: The image is a historical photograph from Southeast Asia, dated between 1880 and 1970. Upon careful 
+- [m7_llama] SPC_06_005_F001: The image is a historical photograph from Southeast Asia, dated between 1880 and 1970. Upon careful 
+- [m7_llama] SPC_02_062_F001: The image depicts a historical scene of a street in Southeast Asia, likely from the late 19th or ear
+- [m7_llama] SPC_04_022_F001: The image is a black-and-white photograph of a train track in a mountainous area. The photograph app
+- [m7_llama] SPC_07_155_F001: The image is a historical photograph from Southeast Asia, dated between 1880 and 1970. Upon careful 
+- [m8_sealion] SPC_05_014_F001: SIMLATE
+- [m9_qwenvl] SPC_08_037_F001: CP.16

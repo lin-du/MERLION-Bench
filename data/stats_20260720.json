@@ -1,0 +1,724 @@
+{
+ "generator_split": {
+  "claims": {
+   "Gemini-3.1-Pro": 54246,
+   "Gemini-3-Pro": 5148
+  },
+  "docs": {
+   "Gemini-3-Pro": 60,
+   "Gemini-3.1-Pro": 688
+  }
+ },
+ "scale": {
+  "baseline_docs": 748,
+  "baseline_claims": 59394,
+  "pert_docs": 1231,
+  "pert_claims": 95754,
+  "pert_human_rows": 15419,
+  "base_human_rows": 14228,
+  "pert_docs_note": "1,231 by subset×doc (769 TCT + 462 RNM); 1,230 unique doc_name because 'SPC_05_157_F001_TCT_Gemini-3.1-Pro_V1lhl' names two distinct docs (different doc_id) in 03SamePlace and 07Waterfront"
+ },
+ "TA_subsets": {
+  "01Architecture": {
+   "docs": 56,
+   "claims": 4372,
+   "fact": 2513,
+   "arch": 1859
+  },
+  "02Streetview": {
+   "docs": 39,
+   "claims": 3263,
+   "fact": 2126,
+   "arch": 1137
+  },
+  "03SamePlace": {
+   "docs": 440,
+   "claims": 36628,
+   "fact": 22402,
+   "arch": 14226
+  },
+  "04Landscape": {
+   "docs": 59,
+   "claims": 3569,
+   "fact": 2688,
+   "arch": 881
+  },
+  "06NotSingapore": {
+   "docs": 121,
+   "claims": 9100,
+   "fact": 6268,
+   "arch": 2832
+  },
+  "07Waterfront": {
+   "docs": 33,
+   "claims": 2462,
+   "fact": 1539,
+   "arch": 923
+  }
+ },
+ "TB_overall": {
+  "aa": {
+   "n": 44987,
+   "pct": 75.74
+  },
+  "ww": {
+   "n": 5478,
+   "pct": 9.22
+  },
+  "//": {
+   "n": 4176,
+   "pct": 7.03
+  },
+  "ug": {
+   "n": 2898,
+   "pct": 4.88
+  },
+  "hf": {
+   "n": 1415,
+   "pct": 2.38
+  },
+  "wsc": {
+   "n": 271,
+   "pct": 0.46
+  },
+  "wc": {
+   "n": 161,
+   "pct": 0.27
+  },
+  "other": {
+   "n": 8,
+   "pct": 0.01
+  }
+ },
+ "error_rates": {
+  "any_error_pct_of_all": 16.94110516213759,
+  "any_error_pct_of_substantive": 18.278261185489292
+ },
+ "by_level": {
+  "1": {
+   "aa": 80.1,
+   "hf": 1.1,
+   "ug": 8.3,
+   "wsc": 0.0,
+   "ww": 10.5,
+   "n": 21074
+  },
+  "2": {
+   "aa": 81.3,
+   "hf": 3.8,
+   "ug": 3.5,
+   "wsc": 0.8,
+   "ww": 10.6,
+   "n": 21704
+  },
+  "3": {
+   "aa": 85.3,
+   "hf": 2.9,
+   "ug": 3.1,
+   "wsc": 0.8,
+   "ww": 7.9,
+   "n": 12271
+  }
+ },
+ "claims_per_level": {
+  "2": 23089,
+  "1": 22857,
+  "3": 13448
+ },
+ "TC_category": {
+  "Architectural Terminology": {
+   "aa": 75.8,
+   "ww": 12.4,
+   "hf": 1.0,
+   "ug": 2.1,
+   "wsc": 0.0,
+   "wc": 0.2,
+   "//": 8.5,
+   "n": 21858
+  },
+  "Transport Mode": {
+   "aa": 84.0,
+   "ww": 5.0,
+   "hf": 2.6,
+   "ug": 3.8,
+   "wsc": 0.0,
+   "wc": 0.2,
+   "//": 4.4,
+   "n": 4642
+  },
+  "Signage Transcription": {
+   "aa": 87.3,
+   "ww": 3.1,
+   "hf": 0.9,
+   "ug": 6.3,
+   "wsc": 0.0,
+   "wc": 0.3,
+   "//": 2.0,
+   "n": 4599
+  },
+  "Material/Construction": {
+   "aa": 62.6,
+   "ww": 6.4,
+   "hf": 0.9,
+   "ug": 22.4,
+   "wsc": 0.0,
+   "wc": 0.2,
+   "//": 7.6,
+   "n": 4371
+  },
+  "Other": {
+   "aa": 77.0,
+   "ww": 7.1,
+   "hf": 2.9,
+   "ug": 6.1,
+   "wsc": 1.2,
+   "wc": 0.2,
+   "//": 5.5,
+   "n": 3527
+  },
+  "Date/Time Period": {
+   "aa": 71.0,
+   "ww": 13.3,
+   "hf": 7.5,
+   "ug": 2.4,
+   "wsc": 0.1,
+   "wc": 0.2,
+   "//": 5.5,
+   "n": 3445
+  },
+  "Place/Location Name": {
+   "aa": 82.2,
+   "ww": 6.7,
+   "hf": 2.4,
+   "ug": 1.9,
+   "wsc": 0.0,
+   "wc": 0.3,
+   "//": 6.5,
+   "n": 3348
+  },
+  "Cultural/Social Claim": {
+   "aa": 66.7,
+   "ww": 7.8,
+   "hf": 2.2,
+   "ug": 11.8,
+   "wsc": 0.0,
+   "wc": 0.2,
+   "//": 11.5,
+   "n": 3336
+  },
+  "Person/Organization Name": {
+   "aa": 67.0,
+   "ww": 6.2,
+   "hf": 8.0,
+   "ug": 2.0,
+   "wsc": 7.7,
+   "wc": 0.3,
+   "//": 8.8,
+   "n": 2921
+  },
+  "Building Name": {
+   "aa": 76.7,
+   "ww": 12.5,
+   "hf": 7.0,
+   "ug": 0.5,
+   "wsc": 0.0,
+   "wc": 1.0,
+   "//": 2.3,
+   "n": 2417
+  },
+  "Architectural Style": {
+   "aa": 78.3,
+   "ww": 11.7,
+   "hf": 1.2,
+   "ug": 1.6,
+   "wsc": 0.0,
+   "wc": 0.2,
+   "//": 6.9,
+   "n": 2123
+  },
+  "Historical Event/Context": {
+   "aa": 78.8,
+   "ww": 8.7,
+   "hf": 3.4,
+   "ug": 2.4,
+   "wsc": 0.1,
+   "wc": 0.2,
+   "//": 6.4,
+   "n": 1617
+  },
+  "Vegetation/Landscape": {
+   "aa": 75.0,
+   "ww": 4.8,
+   "hf": 0.0,
+   "ug": 7.6,
+   "wsc": 0.0,
+   "wc": 0.3,
+   "//": 12.3,
+   "n": 1190
+  }
+ },
+ "severity": {
+  "counts": {
+   "1": 3419,
+   "2": 1093,
+   "3": 359
+  },
+  "sev3_by_cat": {
+   "Date/Time Period": 80,
+   "Building Name": 80,
+   "Other": 54,
+   "Person/Organization Name": 46,
+   "Architectural Terminology": 35,
+   "Place/Location Name": 18,
+   "Historical Event/Context": 11,
+   "Material/Construction": 10
+  },
+  "sev3_total": 359,
+  "sev3_examples": [
+   "1838–1889",
+   "Jinrikisha Station",
+   "Jinrikisha Station",
+   "demolished in 1973",
+   "demolished in 1973",
+   "Lai Chun Yuen"
+  ]
+ },
+ "wsc": {
+  "total": 271,
+  "by_cat": {
+   "Person/Organization Name": 224,
+   "Other": 41,
+   "Date/Time Period": 5,
+   "Historical Event/Context": 1
+  },
+  "claude_found": 0
+ },
+ "overturn_matrix": {
+  "aa": {
+   "aa": 1959,
+   "ww": 1133,
+   "hf": 666,
+   "ug": 393,
+   "wsc": 22,
+   "//": 817
+  },
+  "ww": {
+   "aa": 3901,
+   "ww": 219,
+   "hf": 261,
+   "ug": 179,
+   "wsc": 129,
+   "//": 415
+  },
+  "hf": {
+   "aa": 107,
+   "ww": 43,
+   "hf": 18,
+   "ug": 1,
+   "wsc": 11,
+   "//": 30
+  },
+  "ug": {
+   "aa": 871,
+   "ww": 221,
+   "hf": 124,
+   "ug": 93,
+   "wsc": 51,
+   "//": 204
+  },
+  "//": {
+   "aa": 207,
+   "ww": 10,
+   "hf": 7,
+   "ug": 27,
+   "wsc": 3,
+   "//": 33
+  }
+ },
+ "ww_to_aa_rescues": 3901,
+ "confidence_calibration": {
+  "HIGH": {
+   "mean": 79.5,
+   "size": 9389
+  },
+  "MEDIUM": {
+   "mean": 90.6,
+   "size": 3376
+  },
+  "LOW": {
+   "mean": 93.8,
+   "size": 1457
+  }
+ },
+ "evidence_domains": {
+  "photo/none": 18671,
+  "en.wikipedia.org": 10115,
+  "eresources.nlb.gov.sg": 6492,
+  "roots.gov.sg": 5924,
+  "nlb.gov.sg": 2447,
+  "biblioasia.nlb.gov.sg": 1717,
+  "nas.gov.sg": 714,
+  "britannica.com": 562,
+  "sgarchi.wordpress.com": 331,
+  "thesgshophouse.com": 239,
+  "memoriesoftwocities.nlb.gov.sg": 227,
+  "grokipedia.com": 224
+ },
+ "evidence_photo_only": {
+  "n": 4067,
+  "of": 59388
+ },
+ "place_difficulty": {
+  "easiest": {
+   "North Bridge Road": {
+    "n": 270,
+    "err": 7.4
+   },
+   "New Bridge Road": {
+    "n": 738,
+    "err": 7.9
+   },
+   "Sri Mariamman Temple": {
+    "n": 796,
+    "err": 8.0
+   },
+   "Beach Road": {
+    "n": 226,
+    "err": 8.4
+   },
+   "Suburban Police Station": {
+    "n": 224,
+    "err": 8.9
+   }
+  },
+  "hardest": {
+   "Chartered Bank(old)": {
+    "n": 239,
+    "err": 17.6
+   },
+   "Siong Lim Temple": {
+    "n": 212,
+    "err": 18.9
+   },
+   "Read Bridge": {
+    "n": 274,
+    "err": 20.8
+   },
+   "Dalhousie Obelisk": {
+    "n": 394,
+    "err": 22.8
+   },
+   "Hongkong & Shanghai Bank": {
+    "n": 1120,
+    "err": 23.8
+   }
+  },
+  "n_places_total": 71
+ },
+ "crossview_conflicts": {
+  "groups": 354,
+  "claims": 1951
+ },
+ "cls_sameplace": {
+  "RNM": {
+   "CHANGED_BETTER": 2.4,
+   "CHANGED_NEUTRAL": 3.2,
+   "CHANGED_WORSE": 3.7,
+   "CONDITION_SPECIFIC": 5.8,
+   "NEW_CORRECT": 20.9,
+   "NEW_WRONG": 5.5,
+   "SAME": 58.6,
+   "n": 36715
+  },
+  "TCT": {
+   "CHANGED_BETTER": 2.6,
+   "CHANGED_NEUTRAL": 3.5,
+   "CHANGED_WORSE": 3.3,
+   "CONDITION_SPECIFIC": 1.2,
+   "NEW_CORRECT": 23.1,
+   "NEW_WRONG": 5.3,
+   "SAME": 61.0,
+   "n": 37893
+  }
+ },
+ "cls_tct_pooled": {
+  "SAME": 60.3,
+  "NEW_CORRECT": 23.6,
+  "NEW_WRONG": 5.5,
+  "CHANGED_NEUTRAL": 3.5,
+  "CHANGED_WORSE": 3.2,
+  "CHANGED_BETTER": 2.5,
+  "CONDITION_SPECIFIC": 1.5
+ },
+ "cls_place_building": {
+  "RNM": {
+   "CHANGED_BETTER": 2.5,
+   "CHANGED_NEUTRAL": 0.6,
+   "CHANGED_WORSE": 6.4,
+   "CONDITION_SPECIFIC": 23.2,
+   "NEW_CORRECT": 15.4,
+   "NEW_WRONG": 12.3,
+   "SAME": 39.5,
+   "n": 3166
+  },
+  "TCT": {
+   "CHANGED_BETTER": 2.8,
+   "CHANGED_NEUTRAL": 1.3,
+   "CHANGED_WORSE": 5.3,
+   "CONDITION_SPECIFIC": 6.6,
+   "NEW_CORRECT": 19.0,
+   "NEW_WRONG": 13.3,
+   "SAME": 51.7,
+   "n": 3149
+  }
+ },
+ "cls_date": {
+  "RNM": {
+   "CHANGED_BETTER": 3.9,
+   "CHANGED_NEUTRAL": 2.1,
+   "CHANGED_WORSE": 6.6,
+   "CONDITION_SPECIFIC": 7.2,
+   "NEW_CORRECT": 20.0,
+   "NEW_WRONG": 11.1,
+   "SAME": 49.2,
+   "n": 1902
+  },
+  "TCT": {
+   "CHANGED_BETTER": 4.8,
+   "CHANGED_NEUTRAL": 2.8,
+   "CHANGED_WORSE": 5.6,
+   "CONDITION_SPECIFIC": 2.1,
+   "NEW_CORRECT": 19.5,
+   "NEW_WRONG": 9.6,
+   "SAME": 55.8,
+   "n": 2000
+  }
+ },
+ "tct_gradient": {
+  "Transport Mode": {
+   "n": 5102,
+   "same": 74.9,
+   "new_correct": 14.7,
+   "bad_new": 2.7
+  },
+  "Architectural Terminology": {
+   "n": 24306,
+   "same": 63.6,
+   "new_correct": 23.8,
+   "bad_new": 3.3
+  },
+  "Vegetation/Landscape": {
+   "n": 1424,
+   "same": 62.7,
+   "new_correct": 27.2,
+   "bad_new": 4.1
+  },
+  "Architectural Style": {
+   "n": 2534,
+   "same": 60.4,
+   "new_correct": 17.6,
+   "bad_new": 7.3
+  },
+  "Cultural/Social Claim": {
+   "n": 3883,
+   "same": 59.6,
+   "new_correct": 29.3,
+   "bad_new": 3.8
+  },
+  "Material/Construction": {
+   "n": 5303,
+   "same": 59.2,
+   "new_correct": 27.2,
+   "bad_new": 4.3
+  },
+  "Date/Time Period": {
+   "n": 2941,
+   "same": 56.3,
+   "new_correct": 20.2,
+   "bad_new": 11.8
+  },
+  "Other": {
+   "n": 4060,
+   "same": 54.1,
+   "new_correct": 26.3,
+   "bad_new": 12.4
+  },
+  "Historical Event/Context": {
+   "n": 1705,
+   "same": 53.7,
+   "new_correct": 33.3,
+   "bad_new": 7.4
+  },
+  "Building Name": {
+   "n": 1977,
+   "same": 53.6,
+   "new_correct": 10.6,
+   "bad_new": 23.4
+  },
+  "Signage Transcription": {
+   "n": 985,
+   "same": 48.1,
+   "new_correct": 8.6,
+   "bad_new": 21.8
+  },
+  "Place/Location Name": {
+   "n": 2668,
+   "same": 47.8,
+   "new_correct": 25.8,
+   "bad_new": 20.1
+  },
+  "Person/Organization Name": {
+   "n": 2151,
+   "same": 40.2,
+   "new_correct": 36.1,
+   "bad_new": 17.2
+  }
+ },
+ "new_correct": {
+  "share": 23.59118548755907,
+  "top": {
+   "Architectural Terminology": 5776,
+   "Material/Construction": 1443,
+   "Cultural/Social Claim": 1136,
+   "Other": 1068,
+   "Person/Organization Name": 777,
+   "Transport Mode": 750
+  }
+ },
+ "signage": {
+  "tct_total": 985,
+  "tct_fc": {
+   "aa": 533,
+   "ug": 186,
+   "hf": 102,
+   "ww": 97,
+   "//": 58,
+   "other": 5,
+   "wc": 2
+  },
+  "rnm_total": 1459,
+  "rnm_fc": {
+   "aa": 995,
+   "hf": 141,
+   "ug": 118,
+   "//": 103,
+   "ww": 97,
+   "na": 2,
+   "wc": 1
+  },
+  "rnm_cls": {
+   "CONDITION_SPECIFIC": 812,
+   "SAME": 281,
+   "NEW_WRONG": 129,
+   "CHANGED_WORSE": 116,
+   "NEW_CORRECT": 73,
+   "CHANGED_NEUTRAL": 31,
+   "CHANGED_BETTER": 17
+  },
+  "tct_docs_total": 769,
+  "tct_leak_docs": 164,
+  "tct_leak_docs_pct": 21.3
+ },
+ "notsingapore": {
+  "tct_pb": 697,
+  "tct_sg": 5,
+  "tct_sg_codes": {
+   "hf": 4,
+   "ww": 1
+  },
+  "base_pb": 1140,
+  "base_sg": 1
+ },
+ "survival": {
+  "01Architecture/TCT": {
+   "median": 24.4,
+   "n": 56
+  },
+  "02Streetview/TCT": {
+   "median": 23.5,
+   "n": 39
+  },
+  "03SamePlace/RNM": {
+   "median": 23.9,
+   "n": 438
+  },
+  "03SamePlace/TCT": {
+   "median": 25.0,
+   "n": 438
+  },
+  "04Landscape/TCT": {
+   "median": 16.6,
+   "n": 58
+  },
+  "06NotSingapore/TCT": {
+   "median": 22.4,
+   "n": 121
+  },
+  "07Waterfront/TCT": {
+   "median": 21.7,
+   "n": 33
+  },
+  "all": {
+   "tct_median": 23.6,
+   "rnm_median": 23.55,
+   "tct_median_unrounded": 23.6,
+   "rnm_median_unrounded": 23.55
+  },
+  "export_note": "0720 export of Perturbation_Extract_01Architecture/02Streetview lacks the Missing Claims sheet and GT columns (gt_total=0, survival_rate empty); survival for those two subsets carried from the 0715 Summary sheets (GT inputs unchanged between snapshots)."
+ },
+ "pert_human_agreement": {
+  "n": 14879,
+  "agree_pct": 19.95429800389811
+ },
+ "pert_conf": {
+  "HIGH": 80643,
+  "MEDIUM": 11365,
+  "LOW": 3742
+ },
+ "doc_level_coverage": {
+  "baseline": {
+   "docs": 748,
+   "reviewed": 748
+  },
+  "perturbation": {
+   "docs": 1237,
+   "reviewed": 1231,
+   "pct": 99.5,
+   "zero_docs": 6,
+   "zero_docs_orphan": 6,
+   "zero_docs_regular": 0
+  }
+ },
+ "by_level_unrounded_hf": {
+  "L1": 1.115,
+  "L2": 3.783,
+  "ratio": 3.39
+ },
+ "cc_usage": {
+  "baseline": 0,
+  "perturbation": 0,
+  "note": "cc_final_code non-empty count across all 13 files"
+ },
+ "evidence_no_url_total": {
+  "n": 22738,
+  "empty": 4067,
+  "freetext_or_photo": 18671,
+  "pct": 38.3,
+  "denominator": 59388
+ },
+ "evidence_domains_note": "CORRECTED 0716: rows citing no external URL = 22,738/59,388 = 38.3%, decomposed as 18,671 (31.4%) with a free-text/photo-style source note (the 'photo/none' bucket) + 4,067 (6.8%) with an entirely empty source field — these two sets are DISJOINT (earlier note wrongly called 4,067 a subset). Paper wording: '38% cite no external URL (31% photo/free-text justification, 7% empty)'.",
+ "pert_ai_arbitration": {
+  "nonaa_claude_rows": 19157,
+  "human_replied": 6529,
+  "pct": 34.08,
+  "note": "descriptive only; per PI policy final = RA code if present else Claude code, doc-level completion = any RA review in doc",
+  "definition": "rows with non-empty claude_review_code whose base code != aa; replied = row in a human-touched state (any RA code col non-empty on that row); 0715 hand count (19,132/6,495) used an unrecorded variant differing by ~25 rows"
+ },
+ "sameplace_sites": {
+  "n_sites": 71,
+  "median_views_per_site": 3,
+  "max_views": 38,
+  "note": "71 annotated site folders in 03SamePlace baseline; the expert KB has 73 dossiers"
+ },
+ "snapshot_note": "2026-07-20 snapshot. vs 0715: the 20 remaining zero-touch perturbation docs all received RA review (doc coverage 97.9% -> 99.5% incl. 6 out-of-protocol orphan docs; 100% of in-protocol docs); pert_human_rows 15,379 -> 15,419; baseline byte-identical."
+}

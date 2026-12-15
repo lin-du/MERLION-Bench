@@ -1,0 +1,1928 @@
+spc_id,subset,condition,baseline_quote,baseline_category,baseline_level,baseline_kind,baseline_final_code
+SPC_07_032_F001,Waterfront,TCT,thatched (attap),Material/Construction,Level 1,fact_claim,aa
+SPC_07_032_F001,Waterfront,TCT,canoe/sampan,Transport Mode,Level 1,fact_claim,aa
+SPC_07_032_F001,Waterfront,TCT,pen-and-ink,Material/Construction,Level 1,fact_claim,wc
+SPC_07_032_F001,Waterfront,TCT,1905,Date/Time Period,Level 2,fact_claim,//
+SPC_07_032_F001,Waterfront,TCT,1864,Date/Time Period,Level 2,fact_claim,//
+SPC_07_032_F001,Waterfront,TCT,1930s,Date/Time Period,Level 2,fact_claim,//
+SPC_07_032_F001,Waterfront,TCT,stilt villages,Architectural Terminology,Level 2,arch_term,aa
+SPC_07_032_F001,Waterfront,TCT,smokestacks/chimneys,Architectural Terminology,Level 1,arch_term,aa
+SPC_07_032_F001,Waterfront,TCT,attap,Material/Construction,Level 1,fact_claim,//
+SPC_07_032_F001,Waterfront,TCT,timber,Material/Construction,Level 1,fact_claim,//
+SPC_07_032_F001,Waterfront,TCT,Kallang River,Place/Location Name,Level 1,fact_claim,aa
+SPC_07_032_F001,Waterfront,TCT,canoe,Transport Mode,Level 1,fact_claim,//
+SPC_07_032_F001,Waterfront,TCT,water reeds,Vegetation/Landscape,Level 1,fact_claim,aa
+SPC_07_032_F001,Waterfront,TCT,"Singapore,..............................",Signage Transcription,Level 1,fact_claim,aa
+SPC_07_032_F001,Waterfront,TCT,Kallang River.,Signage Transcription,Level 1,fact_claim,aa
+SPC_07_032_F001,Waterfront,TCT,river boat,Transport Mode,Level 1,fact_claim,aa
+SPC_07_032_F001,Waterfront,TCT,palms,Vegetation/Landscape,Level 1,fact_claim,aa
+SPC_07_032_F001,Waterfront,TCT,Kallang River,Place/Location Name,Level 2,fact_claim,aa
+SPC_07_032_F001,Waterfront,TCT,early 20th-century,Date/Time Period,Level 2,fact_claim,//
+SPC_07_032_F001,Waterfront,TCT,timber,Material/Construction,Level 2,fact_claim,//
+SPC_07_032_F001,Waterfront,TCT,timber shores,Material/Construction,Level 2,fact_claim,aa
+SPC_07_032_F001,Waterfront,TCT,terraced masonry,Material/Construction,Level 2,fact_claim,wc
+SPC_07_032_F001,Waterfront,TCT,thatched attap roofs,Material/Construction,Level 2,fact_claim,aa
+SPC_07_032_F001,Waterfront,TCT,hand-paddled sampan,Transport Mode,Level 2,fact_claim,ug
+SPC_07_032_F001,Waterfront,TCT,steel-hulled steamship,Transport Mode,Level 2,fact_claim,ug
+SPC_07_032_F001,Waterfront,TCT,"Singapore,.......",Signage Transcription,Level 2,fact_claim,aa
+SPC_07_032_F001,Waterfront,TCT,National Library Board Singapore,Person/Organization Name,Level 2,fact_claim,aa
+SPC_07_032_F001,Waterfront,TCT,Port of Singapore Authority,Person/Organization Name,Level 2,fact_claim,aa
+SPC_07_032_F001,Waterfront,TCT,Tanjong Pagar Dock Board,Person/Organization Name,Level 2,fact_claim,aa
+SPC_07_032_F001,Waterfront,TCT,expropriated by the government in 1905,Historical Event/Context,Level 2,fact_claim,aa
+SPC_07_032_F001,Waterfront,TCT,established in 1864,Date/Time Period,Level 2,fact_claim,aa
+SPC_07_032_F001,Waterfront,TCT,Kallang Airport,Building Name,Level 2,fact_claim,wc
+SPC_07_032_F001,Waterfront,TCT,land reclamation projects,Historical Event/Context,Level 2,fact_claim,aa
+SPC_07_032_F001,Waterfront,TCT,eradicated in the 1930s,Date/Time Period,Level 2,fact_claim,aa
+SPC_07_032_F001,Waterfront,TCT,Kallang Basin,Place/Location Name,Level 2,fact_claim,aa
+SPC_07_032_F001,Waterfront,TCT,Kallang Airport,Building Name,Level 3,fact_claim,aa
+SPC_07_032_F001,Waterfront,TCT,1930s,Date/Time Period,Level 3,fact_claim,aa
+SPC_07_032_F001,Waterfront,TCT,Kallang Basin,Place/Location Name,Level 3,fact_claim,aa
+SPC_07_032_F001,Waterfront,TCT,Orientalist,Cultural/Social Claim,Level 3,fact_claim,ww
+SPC_07_032_F001,Waterfront,TCT,bamboo,Vegetation/Landscape,Level 3,fact_claim,ww
+SPC_07_032_F001,Waterfront,TCT,hand-paddled boat,Transport Mode,Level 3,fact_claim,ug
+SPC_07_032_F001,Waterfront,TCT,thatched roofs,Material/Construction,Level 3,fact_claim,wc
+SPC_07_032_F001,Waterfront,TCT,Kallang River,Place/Location Name,Level 3,fact_claim,aa
+SPC_07_032_F001,Waterfront,TCT,thatched roofs,Architectural Terminology,Level 3,arch_term,aa
+SPC_07_032_F001,Waterfront,TCT,elevated floors,Architectural Terminology,Level 2,arch_term,aa
+SPC_07_032_F001,Waterfront,TCT,thatched attap roofs,Architectural Terminology,Level 2,arch_term,aa
+SPC_07_032_F001,Waterfront,TCT,terraced masonry,Architectural Terminology,Level 2,arch_term,aa
+SPC_07_032_F001,Waterfront,TCT,altar steps,Architectural Terminology,Level 2,arch_term,ww1
+SPC_07_032_F001,Waterfront,TCT,timber shoring/props,Architectural Terminology,Level 1,arch_term,wc
+SPC_07_032_F001,Waterfront,TCT,thatched,Architectural Terminology,Level 1,arch_term,//
+SPC_07_032_F001,Waterfront,TCT,timber stilts,Architectural Terminology,Level 1,arch_term,aa
+SPC_07_032_F001,Waterfront,TCT,single-storey,Architectural Terminology,Level 1,arch_term,aa
+SPC_07_032_F001,Waterfront,TCT,arched gateway,Architectural Terminology,Level 1,arch_term,ww
+SPC_07_032_F001,Waterfront,TCT,industrial sheds,Architectural Terminology,Level 1,arch_term,aa
+SPC_07_032_F001,Waterfront,TCT,terraced/stepped masonry walls,Architectural Terminology,Level 1,arch_term,aa
+SPC_07_032_F001,Waterfront,TCT,basin,Architectural Terminology,Level 1,arch_term,aa
+SPC_02_113_F001,Waterfront,TCT,à vol d'oiseau,Signage Transcription,Level 1,fact_claim,aa
+SPC_02_113_F001,Waterfront,TCT,Pearl's Hill,Place/Location Name,Level 2,fact_claim,ug
+SPC_02_113_F001,Waterfront,TCT,European colonial,Architectural Style,Level 2,fact_claim,ww1
+SPC_02_113_F001,Waterfront,TCT,à vol d'oiseau,Signage Transcription,Level 2,fact_claim,aa
+SPC_02_113_F001,Waterfront,TCT,A History of Modern Singapore,Other: Publication Title,Level 3,fact_claim,aa
+SPC_02_113_F001,Waterfront,TCT,French inscription,Other: Language,Level 3,fact_claim,aa
+SPC_02_113_F001,Waterfront,TCT,stilted vernacular settlements,Architectural Style,Level 3,fact_claim,aa
+SPC_02_113_F001,Waterfront,TCT,masonry structures,Material/Construction,Level 3,fact_claim,aa
+SPC_02_113_F001,Waterfront,TCT,structured roof,Architectural Terminology,Level 1,arch_term,ww1
+SPC_02_113_F001,Waterfront,TCT,multi-storey,Architectural Terminology,Level 1,arch_term,aa
+SPC_02_113_F001,Waterfront,TCT,single-storey,Architectural Terminology,Level 1,arch_term,aa
+SPC_02_113_F001,Waterfront,TCT,two-storey,Architectural Terminology,Level 1,arch_term,aa
+SPC_02_113_F001,Waterfront,TCT,wooden bridge,Material/Construction,Level 1,fact_claim,ug
+SPC_02_113_F001,Waterfront,TCT,Wooden palisades,Material/Construction,Level 1,fact_claim,ug
+SPC_02_113_F001,Waterfront,TCT,wooden planks,Material/Construction,Level 1,fact_claim,ug
+SPC_02_113_F001,Waterfront,TCT,Singapore.,Signage Transcription,Level 1,fact_claim,aa
+SPC_02_113_F001,Waterfront,TCT,à vol d'oiseau,Signage Transcription,Level 1,fact_claim,//
+SPC_02_113_F001,Waterfront,TCT,64,Signage Transcription,Level 1,fact_claim,aa
+SPC_02_113_F001,Waterfront,TCT,lighter craft,Transport Mode,Level 1,fact_claim,ug
+SPC_02_113_F001,Waterfront,TCT,Singapore River basin,Place/Location Name,Level 2,fact_claim,aa
+SPC_02_113_F001,Waterfront,TCT,Singapore,Signage Transcription,Level 2,fact_claim,aa
+SPC_02_113_F001,Waterfront,TCT,Pearl's Hill,Place/Location Name,Level 2,fact_claim,ug
+SPC_02_113_F001,Waterfront,TCT,Fort Canning Hill,Place/Location Name,Level 2,fact_claim,ug
+SPC_02_113_F001,Waterfront,TCT,upper Singapore River bend,Place/Location Name,Level 2,fact_claim,ug
+SPC_02_113_F001,Waterfront,TCT,European colonial influence,Architectural Style,Level 2,fact_claim,ww1
+SPC_02_113_F001,Waterfront,TCT,indigenous or early immigrant vernacular architecture,Architectural Style,Level 2,fact_claim,aa
+SPC_02_113_F001,Waterfront,TCT,wooden/attap,Material/Construction,Level 2,fact_claim,aa
+SPC_02_113_F001,Waterfront,TCT,small boats,Transport Mode,Level 2,fact_claim,aa
+SPC_02_113_F001,Waterfront,TCT,steel,Material/Construction,Level 2,fact_claim,aa
+SPC_02_113_F001,Waterfront,TCT,postcard format,Other: Media Format,Level 2,fact_claim,aa
+SPC_02_113_F001,Waterfront,TCT,French,Other: Language,Level 2,fact_claim,aa
+SPC_02_113_F001,Waterfront,TCT,à vol d'oiseau,Signage Transcription,Level 2,fact_claim,aa
+SPC_02_113_F001,Waterfront,TCT,64,Signage Transcription,Level 2,fact_claim,aa
+SPC_02_113_F001,Waterfront,TCT,A History of Modern Singapore,Other: Publication,Level 3,fact_claim,//
+SPC_02_113_F001,Waterfront,TCT,"Turnbull, C.M.",Person/Organization Name,Level 3,fact_claim,aa
+SPC_02_113_F001,Waterfront,TCT,Singapore River,Place/Location Name,Level 3,fact_claim,ug
+SPC_02_113_F001,Waterfront,TCT,concrete godowns,Material/Construction,Level 3,fact_claim,ww1
+SPC_02_113_F001,Waterfront,TCT,stone embankments,Material/Construction,Level 3,fact_claim,aa
+SPC_02_113_F001,Waterfront,TCT,indigenous riverine settlements,Cultural/Social Claim,Level 3,fact_claim,aa
+SPC_02_113_F001,Waterfront,TCT,late 19th and 20th centuries,Date/Time Period,Level 3,fact_claim,aa
+SPC_02_113_F001,Waterfront,TCT,French inscription,Other: Language,Level 3,fact_claim,aa
+SPC_02_113_F001,Waterfront,TCT,commercial postcard,Other: Artifact Type,Level 3,fact_claim,aa
+SPC_02_113_F001,Waterfront,TCT,wooden bridge,Material/Construction,Level 3,fact_claim,ug
+SPC_02_113_F001,Waterfront,TCT,small boats,Transport Mode,Level 3,fact_claim,aa
+SPC_02_113_F001,Waterfront,TCT,stilted,Material/Construction,Level 3,fact_claim,aa
+SPC_02_113_F001,Waterfront,TCT,bridge,Architectural Terminology,Level 3,arch_term,aa
+SPC_02_113_F001,Waterfront,TCT,stilted,Architectural Terminology,Level 3,arch_term,aa
+SPC_02_113_F001,Waterfront,TCT,arched,Architectural Terminology,Level 3,arch_term,aa
+SPC_02_113_F001,Waterfront,TCT,arched masonry bridges,Architectural Terminology,Level 2,arch_term,//
+SPC_02_113_F001,Waterfront,TCT,wooden bridge,Architectural Terminology,Level 2,arch_term,ug
+SPC_02_113_F001,Waterfront,TCT,vernacular architecture,Architectural Terminology,Level 2,arch_term,aa
+SPC_02_113_F001,Waterfront,TCT,attap structures,Architectural Terminology,Level 2,arch_term,aa
+SPC_02_113_F001,Waterfront,TCT,arched colonnades,Architectural Terminology,Level 2,arch_term,ww1
+SPC_02_113_F001,Waterfront,TCT,jetties,Architectural Terminology,Level 1,arch_term,ug
+SPC_02_113_F001,Waterfront,TCT,palisades,Architectural Terminology,Level 1,arch_term,//
+SPC_02_113_F001,Waterfront,TCT,masonry building,Architectural Terminology,Level 1,arch_term,aa
+SPC_02_113_F001,Waterfront,TCT,vernacular structures,Architectural Terminology,Level 1,arch_term,aa
+SPC_02_113_F001,Waterfront,TCT,arcades,Architectural Terminology,Level 1,arch_term,ww1
+SPC_02_113_F001,Waterfront,TCT,colonnades,Architectural Terminology,Level 1,arch_term,ww1
+SPC_02_113_F001,Waterfront,TCT,gable ends,Architectural Terminology,Level 1,arch_term,aa
+SPC_02_113_F001,Waterfront,TCT,pitched roofs,Architectural Terminology,Level 1,arch_term,aa
+SPC_02_114_F001,Waterfront,TCT,New Harbour,Place/Location Name,Level 2,fact_claim,aa
+SPC_02_114_F001,Waterfront,TCT,Keppel Harbour,Place/Location Name,Level 2,fact_claim,aa
+SPC_02_114_F001,Waterfront,TCT,"National Library Board, Singapore",Person/Organization Name,Level 2,fact_claim,aa
+SPC_02_114_F001,Waterfront,TCT,1905,Date/Time Period,Level 2,fact_claim,aa
+SPC_02_114_F001,Waterfront,TCT,1864,Date/Time Period,Level 2,fact_claim,aa
+SPC_02_114_F001,Waterfront,TCT,masonry dry docks,Architectural Terminology,Level 2,arch_term,aa
+SPC_02_114_F001,Waterfront,TCT,A-frame crane,Architectural Terminology,Level 2,arch_term,wc: [equipment/technology term]
+SPC_02_114_F001,Waterfront,TCT,boatbuilding shed,Architectural Terminology,Level 2,arch_term,ug
+SPC_02_114_F001,Waterfront,TCT,open-gabled building,Architectural Terminology,Level 2,arch_term,aa
+SPC_02_114_F001,Waterfront,TCT,stepped masonry structures,Architectural Terminology,Level 2,arch_term,ug
+SPC_02_114_F001,Waterfront,TCT,stepped slipways,Architectural Terminology,Level 2,arch_term,ww1
+SPC_02_114_F001,Waterfront,TCT,sheerlegs,Architectural Terminology,Level 1,arch_term,aa
+SPC_02_114_F001,Waterfront,TCT,terraced masonry,Architectural Terminology,Level 1,arch_term,ug
+SPC_02_114_F001,Waterfront,TCT,masonry chimney,Architectural Terminology,Level 1,arch_term,aa
+SPC_02_114_F001,Waterfront,TCT,internal framework,Architectural Terminology,Level 1,arch_term,//
+SPC_02_114_F001,Waterfront,TCT,wooden,Material/Construction,Level 1,fact_claim,aa
+SPC_02_114_F001,Waterfront,TCT,sheerlegs,Other: Equipment/Machinery,Level 1,fact_claim,aa
+SPC_02_114_F001,Waterfront,TCT,Singapore.,Signage Transcription,Level 1,fact_claim,aa
+SPC_02_114_F001,Waterfront,TCT,Sur la route de France,Signage Transcription,Level 1,fact_claim,aa
+SPC_02_114_F001,Waterfront,TCT,Henri de Turlevoz,Person/Organization Name,Level 1,fact_claim,ug
+SPC_02_114_F001,Waterfront,TCT,flat-bottomed vessels,Transport Mode,Level 1,fact_claim,aa
+SPC_02_114_F001,Waterfront,TCT,stone/concrete,Material/Construction,Level 1,fact_claim,ug
+SPC_02_114_F001,Waterfront,TCT,Telok Blangah docks,Place/Location Name,Level 2,fact_claim,ug
+SPC_02_114_F001,Waterfront,TCT,Tanjong Pagar,Place/Location Name,Level 2,fact_claim,ug
+SPC_02_114_F001,Waterfront,TCT,Keppel Harbour (New Harbour),Place/Location Name,Level 2,fact_claim,aa
+SPC_02_114_F001,Waterfront,TCT,late 19th or early 20th-century,Date/Time Period,Level 2,fact_claim,aa
+SPC_02_114_F001,Waterfront,TCT,steam-powered vessels,Transport Mode,Level 2,fact_claim,aa
+SPC_02_114_F001,Waterfront,TCT,iron-hulled,Material/Construction,Level 2,fact_claim,aa
+SPC_02_114_F001,Waterfront,TCT,Messageries Maritimes,Person/Organization Name,Level 2,fact_claim,aa
+SPC_02_114_F001,Waterfront,TCT,Sur la route de France,Signage Transcription,Level 2,fact_claim,aa
+SPC_02_114_F001,Waterfront,TCT,National Library Board,Person/Organization Name,Level 2,fact_claim,aa
+SPC_02_114_F001,Waterfront,TCT,Tanjong Pagar Dock Board,Person/Organization Name,Level 2,fact_claim,ug
+SPC_02_114_F001,Waterfront,TCT,expropriated by the government in 1905,Historical Event/Context,Level 2,fact_claim,ug
+SPC_02_114_F001,Waterfront,TCT,formed in 1864,Date/Time Period,Level 2,fact_claim,ug
+SPC_02_114_F001,Waterfront,TCT,Tanjong Pagar Dock Company,Person/Organization Name,Level 2,fact_claim,ug
+SPC_02_114_F001,Waterfront,TCT,"National Library Board, Singapore",Person/Organization Name,Level 3,fact_claim,aa
+SPC_02_114_F001,Waterfront,TCT,Keppel wharves,Place/Location Name,Level 3,fact_claim,ug
+SPC_02_114_F001,Waterfront,TCT,Tanjong Pagar Dock Board,Person/Organization Name,Level 3,fact_claim,ug
+SPC_02_114_F001,Waterfront,TCT,excavated and leveled,Historical Event/Context,Level 3,fact_claim,ug
+SPC_02_114_F001,Waterfront,TCT,steamships,Transport Mode,Level 3,fact_claim,aa
+SPC_02_114_F001,Waterfront,TCT,Asia,Place/Location Name,Level 3,fact_claim,//
+SPC_02_114_F001,Waterfront,TCT,Europe,Place/Location Name,Level 3,fact_claim,//
+SPC_02_114_F001,Waterfront,TCT,Sur la route de France,Signage Transcription,Level 3,fact_claim,aa
+SPC_02_114_F001,Waterfront,TCT,French,Cultural/Social Claim,Level 3,fact_claim,aa
+SPC_02_114_F001,Waterfront,TCT,densely forested hills,Vegetation/Landscape,Level 3,fact_claim,aa
+SPC_02_114_F001,Waterfront,TCT,sheerlegs crane,Other: Technology/Equipment,Level 3,fact_claim,aa
+SPC_02_114_F001,Waterfront,TCT,wooden,Material/Construction,Level 3,fact_claim,ww1
+SPC_02_114_F001,Waterfront,TCT,steam-pump,Other: Technology/Equipment,Level 3,fact_claim,aa
+SPC_02_114_F001,Waterfront,TCT,wharves,Architectural Terminology,Level 3,arch_term,aa
+SPC_02_114_F001,Waterfront,TCT,dry docks,Architectural Terminology,Level 3,arch_term,ww1
+SPC_02_114_F001,Waterfront,TCT,terraced,Architectural Terminology,Level 3,arch_term,aa
+SPC_02_114_F001,Waterfront,TCT,wooden pilings,Architectural Terminology,Level 2,arch_term,aa
+SPC_02_114_F001,Waterfront,TCT,sheerlegs,Architectural Terminology,Level 2,arch_term,aa
+SPC_02_114_F001,Waterfront,TCT,pump house,Architectural Terminology,Level 2,arch_term,aa
+SPC_02_114_F001,Waterfront,TCT,open-gabled,Architectural Terminology,Level 2,arch_term,aa
+SPC_02_114_F001,Waterfront,TCT,dry docks,Architectural Terminology,Level 2,arch_term,aa
+SPC_02_114_F001,Waterfront,TCT,slipways,Architectural Terminology,Level 2,arch_term,aa
+SPC_02_114_F001,Waterfront,TCT,retaining structures,Architectural Terminology,Level 1,arch_term,//
+SPC_02_114_F001,Waterfront,TCT,A-frame structure,Architectural Terminology,Level 1,arch_term,aa
+SPC_02_114_F001,Waterfront,TCT,vertical pilings,Architectural Terminology,Level 1,arch_term,aa
+SPC_02_114_F001,Waterfront,TCT,terraced,Architectural Terminology,Level 1,arch_term,//
+SPC_02_114_F001,Waterfront,TCT,dry docks,Architectural Terminology,Level 1,arch_term,aa
+SPC_02_114_F001,Waterfront,TCT,slipways,Architectural Terminology,Level 1,arch_term,ww1
+SPC_02_114_F001,Waterfront,TCT,shed,Architectural Terminology,Level 1,arch_term,aa
+SPC_02_114_F001,Waterfront,TCT,smokestack,Architectural Terminology,Level 1,arch_term,aa
+SPC_02_124_F001,Waterfront,TCT,corrugated roofs,Material/Construction,Level 1,fact_claim,ug
+SPC_02_124_F001,Waterfront,TCT,*twakows*,Transport Mode,Level 1,fact_claim,aa
+SPC_02_124_F001,Waterfront,TCT,*sampans*,Transport Mode,Level 1,fact_claim,ww2
+SPC_02_124_F001,Waterfront,TCT,Tanjong Rhu,Place/Location Name,Level 2,fact_claim,//
+SPC_02_124_F001,Waterfront,TCT,ocean-going ships,Transport Mode,Level 2,fact_claim,aa
+SPC_02_124_F001,Waterfront,TCT,Roots.gov.sg,Other: Source,Level 2,fact_claim,wsc
+SPC_02_124_F001,Waterfront,TCT,19th century until the late 20th century,Date/Time Period,Level 2,fact_claim,ug
+SPC_02_124_F001,Waterfront,TCT,European or elite merchant classes,Cultural/Social Claim,Level 3,fact_claim,ug
+SPC_02_124_F001,Waterfront,TCT,solid-walled residential buildings,Material/Construction,Level 3,fact_claim,ug
+SPC_02_124_F001,Waterfront,TCT,wooden piles and planks,Material/Construction,Level 3,fact_claim,aa
+SPC_02_124_F001,Waterfront,TCT,stilted wooden structures,Material/Construction,Level 3,fact_claim,aa
+SPC_02_124_F001,Waterfront,TCT,residential buildings,Architectural Terminology,Level 3,arch_term,ug
+SPC_02_124_F001,Waterfront,TCT,planks,Architectural Terminology,Level 3,arch_term,//
+SPC_02_124_F001,Waterfront,TCT,piles,Architectural Terminology,Level 3,arch_term,//
+SPC_02_124_F001,Waterfront,TCT,wooden structures,Architectural Terminology,Level 3,arch_term,aa
+SPC_02_124_F001,Waterfront,TCT,high-rise residential,Architectural Terminology,Level 2,arch_term,aa
+SPC_02_124_F001,Waterfront,TCT,stilts/piles,Architectural Terminology,Level 1,arch_term,//
+SPC_02_124_F001,Waterfront,TCT,corrugated roofs,Architectural Terminology,Level 1,arch_term,ug
+SPC_02_124_F001,Waterfront,TCT,wooden stilts/piles,Material/Construction,Level 1,fact_claim,aa
+SPC_02_124_F001,Waterfront,TCT,corrugated,Material/Construction,Level 1,fact_claim,ug
+SPC_02_124_F001,Waterfront,TCT,attap (thatch),Material/Construction,Level 1,fact_claim,aa
+SPC_02_124_F001,Waterfront,TCT,whitewashed/plastered,Material/Construction,Level 1,fact_claim,ug
+SPC_02_124_F001,Waterfront,TCT,kajang mats/awnings,Material/Construction,Level 1,fact_claim,ww1
+SPC_02_124_F001,Waterfront,TCT,"Chinese Ship-Building Yard, Singapore.",Signage Transcription,Level 1,fact_claim,aa
+SPC_02_124_F001,Waterfront,TCT,twakows,Transport Mode,Level 1,fact_claim,//
+SPC_02_124_F001,Waterfront,TCT,"Chinese Ship-Building Yard, Singapore.",Signage Transcription,Level 2,fact_claim,aa
+SPC_02_124_F001,Waterfront,TCT,Tanjong Rhu area,Place/Location Name,Level 2,fact_claim,ug
+SPC_02_124_F001,Waterfront,TCT,Kallang River basin,Place/Location Name,Level 2,fact_claim,ug
+SPC_02_124_F001,Waterfront,TCT,thatch roofs,Material/Construction,Level 2,fact_claim,aa
+SPC_02_124_F001,Waterfront,TCT,wooden stilts,Material/Construction,Level 2,fact_claim,aa
+SPC_02_124_F001,Waterfront,TCT,lighterage vessels,Transport Mode,Level 2,fact_claim,aa
+SPC_02_124_F001,Waterfront,TCT,twakows,Transport Mode,Level 2,fact_claim,aa
+SPC_02_124_F001,Waterfront,TCT,nipah palm leaves,Vegetation/Landscape,Level 2,fact_claim,ww1
+SPC_02_124_F001,Waterfront,TCT,plank walkways,Material/Construction,Level 2,fact_claim,aa
+SPC_02_124_F001,Waterfront,TCT,wooden piles,Material/Construction,Level 2,fact_claim,aa
+SPC_02_124_F001,Waterfront,TCT,concrete wharves,Material/Construction,Level 2,fact_claim,//
+SPC_02_124_F001,Waterfront,TCT,postcard,Other: Media Format,Level 2,fact_claim,aa
+SPC_02_124_F001,Waterfront,TCT,masonry homes,Material/Construction,Level 2,fact_claim,ug
+SPC_02_124_F001,Waterfront,TCT,Chinese shipwrights,Cultural/Social Claim,Level 2,fact_claim,aa
+SPC_02_124_F001,Waterfront,TCT,spatial division of class and race,Cultural/Social Claim,Level 2,fact_claim,//
+SPC_02_124_F001,Waterfront,TCT,National Heritage Board,Person/Organization Name,Level 2,fact_claim,wsc
+SPC_02_124_F001,Waterfront,TCT,Roots.gov.sg,Other: Source,Level 2,fact_claim,//
+SPC_02_124_F001,Waterfront,TCT,Jurong,Place/Location Name,Level 2,fact_claim,//
+SPC_02_124_F001,Waterfront,TCT,relocated these yards to Jurong,Historical Event/Context,Level 2,fact_claim,ug
+SPC_02_124_F001,Waterfront,TCT,Singapore government,Person/Organization Name,Level 2,fact_claim,ug
+SPC_02_124_F001,Waterfront,TCT,1970s and 1980s,Date/Time Period,Level 2,fact_claim,ug
+SPC_02_124_F001,Waterfront,TCT,late 20th century,Date/Time Period,Level 2,fact_claim,//
+SPC_02_124_F001,Waterfront,TCT,19th century,Date/Time Period,Level 2,fact_claim,//
+SPC_02_124_F001,Waterfront,TCT,concrete retaining walls,Material/Construction,Level 3,fact_claim,//
+SPC_02_124_F001,Waterfront,TCT,National Heritage Board,Person/Organization Name,Level 3,fact_claim,wsc
+SPC_02_124_F001,Waterfront,TCT,post-independence land reclamation,Historical Event/Context,Level 3,fact_claim,ug
+SPC_02_124_F001,Waterfront,TCT,Tanjong Rhu,Place/Location Name,Level 3,fact_claim,ug
+SPC_02_124_F001,Waterfront,TCT,English typography,Other: Language/Typography,Level 3,fact_claim,aa
+SPC_02_124_F001,Waterfront,TCT,elite merchant classes,Cultural/Social Claim,Level 3,fact_claim,ug
+SPC_02_124_F001,Waterfront,TCT,European,Cultural/Social Claim,Level 3,fact_claim,ww1
+SPC_02_124_F001,Waterfront,TCT,wooden lighterage vessels,Transport Mode,Level 3,fact_claim,aa
+SPC_02_124_F001,Waterfront,TCT,Chinese Ship-Building Yard,Signage Transcription,Level 3,fact_claim,aa
+SPC_02_124_F001,Waterfront,TCT,retaining walls,Architectural Terminology,Level 3,arch_term,//
+SPC_02_124_F001,Waterfront,TCT,solid-walled,Architectural Terminology,Level 3,arch_term,//
+SPC_02_124_F001,Waterfront,TCT,wooden piles,Architectural Terminology,Level 3,arch_term,//
+SPC_02_124_F001,Waterfront,TCT,thatched roofs,Architectural Terminology,Level 3,arch_term,aa
+SPC_02_124_F001,Waterfront,TCT,stilted,Architectural Terminology,Level 3,arch_term,aa
+SPC_02_124_F001,Waterfront,TCT,high-rise residential development,Architectural Terminology,Level 2,arch_term,ug
+SPC_02_124_F001,Waterfront,TCT,masonry homes,Architectural Terminology,Level 2,arch_term,ug
+SPC_02_124_F001,Waterfront,TCT,plank walkways,Architectural Terminology,Level 2,arch_term,aa
+SPC_02_124_F001,Waterfront,TCT,wooden piles,Architectural Terminology,Level 2,arch_term,aa
+SPC_02_124_F001,Waterfront,TCT,concrete wharves,Architectural Terminology,Level 2,arch_term,aa
+SPC_02_124_F001,Waterfront,TCT,warehouses,Architectural Terminology,Level 2,arch_term,aa
+SPC_02_124_F001,Waterfront,TCT,villas,Architectural Terminology,Level 2,arch_term,aa
+SPC_02_124_F001,Waterfront,TCT,thatch roofs,Architectural Terminology,Level 2,arch_term,aa
+SPC_02_124_F001,Waterfront,TCT,wooden stilts,Architectural Terminology,Level 2,arch_term,aa
+SPC_02_124_F001,Waterfront,TCT,vernacular construction,Architectural Terminology,Level 2,arch_term,aa
+SPC_02_124_F001,Waterfront,TCT,scaffolding,Architectural Terminology,Level 1,arch_term,ww1
+SPC_02_124_F001,Waterfront,TCT,eaves,Architectural Terminology,Level 1,arch_term,aa
+SPC_02_124_F001,Waterfront,TCT,piles,Architectural Terminology,Level 1,arch_term,aa
+SPC_02_124_F001,Waterfront,TCT,vernacular structures,Architectural Terminology,Level 1,arch_term,aa
+SPC_02_140_F001,Waterfront,TCT,St Andrew's Cathedral,Building Name,Level 2,fact_claim,aa
+SPC_02_140_F001,Waterfront,TCT,rowboats,Transport Mode,Level 2,fact_claim,aa
+SPC_02_140_F001,Waterfront,TCT,commercial postcard,Other: Media Format,Level 2,fact_claim,aa
+SPC_02_140_F001,Waterfront,TCT,frontage,Architectural Terminology,Level 3,arch_term,//
+SPC_02_140_F001,Waterfront,TCT,skyline,Architectural Terminology,Level 3,arch_term,//
+SPC_02_140_F001,Waterfront,TCT,the Sea Side (Esplanade),Signage Transcription,Level 1,fact_claim,aa
+SPC_02_140_F001,Waterfront,TCT,rowboats,Transport Mode,Level 1,fact_claim,aa
+SPC_02_140_F001,Waterfront,TCT,the Sea Side (Esplanade),Signage Transcription,Level 2,fact_claim,aa
+SPC_02_140_F001,Waterfront,TCT,St Andrew's Cathedral,Building Name,Level 2,fact_claim,aa
+SPC_02_140_F001,Waterfront,TCT,Padang,Place/Location Name,Level 2,fact_claim,aa
+SPC_02_140_F001,Waterfront,TCT,Gothic Revival,Architectural Style,Level 2,fact_claim,aa
+SPC_02_140_F001,Waterfront,TCT,Singapore River,Place/Location Name,Level 2,fact_claim,aa
+SPC_02_140_F001,Waterfront,TCT,cargo ships,Transport Mode,Level 2,fact_claim,aa
+SPC_02_140_F001,Waterfront,TCT,masted lighter vessels,Transport Mode,Level 2,fact_claim,aa
+SPC_02_140_F001,Waterfront,TCT,small rowboats,Transport Mode,Level 2,fact_claim,aa
+SPC_02_140_F001,Waterfront,TCT,early 20th-century,Date/Time Period,Level 2,fact_claim,aa
+SPC_02_140_F001,Waterfront,TCT,commercial postcard,Other: Media Format,Level 2,fact_claim,aa
+SPC_02_140_F001,Waterfront,TCT,Urban Redevelopment Authority,Person/Organization Name,Level 2,fact_claim,aa
+SPC_02_140_F001,Waterfront,TCT,Esplanade complex,Building Name,Level 2,fact_claim,ww1
+SPC_02_140_F001,Waterfront,TCT,Marina Centre,Place/Location Name,Level 2,fact_claim,aa
+SPC_02_140_F001,Waterfront,TCT,late 20th century,Date/Time Period,Level 2,fact_claim,ww2
+SPC_02_140_F001,Waterfront,TCT,"National Library Board, Singapore",Person/Organization Name,Level 3,fact_claim,aa
+SPC_02_140_F001,Waterfront,TCT,land reclamation,Historical Event/Context,Level 3,fact_claim,aa
+SPC_02_140_F001,Waterfront,TCT,dense tree line,Vegetation/Landscape,Level 3,fact_claim,aa
+SPC_02_140_F001,Waterfront,TCT,masted lighters,Transport Mode,Level 3,fact_claim,aa
+SPC_02_140_F001,Waterfront,TCT,rowboats,Transport Mode,Level 3,fact_claim,aa
+SPC_02_140_F001,Waterfront,TCT,sea wall,Architectural Terminology,Level 3,arch_term,aa
+SPC_02_140_F001,Waterfront,TCT,pointed pinnacle,Architectural Terminology,Level 2,arch_term,ww1
+SPC_02_140_F001,Waterfront,TCT,sea wall,Architectural Terminology,Level 1,arch_term,aa
+SPC_02_141_F001,Waterfront,TCT,"G. R. Lambert & Co. Gresham House, Singapore",Signage Transcription,Level 1,fact_claim,aa
+SPC_02_141_F001,Waterfront,TCT,G. R. Lambert & Co.,Person/Organization Name,Level 1,fact_claim,//
+SPC_02_141_F001,Waterfront,TCT,English,Other: Language,Level 1,fact_claim,//
+SPC_02_141_F001,Waterfront,TCT,Western-style,Cultural/Social Claim,Level 1,fact_claim,ug
+SPC_02_141_F001,Waterfront,TCT,General Post Office,Building Name,Level 2,fact_claim,aa
+SPC_02_141_F001,Waterfront,TCT,Johnston's Pier,Building Name,Level 2,fact_claim,aa
+SPC_02_141_F001,Waterfront,TCT,G. R. Lambert & Co.,Person/Organization Name,Level 2,fact_claim,//
+SPC_02_141_F001,Waterfront,TCT,G. R. Lambert & Co. Gresham House,Signage Transcription,Level 2,fact_claim,aa
+SPC_02_141_F001,Waterfront,TCT,ocean-going vessels,Transport Mode,Level 2,fact_claim,aa
+SPC_02_141_F001,Waterfront,TCT,late 19th/early 20th-century,Date/Time Period,Level 2,fact_claim,aa
+SPC_02_141_F001,Waterfront,TCT,local boatman performs the physical labour of rowing,Cultural/Social Claim,Level 2,fact_claim,//
+SPC_02_141_F001,Waterfront,TCT,G.R. Lambert & Co.,Person/Organization Name,Level 3,fact_claim,aa
+SPC_02_141_F001,Waterfront,TCT,roof,Architectural Terminology,Level 2,arch_term,//
+SPC_02_141_F001,Waterfront,TCT,flat or low-pitched main roof,Architectural Terminology,Level 1,arch_term,aa
+SPC_02_141_F001,Waterfront,TCT,Classical proportions,Architectural Style,Level 1,fact_claim,aa
+SPC_02_141_F001,Waterfront,TCT,rowboat,Transport Mode,Level 1,fact_claim,aa
+SPC_02_141_F001,Waterfront,TCT,rowboats,Transport Mode,Level 1,fact_claim,aa
+SPC_02_141_F001,Waterfront,TCT,"G. R. Lambert & Co. Gresham House, Singapore",Signage Transcription,Level 1,fact_claim,//
+SPC_02_141_F001,Waterfront,TCT,Gresham House,Building Name,Level 1,fact_claim,//
+SPC_02_141_F001,Waterfront,TCT,G. R. Lambert & Co.,Person/Organization Name,Level 1,fact_claim,//
+SPC_02_141_F001,Waterfront,TCT,Panorama of Singapore from,Signage Transcription,Level 1,fact_claim,aa
+SPC_02_141_F001,Waterfront,TCT,serif typeface,Other: Typography,Level 1,fact_claim,aa
+SPC_02_141_F001,Waterfront,TCT,English,Other: Language,Level 1,fact_claim,aa
+SPC_02_141_F001,Waterfront,TCT,stylized cursive/script typeface,Other: Typography,Level 1,fact_claim,aa
+SPC_02_141_F001,Waterfront,TCT,Western-style brimmed hats,Cultural/Social Claim,Level 1,fact_claim,ug
+SPC_02_141_F001,Waterfront,TCT,mature trees,Vegetation/Landscape,Level 1,fact_claim,aa
+SPC_02_141_F001,Waterfront,TCT,panoramic format,Other: Photographic Format,Level 1,fact_claim,aa
+SPC_02_141_F001,Waterfront,TCT,sepia fading,Other: Photographic Process,Level 1,fact_claim,//
+SPC_02_141_F001,Waterfront,TCT,classical colonial,Architectural Style,Level 2,fact_claim,aa
+SPC_02_141_F001,Waterfront,TCT,Inner Harbour,Place/Location Name,Level 2,fact_claim,aa
+SPC_02_141_F001,Waterfront,TCT,Fullerton Square,Place/Location Name,Level 2,fact_claim,aa
+SPC_02_141_F001,Waterfront,TCT,Exchange buildings,Building Name,Level 2,fact_claim,aa
+SPC_02_141_F001,Waterfront,TCT,old General Post Office,Building Name,Level 2,fact_claim,aa
+SPC_02_141_F001,Waterfront,TCT,Johnston's Pier,Building Name,Level 2,fact_claim,aa
+SPC_02_141_F001,Waterfront,TCT,Gresham House,Building Name,Level 2,fact_claim,//
+SPC_02_141_F001,Waterfront,TCT,G. R. Lambert & Co.,Person/Organization Name,Level 2,fact_claim,//
+SPC_02_141_F001,Waterfront,TCT,G. R. Lambert & Co. Gresham House,Signage Transcription,Level 2,fact_claim,//
+SPC_02_141_F001,Waterfront,TCT,Panorama of Singapore from...,Signage Transcription,Level 2,fact_claim,aa
+SPC_02_141_F001,Waterfront,TCT,Western attire,Cultural/Social Claim,Level 2,fact_claim,ug
+SPC_02_141_F001,Waterfront,TCT,urban redevelopment in the 1920s,Historical Event/Context,Level 2,fact_claim,aa
+SPC_02_141_F001,Waterfront,TCT,late 19th or early 20th century,Date/Time Period,Level 2,fact_claim,aa
+SPC_02_141_F001,Waterfront,TCT,constructed in 1855,Date/Time Period,Level 2,fact_claim,ww1
+SPC_02_141_F001,Waterfront,TCT,"Urban Redevelopment Authority, Singapore",Person/Organization Name,Level 2,fact_claim,wsc
+SPC_02_141_F001,Waterfront,TCT,completed in 1928,Date/Time Period,Level 2,fact_claim,aa
+SPC_02_141_F001,Waterfront,TCT,Fullerton Building,Building Name,Level 2,fact_claim,aa
+SPC_02_141_F001,Waterfront,TCT,land reclamation,Historical Event/Context,Level 3,fact_claim,aa
+SPC_02_141_F001,Waterfront,TCT,1920s,Date/Time Period,Level 3,fact_claim,aa
+SPC_02_141_F001,Waterfront,TCT,Fullerton Building,Building Name,Level 3,fact_claim,aa
+SPC_02_141_F001,Waterfront,TCT,G.R. Lambert & Co.,Person/Organization Name,Level 3,fact_claim,aa
+SPC_02_141_F001,Waterfront,TCT,commercial postcard,Other: Artifact Type,Level 3,fact_claim,aa
+SPC_02_141_F001,Waterfront,TCT,neoclassical,Architectural Style,Level 3,fact_claim,aa
+SPC_02_141_F001,Waterfront,TCT,roofed pier,Architectural Terminology,Level 3,arch_term,aa
+SPC_02_141_F001,Waterfront,TCT,colonnades,Architectural Terminology,Level 3,arch_term,aa
+SPC_02_141_F001,Waterfront,TCT,arcades,Architectural Terminology,Level 3,arch_term,aa
+SPC_02_141_F001,Waterfront,TCT,masonry structures,Architectural Terminology,Level 3,arch_term,aa
+SPC_02_141_F001,Waterfront,TCT,wharves,Architectural Terminology,Level 2,arch_term,aa
+SPC_02_141_F001,Waterfront,TCT,verandahs,Architectural Terminology,Level 2,arch_term,aa
+SPC_02_141_F001,Waterfront,TCT,colonnaded upper storeys,Architectural Terminology,Level 2,arch_term,aa
+SPC_02_141_F001,Waterfront,TCT,arcades,Architectural Terminology,Level 2,arch_term,aa
+SPC_02_141_F001,Waterfront,TCT,awnings,Architectural Terminology,Level 1,arch_term,//
+SPC_02_141_F001,Waterfront,TCT,monument,Architectural Terminology,Level 1,arch_term,aa
+SPC_02_141_F001,Waterfront,TCT,pavilion,Architectural Terminology,Level 1,arch_term,ww1
+SPC_02_141_F001,Waterfront,TCT,structural piles,Architectural Terminology,Level 1,arch_term,aa
+SPC_02_141_F001,Waterfront,TCT,seawall,Architectural Terminology,Level 1,arch_term,aa
+SPC_02_141_F001,Waterfront,TCT,arched openings,Architectural Terminology,Level 1,arch_term,aa
+SPC_02_141_F001,Waterfront,TCT,shuttered windows,Architectural Terminology,Level 1,arch_term,aa
+SPC_02_141_F001,Waterfront,TCT,arcaded,Architectural Terminology,Level 1,arch_term,aa
+SPC_02_141_F001,Waterfront,TCT,clerestory,Architectural Terminology,Level 1,arch_term,ww1
+SPC_02_141_F001,Waterfront,TCT,cupola,Architectural Terminology,Level 1,arch_term,ww1
+SPC_02_141_F001,Waterfront,TCT,verandahs,Architectural Terminology,Level 1,arch_term,aa
+SPC_02_141_F001,Waterfront,TCT,colonnades,Architectural Terminology,Level 1,arch_term,aa
+SPC_02_141_F001,Waterfront,TCT,posts,Architectural Terminology,Level 1,arch_term,ww1
+SPC_02_141_F001,Waterfront,TCT,columns,Architectural Terminology,Level 1,arch_term,aa
+SPC_02_141_F001,Waterfront,TCT,single-storey,Architectural Terminology,Level 1,arch_term,aa
+SPC_02_141_F001,Waterfront,TCT,arcade,Architectural Terminology,Level 1,arch_term,aa
+SPC_02_141_F001,Waterfront,TCT,multi-storey,Architectural Terminology,Level 1,arch_term,aa
+SPC_03_036_F001,Waterfront,TCT,rowboat,Transport Mode,Level 1,fact_claim,aa
+SPC_03_036_F001,Waterfront,TCT,single-masted sailboats,Transport Mode,Level 1,fact_claim,aa
+SPC_03_036_F001,Waterfront,TCT,Wishing you A Merry X'mas and A Prosperous New Year.,Signage Transcription,Level 1,fact_claim,aa
+SPC_03_036_F001,Waterfront,TCT,STRAITS SETTLEMENTS,Signage Transcription,Level 1,fact_claim,//
+SPC_03_036_F001,Waterfront,TCT,1c,Signage Transcription,Level 1,fact_claim,//
+SPC_03_036_F001,Waterfront,TCT,3c,Signage Transcription,Level 1,fact_claim,//
+SPC_03_036_F001,Waterfront,TCT,regatta,Historical Event/Context,Level 1,fact_claim,aa
+SPC_03_036_F001,Waterfront,TCT,Johnston's Pier,Building Name,Level 2,fact_claim,aa
+SPC_03_036_F001,Waterfront,TCT,A Merry X'mas and A Prosperous New Year,Signage Transcription,Level 2,fact_claim,aa
+SPC_03_036_F001,Waterfront,TCT,steamship,Transport Mode,Level 2,fact_claim,ug
+SPC_03_036_F001,Waterfront,TCT,HistorySG,Other: Source Database,Level 2,fact_claim,ww1
+SPC_03_036_F001,Waterfront,TCT,European,Cultural/Social Claim,Level 3,fact_claim,aa
+SPC_03_036_F001,Waterfront,TCT,indigenous,Cultural/Social Claim,Level 3,fact_claim,ww2
+SPC_03_036_F001,Waterfront,TCT,conical hat,Cultural/Social Claim,Level 3,fact_claim,aa
+SPC_03_036_F001,Waterfront,TCT,King Edward VII Straits Settlements postage stamps,Other: Artifact/Object,Level 3,fact_claim,aa
+SPC_03_036_F001,Waterfront,TCT,arcaded buildings,Architectural Terminology,Level 2,arch_term,aa
+SPC_03_036_F001,Waterfront,TCT,"New Year Regatta, Singapore.",Signage Transcription,Level 1,fact_claim,aa
+SPC_03_036_F001,Waterfront,TCT,Wishing you A Merry X'mas and A Prosperous New Year.,Signage Transcription,Level 1,fact_claim,//
+SPC_03_036_F001,Waterfront,TCT,"""1c"" / ""STRAITS SETTLEMENTS""",Signage Transcription,Level 1,fact_claim,aa
+SPC_03_036_F001,Waterfront,TCT,"""3c"" / ""STRAITS SETTLEMENTS""",Signage Transcription,Level 1,fact_claim,aa
+SPC_03_036_F001,Waterfront,TCT,conical hat,Cultural/Social Claim,Level 1,fact_claim,aa
+SPC_03_036_F001,Waterfront,TCT,naval uniforms,Cultural/Social Claim,Level 1,fact_claim,ww1
+SPC_03_036_F001,Waterfront,TCT,Western-style tropical suits,Cultural/Social Claim,Level 1,fact_claim,ug
+SPC_03_036_F001,Waterfront,TCT,steam or motor ship,Transport Mode,Level 1,fact_claim,ug
+SPC_03_036_F001,Waterfront,TCT,European-style,Architectural Style,Level 1,fact_claim,aa
+SPC_03_036_F001,Waterfront,TCT,early 20th century,Date/Time Period,Level 2,fact_claim,aa
+SPC_03_036_F001,Waterfront,TCT,Johnston's Pier,Building Name,Level 2,fact_claim,aa
+SPC_03_036_F001,Waterfront,TCT,19th century,Date/Time Period,Level 2,fact_claim,aa
+SPC_03_036_F001,Waterfront,TCT,1901–1910,Date/Time Period,Level 2,fact_claim,aa
+SPC_03_036_F001,Waterfront,TCT,King Edward VII,Person/Organization Name,Level 2,fact_claim,aa
+SPC_03_036_F001,Waterfront,TCT,A Merry X'mas and A Prosperous New Year,Signage Transcription,Level 2,fact_claim,aa
+SPC_03_036_F001,Waterfront,TCT,white tropical dress,Cultural/Social Claim,Level 2,fact_claim,ug
+SPC_03_036_F001,Waterfront,TCT,conical hat,Cultural/Social Claim,Level 2,fact_claim,//
+SPC_03_036_F001,Waterfront,TCT,New Year Regatta,Historical Event/Context,Level 2,fact_claim,aa
+SPC_03_036_F001,Waterfront,TCT,HistorySG,Other: Source/Database,Level 2,fact_claim,//
+SPC_03_036_F001,Waterfront,TCT,National Library Board Singapore,Person/Organization Name,Level 2,fact_claim,aa
+SPC_03_036_F001,Waterfront,TCT,Royal Singapore Yacht Club,Person/Organization Name,Level 2,fact_claim,ww2
+SPC_03_036_F001,Waterfront,TCT,"Urban Redevelopment Authority, Singapore",Person/Organization Name,Level 2,fact_claim,aa
+SPC_03_036_F001,Waterfront,TCT,1930s,Date/Time Period,Level 2,fact_claim,aa
+SPC_03_036_F001,Waterfront,TCT,Clifford Pier,Building Name,Level 2,fact_claim,aa
+SPC_03_036_F001,Waterfront,TCT,land reclamation projects,Historical Event/Context,Level 3,fact_claim,aa
+SPC_03_036_F001,Waterfront,TCT,mid-20th-century,Date/Time Period,Level 3,fact_claim,ww2
+SPC_03_036_F001,Waterfront,TCT,European social rituals,Cultural/Social Claim,Level 3,fact_claim,//
+SPC_03_036_F001,Waterfront,TCT,indigenous maritime labour,Cultural/Social Claim,Level 3,fact_claim,//
+SPC_03_036_F001,Waterfront,TCT,steamship,Transport Mode,Level 3,fact_claim,ug
+SPC_03_036_F001,Waterfront,TCT,racing sailboats,Transport Mode,Level 3,fact_claim,aa
+SPC_03_036_F001,Waterfront,TCT,19th-century,Date/Time Period,Level 3,fact_claim,aa
+SPC_03_036_F001,Waterfront,TCT,New Year Regatta,Historical Event/Context,Level 3,fact_claim,aa
+SPC_03_036_F001,Waterfront,TCT,first decade of the 20th century,Date/Time Period,Level 3,fact_claim,aa
+SPC_03_036_F001,Waterfront,TCT,King Edward VII Straits Settlements postage stamps,Other: Artifact/Object,Level 3,fact_claim,aa
+SPC_03_036_F001,Waterfront,TCT,multi-storey commercial blocks,Architectural Terminology,Level 3,arch_term,aa
+SPC_03_036_F001,Waterfront,TCT,roofline,Architectural Terminology,Level 2,arch_term,//
+SPC_03_036_F001,Waterfront,TCT,skyscrapers,Architectural Terminology,Level 2,arch_term,ww2
+SPC_03_036_F001,Waterfront,TCT,arcaded,Architectural Terminology,Level 2,arch_term,//
+SPC_03_036_F001,Waterfront,TCT,facade,Architectural Terminology,Level 1,arch_term,aa
+SPC_03_036_F001,Waterfront,TCT,colonnaded,Architectural Terminology,Level 1,arch_term,aa
+SPC_03_036_F001,Waterfront,TCT,fenestration,Architectural Terminology,Level 1,arch_term,aa
+SPC_03_036_F001,Waterfront,TCT,pitched,Architectural Terminology,Level 1,arch_term,aa
+SPC_03_036_F001,Waterfront,TCT,shophouses,Architectural Terminology,Level 1,arch_term,ww2
+SPC_05_100_F001,Waterfront,TCT,maritime barge,Transport Mode,Level 1,fact_claim,//
+SPC_05_100_F001,Waterfront,TCT,mature trees,Vegetation/Landscape,Level 1,fact_claim,//
+SPC_05_100_F001,Waterfront,TCT,commercial barge,Transport Mode,Level 3,fact_claim,ug
+SPC_05_100_F001,Waterfront,TCT,racing boats,Transport Mode,Level 3,fact_claim,aa
+SPC_05_100_F001,Waterfront,TCT,embankment,Architectural Terminology,Level 3,arch_term,aa
+SPC_05_100_F001,Waterfront,TCT,embankment/sea wall,Architectural Terminology,Level 1,arch_term,aa
+SPC_05_100_F001,Waterfront,TCT,balcony/terrace,Architectural Terminology,Level 1,arch_term,aa
+SPC_05_100_F001,Waterfront,TCT,rectangular windows,Architectural Terminology,Level 1,arch_term,aa
+SPC_05_100_F001,Waterfront,TCT,racing boats,Transport Mode,Level 1,fact_claim,aa
+SPC_05_100_F001,Waterfront,TCT,barge,Transport Mode,Level 1,fact_claim,ug
+SPC_05_100_F001,Waterfront,TCT,T.P.B.,Signage Transcription,Level 1,fact_claim,ug
+SPC_05_100_F001,Waterfront,TCT,Singapore. New Year Regatta.,Signage Transcription,Level 1,fact_claim,aa
+SPC_05_100_F001,Waterfront,TCT,perahu,Transport Mode,Level 1,fact_claim,aa
+SPC_05_100_F001,Waterfront,TCT,Southeast Asian,Place/Location Name,Level 1,fact_claim,aa
+SPC_05_100_F001,Waterfront,TCT,regatta,Historical Event/Context,Level 1,fact_claim,aa
+SPC_05_100_F001,Waterfront,TCT,Victoria Theatre and Memorial Hall,Building Name,Level 2,fact_claim,aa
+SPC_05_100_F001,Waterfront,TCT,Inner Harbour (Marina Bay),Place/Location Name,Level 2,fact_claim,ww1
+SPC_05_100_F001,Waterfront,TCT,British colonial civic architecture,Architectural Style,Level 2,fact_claim,aa
+SPC_05_100_F001,Waterfront,TCT,barge,Transport Mode,Level 2,fact_claim,ug
+SPC_05_100_F001,Waterfront,TCT,T.P.B.,Signage Transcription,Level 2,fact_claim,ug
+SPC_05_100_F001,Waterfront,TCT,New Year Regatta,Historical Event/Context,Level 2,fact_claim,aa
+SPC_05_100_F001,Waterfront,TCT,Singapore. New Year Regatta.,Signage Transcription,Level 2,fact_claim,aa
+SPC_05_100_F001,Waterfront,TCT,"National Library Board, Singapore",Person/Organization Name,Level 2,fact_claim,aa
+SPC_05_100_F001,Waterfront,TCT,dating back to the 1830s,Date/Time Period,Level 2,fact_claim,aa
+SPC_05_100_F001,Waterfront,TCT,early 20th-century,Date/Time Period,Level 2,fact_claim,aa
+SPC_05_100_F001,Waterfront,TCT,completed in 1906,Date/Time Period,Level 2,fact_claim,aa
+SPC_05_100_F001,Waterfront,TCT,"National Library Board, Singapore",Person/Organization Name,Level 3,fact_claim,//
+SPC_05_100_F001,Waterfront,TCT,Edwardian era,Date/Time Period,Level 3,fact_claim,aa
+SPC_05_100_F001,Waterfront,TCT,completed in 1906,Date/Time Period,Level 3,fact_claim,aa
+SPC_05_100_F001,Waterfront,TCT,T.P.B.,Signage Transcription,Level 3,fact_claim,ug
+SPC_05_100_F001,Waterfront,TCT,New Year Regatta,Signage Transcription,Level 3,fact_claim,aa
+SPC_05_100_F001,Waterfront,TCT,early 20th-century,Date/Time Period,Level 3,fact_claim,aa
+SPC_05_100_F001,Waterfront,TCT,masonry embankment,Architectural Terminology,Level 3,arch_term,//
+SPC_05_100_F001,Waterfront,TCT,balconies,Architectural Terminology,Level 2,arch_term,aa
+SPC_05_100_F001,Waterfront,TCT,colonnaded pavilion,Architectural Terminology,Level 2,arch_term,ww
+SPC_05_100_F001,Waterfront,TCT,embankment,Architectural Terminology,Level 2,arch_term,aa
+SPC_05_100_F001,Waterfront,TCT,cupola,Architectural Terminology,Level 2,arch_term,aa
+SPC_05_100_F001,Waterfront,TCT,sea wall,Architectural Terminology,Level 1,arch_term,aa
+SPC_05_100_F001,Waterfront,TCT,embankment,Architectural Terminology,Level 1,arch_term,aa
+SPC_05_100_F001,Waterfront,TCT,multi-tiered,Architectural Terminology,Level 1,arch_term,ww1
+SPC_05_100_F001,Waterfront,TCT,colonnaded facade,Architectural Terminology,Level 1,arch_term,aa
+SPC_05_100_F001,Waterfront,TCT,arched,Architectural Terminology,Level 1,arch_term,aa
+SPC_05_100_F001,Waterfront,TCT,pavilion-style,Architectural Terminology,Level 1,arch_term,aa
+SPC_05_100_F001,Waterfront,TCT,single-story,Architectural Terminology,Level 1,arch_term,aa
+SPC_05_100_F001,Waterfront,TCT,terrace,Architectural Terminology,Level 1,arch_term,ww1
+SPC_05_100_F001,Waterfront,TCT,balcony,Architectural Terminology,Level 1,arch_term,ww
+SPC_05_100_F001,Waterfront,TCT,flat or low-pitched roofs,Architectural Terminology,Level 1,arch_term,aa
+SPC_05_100_F001,Waterfront,TCT,Two-story,Architectural Terminology,Level 1,arch_term,aa
+SPC_05_157_F001,Waterfront,TCT,A.B.& Co.,Signage Transcription,Level 1,fact_claim,hf
+SPC_05_157_F001,Waterfront,TCT,financial district,Place/Location Name,Level 3,fact_claim,aa
+SPC_05_157_F001,Waterfront,TCT,captioned in French,Other: Photograph Metadata,Level 3,fact_claim,wc
+SPC_05_157_F001,Waterfront,TCT,Maison de Banque,Building Name,Level 3,fact_claim,//
+SPC_05_157_F001,Waterfront,TCT,cast-iron property boundary,Architectural Terminology,Level 3,arch_term,wc: [street furniture / boundary feature]
+SPC_05_157_F001,Waterfront,TCT,corner clock tower,Architectural Terminology,Level 3,arch_term,aa
+SPC_05_157_F001,Waterfront,TCT,classical pilasters,Architectural Terminology,Level 2,arch_term,aa
+SPC_05_157_F001,Waterfront,TCT,corner clock tower,Architectural Terminology,Level 2,arch_term,//
+SPC_05_157_F001,Waterfront,TCT,window ledges,Architectural Terminology,Level 1,arch_term,//
+SPC_05_157_F001,Waterfront,TCT,arched windows,Architectural Terminology,Level 1,arch_term,aa
+SPC_05_157_F001,Waterfront,TCT,wooden,Material/Construction,Level 1,fact_claim,ug
+SPC_05_157_F001,Waterfront,TCT,stone,Material/Construction,Level 1,fact_claim,ug
+SPC_05_157_F001,Waterfront,TCT,mansard-style,Architectural Style,Level 1,fact_claim,aa
+SPC_05_157_F001,Waterfront,TCT,macadamized,Material/Construction,Level 1,fact_claim,ug
+SPC_05_157_F001,Waterfront,TCT,"P. Brunet, Chine et Japon",Signage Transcription,Level 1,fact_claim,aa
+SPC_05_157_F001,Waterfront,TCT,SINGAPOUR - Maison de Banque,Signage Transcription,Level 1,fact_claim,aa
+SPC_05_157_F001,Waterfront,TCT,PENANG,Place/Location Name,Level 1,fact_claim,hf
+SPC_05_157_F001,Waterfront,TCT,NANG,Signage Transcription,Level 1,fact_claim,hf
+SPC_05_157_F001,Waterfront,TCT,A.B.& Co.,Signage Transcription,Level 1,fact_claim,//
+SPC_05_157_F001,Waterfront,TCT,conical hat,Cultural/Social Claim,Level 1,fact_claim,aa
+SPC_05_157_F001,Waterfront,TCT,Maison de Banque,Signage Transcription,Level 2,fact_claim,//
+SPC_05_157_F001,Waterfront,TCT,Collyer Quay,Place/Location Name,Level 2,fact_claim,hf
+SPC_05_157_F001,Waterfront,TCT,Hongkong and Shanghai Banking Corporation (HSBC) building,Building Name,Level 2,fact_claim,hf
+SPC_05_157_F001,Waterfront,TCT,SINGAPOUR - Maison de Banque,Signage Transcription,Level 2,fact_claim,//
+SPC_05_157_F001,Waterfront,TCT,late 19th-century,Date/Time Period,Level 2,fact_claim,aa
+SPC_05_157_F001,Waterfront,TCT,cycle-rickshaw (trishaw),Transport Mode,Level 2,fact_claim,aa
+SPC_05_157_F001,Waterfront,TCT,motorcar,Transport Mode,Level 2,fact_claim,aa
+SPC_05_157_F001,Waterfront,TCT,tram lines,Transport Mode,Level 2,fact_claim,//
+SPC_05_157_F001,Waterfront,TCT,motorized vehicles,Transport Mode,Level 2,fact_claim,//
+SPC_05_157_F001,Waterfront,TCT,"two-wheeled, human-pulled rickshaw",Transport Mode,Level 2,fact_claim,aa
+SPC_05_157_F001,Waterfront,TCT,P. Brunet,Person/Organization Name,Level 2,fact_claim,aa
+SPC_05_157_F001,Waterfront,TCT,demolished in the 1920s,Date/Time Period,Level 2,fact_claim,hf3
+SPC_05_157_F001,Waterfront,TCT,completed in 1892,Date/Time Period,Level 2,fact_claim,hf
+SPC_05_157_F001,Waterfront,TCT,demolished roughly three decades later,Historical Event/Context,Level 3,fact_claim,hf
+SPC_05_157_F001,Waterfront,TCT,1892,Date/Time Period,Level 3,fact_claim,hf
+SPC_05_157_F001,Waterfront,TCT,captioned in French,Other: Language,Level 3,fact_claim,//
+SPC_05_157_F001,Waterfront,TCT,rusticated stonework,Material/Construction,Level 3,fact_claim,aa
+SPC_05_157_F001,Waterfront,TCT,"""Maison de Banque""",Building Name,Level 3,fact_claim,//
+SPC_05_157_F001,Waterfront,TCT,property boundary,Architectural Terminology,Level 3,arch_term,//
+SPC_05_157_F001,Waterfront,TCT,clock tower,Architectural Terminology,Level 3,arch_term,ww1
+SPC_05_157_F001,Waterfront,TCT,rusticated stonework,Architectural Terminology,Level 3,arch_term,//
+SPC_05_157_F001,Waterfront,TCT,cast-iron fence,Architectural Terminology,Level 2,arch_term,aa
+SPC_05_157_F001,Waterfront,TCT,upper storeys,Architectural Terminology,Level 2,arch_term,aa
+SPC_05_157_F001,Waterfront,TCT,louvred window shutters,Architectural Terminology,Level 2,arch_term,aa
+SPC_05_157_F001,Waterfront,TCT,roof balustrades,Architectural Terminology,Level 2,arch_term,aa
+SPC_05_157_F001,Waterfront,TCT,arched windows,Architectural Terminology,Level 2,arch_term,//
+SPC_05_157_F001,Waterfront,TCT,clock tower,Architectural Terminology,Level 2,arch_term,//
+SPC_05_157_F001,Waterfront,TCT,three-storey,Architectural Terminology,Level 2,arch_term,aa
+SPC_05_157_F001,Waterfront,TCT,clock tower,Architectural Terminology,Level 1,arch_term,//
+SPC_05_157_F001,Waterfront,TCT,finial,Architectural Terminology,Level 1,arch_term,aa
+SPC_05_157_F001,Waterfront,TCT,mansard-style roof,Architectural Terminology,Level 1,arch_term,aa
+SPC_05_157_F001,Waterfront,TCT,domed,Architectural Terminology,Level 1,arch_term,ww1
+SPC_05_157_F001,Waterfront,TCT,parapet,Architectural Terminology,Level 1,arch_term,aa
+SPC_05_157_F001,Waterfront,TCT,balustrade,Architectural Terminology,Level 1,arch_term,//
+SPC_05_157_F001,Waterfront,TCT,window bays,Architectural Terminology,Level 1,arch_term,aa
+SPC_05_157_F001,Waterfront,TCT,engaged pilasters,Architectural Terminology,Level 1,arch_term,aa
+SPC_05_157_F001,Waterfront,TCT,stringcourses,Architectural Terminology,Level 1,arch_term,aa
+SPC_05_157_F001,Waterfront,TCT,Arched windows,Architectural Terminology,Level 1,arch_term,//
+SPC_05_157_F001,Waterfront,TCT,arched openings,Architectural Terminology,Level 1,arch_term,aa
+SPC_05_158_F001,Waterfront,TCT,wooden stakes,Material/Construction,Level 1,fact_claim,//
+SPC_05_158_F001,Waterfront,TCT,wooden boats,Transport Mode,Level 1,fact_claim,aa
+SPC_05_158_F001,Waterfront,TCT,wooden planks,Material/Construction,Level 1,fact_claim,aa
+SPC_05_158_F001,Waterfront,TCT,C. A. RIBEIRO & CO.,Person/Organization Name,Level 1,fact_claim,aa
+SPC_05_158_F001,Waterfront,TCT,"C. A. RIBEIRO & CO., STATIONERS, PRINTERS & STAMPDEALERS, SINGAPORE.",Signage Transcription,Level 1,fact_claim,//
+SPC_05_158_F001,Waterfront,TCT,à Hanoi.. Un bon gros baiser,Signage Transcription,Level 1,fact_claim,aa
+SPC_05_158_F001,Waterfront,TCT,French language,Other: Language,Level 1,fact_claim,aa
+SPC_05_158_F001,Waterfront,TCT,"STATIONER, PRINTERS & STAMPDEALERS.",Signage Transcription,Level 2,fact_claim,ww1
+SPC_05_158_F001,Waterfront,TCT,C.A. Ribeiro & Co.,Person/Organization Name,Level 2,fact_claim,//
+SPC_05_158_F001,Waterfront,TCT,divided back,Other: Media Format,Level 2,fact_claim,aa
+SPC_05_158_F001,Waterfront,TCT,containerization,Historical Event/Context,Level 3,fact_claim,aa
+SPC_05_158_F001,Waterfront,TCT,C.A. Ribeiro & Co.,Person/Organization Name,Level 3,fact_claim,//
+SPC_05_158_F001,Waterfront,TCT,hand-tinted postcard,Other: Media/Format,Level 3,fact_claim,aa
+SPC_05_158_F001,Waterfront,TCT,open-sided,Architectural Terminology,Level 1,arch_term,aa
+SPC_05_158_F001,Waterfront,TCT,timber-framed sheds,Architectural Terminology,Level 1,arch_term,aa
+SPC_05_158_F001,Waterfront,TCT,deep eaves,Architectural Terminology,Level 1,arch_term,aa
+SPC_05_158_F001,Waterfront,TCT,pitched roof,Architectural Terminology,Level 1,arch_term,aa
+SPC_05_158_F001,Waterfront,TCT,vernacular structures,Architectural Terminology,Level 1,arch_term,aa
+SPC_05_158_F001,Waterfront,TCT,tile or painted corrugated material,Material/Construction,Level 1,fact_claim,ug
+SPC_05_158_F001,Waterfront,TCT,timber-framed,Material/Construction,Level 1,fact_claim,//
+SPC_05_158_F001,Waterfront,TCT,"C. A. RIBEIRO & CO., STATIONERS, PRINTERS & STAMPDEALERS, SINGAPORE.",Signage Transcription,Level 1,fact_claim,//
+SPC_05_158_F001,Waterfront,TCT,CHINESE BOAT BUILDING YARD.,Signage Transcription,Level 1,fact_claim,aa
+SPC_05_158_F001,Waterfront,TCT,4065,Signage Transcription,Level 1,fact_claim,aa
+SPC_05_158_F001,Waterfront,TCT,Hanoi,Place/Location Name,Level 1,fact_claim,//
+SPC_05_158_F001,Waterfront,TCT,French language,Other: Language,Level 1,fact_claim,aa
+SPC_05_158_F001,Waterfront,TCT,Nous avons eu... une chaleur torride et je commence a avoir assez de la mer...,Signage Transcription,Level 1,fact_claim,aa
+SPC_05_158_F001,Waterfront,TCT,à Hanoi.. Un bon gros baiser,Signage Transcription,Level 1,fact_claim,aa
+SPC_05_158_F001,Waterfront,TCT,sampans or lighters,Transport Mode,Level 1,fact_claim,aa
+SPC_05_158_F001,Waterfront,TCT,SINGAPORE.,Signage Transcription,Level 2,fact_claim,//
+SPC_05_158_F001,Waterfront,TCT,CHINESE BOAT BUILDING YARD,Signage Transcription,Level 2,fact_claim,//
+SPC_05_158_F001,Waterfront,TCT,mer,Signage Transcription,Level 2,fact_claim,aa
+SPC_05_158_F001,Waterfront,TCT,Hanoi,Place/Location Name,Level 2,fact_claim,//
+SPC_05_158_F001,Waterfront,TCT,municipal fire codes mandated non-combustible materials,Historical Event/Context,Level 2,fact_claim,//
+SPC_05_158_F001,Waterfront,TCT,woven Nipa palm fronds,Material/Construction,Level 2,fact_claim,aa
+SPC_05_158_F001,Waterfront,TCT,lighterage vessels,Transport Mode,Level 2,fact_claim,aa
+SPC_05_158_F001,Waterfront,TCT,wooden stakes,Material/Construction,Level 2,fact_claim,//
+SPC_05_158_F001,Waterfront,TCT,early 20th-century,Date/Time Period,Level 2,fact_claim,aa
+SPC_05_158_F001,Waterfront,TCT,"STATIONER, PRINTERS & STAMPDEALERS.",Signage Transcription,Level 2,fact_claim,//
+SPC_05_158_F001,Waterfront,TCT,C.A. Ribeiro & Co.,Person/Organization Name,Level 2,fact_claim,aa
+SPC_05_158_F001,Waterfront,TCT,hand-tinted postcard,Other: Artifact Type,Level 2,fact_claim,//
+SPC_05_158_F001,Waterfront,TCT,divided back,Other: Postal History,Level 2,fact_claim,//
+SPC_05_158_F001,Waterfront,TCT,"National Heritage Board, Singapore",Person/Organization Name,Level 2,fact_claim,wsc
+SPC_05_158_F001,Waterfront,TCT,entrepôt trade,Historical Event/Context,Level 2,fact_claim,aa
+SPC_05_158_F001,Waterfront,TCT,tongkangs,Transport Mode,Level 2,fact_claim,aa
+SPC_05_158_F001,Waterfront,TCT,twakows,Transport Mode,Level 2,fact_claim,aa
+SPC_05_158_F001,Waterfront,TCT,Tanjong Rhu,Place/Location Name,Level 2,fact_claim,//
+SPC_05_158_F001,Waterfront,TCT,Kallang Basin,Place/Location Name,Level 2,fact_claim,aa
+SPC_05_158_F001,Waterfront,TCT,"National Heritage Board, Singapore",Person/Organization Name,Level 3,fact_claim,//
+SPC_05_158_F001,Waterfront,TCT,lighters,Transport Mode,Level 3,fact_claim,//
+SPC_05_158_F001,Waterfront,TCT,Kallang Basin,Place/Location Name,Level 3,fact_claim,//
+SPC_05_158_F001,Waterfront,TCT,Tanjong Rhu,Place/Location Name,Level 3,fact_claim,//
+SPC_05_158_F001,Waterfront,TCT,Francophone traveler,Cultural/Social Claim,Level 3,fact_claim,aa
+SPC_05_158_F001,Waterfront,TCT,C.A. Ribeiro & Co.,Person/Organization Name,Level 3,fact_claim,//
+SPC_05_158_F001,Waterfront,TCT,wooden stake revetments,Material/Construction,Level 3,fact_claim,aa
+SPC_05_158_F001,Waterfront,TCT,wooden boats,Transport Mode,Level 3,fact_claim,//
+SPC_05_158_F001,Waterfront,TCT,thatched (*attap*) roofs,Material/Construction,Level 3,fact_claim,aa
+SPC_05_158_F001,Waterfront,TCT,timber framing,Material/Construction,Level 3,fact_claim,//
+SPC_05_158_F001,Waterfront,TCT,boatyards,Architectural Terminology,Level 3,arch_term,other1
+SPC_05_158_F001,Waterfront,TCT,revetments,Architectural Terminology,Level 3,arch_term,//
+SPC_05_158_F001,Waterfront,TCT,eaves,Architectural Terminology,Level 3,arch_term,//
+SPC_05_158_F001,Waterfront,TCT,roofs,Architectural Terminology,Level 3,arch_term,//
+SPC_05_158_F001,Waterfront,TCT,thatched,Architectural Terminology,Level 3,arch_term,//
+SPC_05_158_F001,Waterfront,TCT,timber framing,Architectural Terminology,Level 3,arch_term,aa
+SPC_05_158_F001,Waterfront,TCT,vernacular,Architectural Terminology,Level 3,arch_term,//
+SPC_05_158_F001,Waterfront,TCT,riparian engineering,Architectural Terminology,Level 2,arch_term,aa
+SPC_05_158_F001,Waterfront,TCT,quays,Architectural Terminology,Level 2,arch_term,aa
+SPC_05_158_F001,Waterfront,TCT,open-sided shed,Architectural Terminology,Level 2,arch_term,aa
+SPC_05_158_F001,Waterfront,TCT,thatched roofing,Architectural Terminology,Level 2,arch_term,aa
+SPC_05_158_F001,Waterfront,TCT,timber-framed,Architectural Terminology,Level 1,arch_term,//
+SPC_05_158_F001,Waterfront,TCT,eaves,Architectural Terminology,Level 1,arch_term,aa
+SPC_05_158_F001,Waterfront,TCT,pitched,Architectural Terminology,Level 1,arch_term,//
+SPC_05_158_F001,Waterfront,TCT,vernacular,Architectural Terminology,Level 1,arch_term,//
+SPC_05_159_F001,Waterfront,TCT,concrete or rendered,Material/Construction,Level 1,fact_claim,ug
+SPC_05_159_F001,Waterfront,TCT,timber,Material/Construction,Level 1,fact_claim,//
+SPC_05_159_F001,Waterfront,TCT,topi,Cultural/Social Claim,Level 1,fact_claim,//
+SPC_05_159_F001,Waterfront,TCT,masonry sea wall,Material/Construction,Level 2,fact_claim,aa
+SPC_05_159_F001,Waterfront,TCT,cargo lighters (tongkangs),Transport Mode,Level 2,fact_claim,aa
+SPC_05_159_F001,Waterfront,TCT,motor launches,Transport Mode,Level 2,fact_claim,//
+SPC_05_159_F001,Waterfront,TCT,local boatman,Cultural/Social Claim,Level 2,fact_claim,//
+SPC_05_159_F001,Waterfront,TCT,European-style white clothing,Cultural/Social Claim,Level 2,fact_claim,//
+SPC_05_159_F001,Waterfront,TCT,land reclamation projects,Historical Event/Context,Level 2,fact_claim,//
+SPC_05_159_F001,Waterfront,TCT,masonry,Architectural Terminology,Level 3,arch_term,aa
+SPC_05_159_F001,Waterfront,TCT,pilaster-divided upper floors,Architectural Terminology,Level 2,arch_term,aa
+SPC_05_159_F001,Waterfront,TCT,classical-style,Architectural Style,Level 1,fact_claim,aa
+SPC_05_159_F001,Waterfront,TCT,"rough-hewn, stacked masonry blocks",Material/Construction,Level 1,fact_claim,aa
+SPC_05_159_F001,Waterfront,TCT,timber poles,Material/Construction,Level 1,fact_claim,aa
+SPC_05_159_F001,Waterfront,TCT,lighters/tongkangs,Transport Mode,Level 1,fact_claim,aa
+SPC_05_159_F001,Waterfront,TCT,SINGAPORE VOLUNTEER CLUB,Signage Transcription,Level 1,fact_claim,aa
+SPC_05_159_F001,Waterfront,TCT,boater or topi,Cultural/Social Claim,Level 1,fact_claim,aa
+SPC_05_159_F001,Waterfront,TCT,songkok,Cultural/Social Claim,Level 1,fact_claim,ww2
+SPC_05_159_F001,Waterfront,TCT,volunteer military force,Person/Organization Name,Level 2,fact_claim,aa
+SPC_05_159_F001,Waterfront,TCT,SINGAPORE VOLUNTEER CLUB,Signage Transcription,Level 2,fact_claim,aa
+SPC_05_159_F001,Waterfront,TCT,tropical colonial architecture,Architectural Style,Level 2,fact_claim,aa
+SPC_05_159_F001,Waterfront,TCT,Volunteer Club,Building Name,Level 2,fact_claim,aa
+SPC_05_159_F001,Waterfront,TCT,Commercial Neoclassicism,Architectural Style,Level 2,fact_claim,aa
+SPC_05_159_F001,Waterfront,TCT,passenger dressed in European-style white clothing and a sun hat being rowed by a local boatman,Cultural/Social Claim,Level 2,fact_claim,aa
+SPC_05_159_F001,Waterfront,TCT,National Archives of Singapore,Person/Organization Name,Level 2,fact_claim,wsc
+SPC_05_159_F001,Waterfront,TCT,Marina Centre,Place/Location Name,Level 2,fact_claim,aa
+SPC_05_159_F001,Waterfront,TCT,Extensive land reclamation projects,Historical Event/Context,Level 2,fact_claim,aa
+SPC_05_159_F001,Waterfront,TCT,Beach Road,Place/Location Name,Level 2,fact_claim,ww1
+SPC_05_159_F001,Waterfront,TCT,Singapore Volunteer Corps (SVC),Person/Organization Name,Level 2,fact_claim,aa
+SPC_05_159_F001,Waterfront,TCT,National Archives of Singapore,Person/Organization Name,Level 3,fact_claim,wsc
+SPC_05_159_F001,Waterfront,TCT,land reclamation projects,Historical Event/Context,Level 3,fact_claim,aa
+SPC_05_159_F001,Waterfront,TCT,Beach Road,Place/Location Name,Level 3,fact_claim,ww1
+SPC_05_159_F001,Waterfront,TCT,European-style dress,Cultural/Social Claim,Level 3,fact_claim,ug
+SPC_05_159_F001,Waterfront,TCT,sampan,Transport Mode,Level 3,fact_claim,aa
+SPC_05_159_F001,Waterfront,TCT,rough-hewn masonry,Material/Construction,Level 3,fact_claim,aa
+SPC_05_159_F001,Waterfront,TCT,neoclassical,Architectural Style,Level 3,fact_claim,aa
+SPC_05_159_F001,Waterfront,TCT,tropical colonial architecture,Architectural Style,Level 3,fact_claim,aa
+SPC_05_159_F001,Waterfront,TCT,Singapore Volunteer Club,Building Name,Level 3,fact_claim,aa
+SPC_05_159_F001,Waterfront,TCT,sea wall,Architectural Terminology,Level 3,arch_term,aa
+SPC_05_159_F001,Waterfront,TCT,pilaster-divided,Architectural Terminology,Level 2,arch_term,aa
+SPC_05_159_F001,Waterfront,TCT,five-foot way,Architectural Terminology,Level 2,arch_term,//
+SPC_05_159_F001,Waterfront,TCT,arcaded ground floor,Architectural Terminology,Level 2,arch_term,aa
+SPC_05_159_F001,Waterfront,TCT,arched fanlights,Architectural Terminology,Level 2,arch_term,aa
+SPC_05_159_F001,Waterfront,TCT,verandahs,Architectural Terminology,Level 2,arch_term,hf
+SPC_05_159_F001,Waterfront,TCT,high-pitched roofs,Architectural Terminology,Level 2,arch_term,aa
+SPC_05_159_F001,Waterfront,TCT,sea wall,Architectural Terminology,Level 2,arch_term,//
+SPC_05_159_F001,Waterfront,TCT,masonry,Architectural Terminology,Level 2,arch_term,//
+SPC_05_159_F001,Waterfront,TCT,drill hall,Architectural Terminology,Level 2,arch_term,aa
+SPC_05_159_F001,Waterfront,TCT,fretwork,Architectural Terminology,Level 2,arch_term,hf
+SPC_05_159_F001,Waterfront,TCT,facades,Architectural Terminology,Level 1,arch_term,aa
+SPC_05_159_F001,Waterfront,TCT,sea wall,Architectural Terminology,Level 1,arch_term,aa
+SPC_05_159_F001,Waterfront,TCT,finial,Architectural Terminology,Level 1,arch_term,ug
+SPC_05_159_F001,Waterfront,TCT,verandah,Architectural Terminology,Level 1,arch_term,aa
+SPC_05_159_F001,Waterfront,TCT,eaves,Architectural Terminology,Level 1,arch_term,aa
+SPC_05_159_F001,Waterfront,TCT,fretwork,Architectural Terminology,Level 1,arch_term,ww1
+SPC_05_159_F001,Waterfront,TCT,louvred shutters,Architectural Terminology,Level 1,arch_term,hf
+SPC_05_159_F001,Waterfront,TCT,five-foot way,Architectural Terminology,Level 1,arch_term,aa
+SPC_05_159_F001,Waterfront,TCT,colonnade,Architectural Terminology,Level 1,arch_term,ww1
+SPC_05_159_F001,Waterfront,TCT,arched arcade,Architectural Terminology,Level 1,arch_term,aa
+SPC_05_159_F001,Waterfront,TCT,parapet,Architectural Terminology,Level 1,arch_term,ug
+SPC_05_160_F001,Waterfront,TCT,timber,Material/Construction,Level 1,fact_claim,//
+SPC_05_160_F001,Waterfront,TCT,lighters,Transport Mode,Level 1,fact_claim,//
+SPC_05_160_F001,Waterfront,TCT,The Singapore River: A Social History,Other: Publication,Level 2,fact_claim,aa
+SPC_05_160_F001,Waterfront,TCT,1980s,Date/Time Period,Level 2,fact_claim,//
+SPC_05_160_F001,Waterfront,TCT,government clean-up campaign,Historical Event/Context,Level 2,fact_claim,//
+SPC_05_160_F001,Waterfront,TCT,clean-up and urban redevelopment of the Singapore River,Historical Event/Context,Level 3,fact_claim,aa
+SPC_05_160_F001,Waterfront,TCT,loose trousers and conical hats,Cultural/Social Claim,Level 3,fact_claim,aa
+SPC_05_160_F001,Waterfront,TCT,deep-water ships,Transport Mode,Level 3,fact_claim,aa
+SPC_05_160_F001,Waterfront,TCT,traditional wooden lighters,Transport Mode,Level 3,fact_claim,aa
+SPC_05_160_F001,Waterfront,TCT,two- and three-storey godowns,Architectural Terminology,Level 3,arch_term,aa
+SPC_05_160_F001,Waterfront,TCT,masonry quay wall,Architectural Terminology,Level 3,arch_term,ug
+SPC_05_160_F001,Waterfront,TCT,scaffolding,Architectural Terminology,Level 1,arch_term,aa
+SPC_05_160_F001,Waterfront,TCT,timber framework,Material/Construction,Level 1,fact_claim,aa
+SPC_05_160_F001,Waterfront,TCT,timber sheds,Material/Construction,Level 1,fact_claim,aa
+SPC_05_160_F001,Waterfront,TCT,masonry/stone,Material/Construction,Level 1,fact_claim,ug
+SPC_05_160_F001,Waterfront,TCT,Stone steps,Material/Construction,Level 1,fact_claim,ug
+SPC_05_160_F001,Waterfront,TCT,wooden boats,Material/Construction,Level 1,fact_claim,aa
+SPC_05_160_F001,Waterfront,TCT,Singapore. River Scene.,Signage Transcription,Level 1,fact_claim,aa
+SPC_05_160_F001,Waterfront,TCT,sampans,Transport Mode,Level 1,fact_claim,aa
+SPC_05_160_F001,Waterfront,TCT,lighters/twakows/tongkangs,Transport Mode,Level 1,fact_claim,aa
+SPC_05_160_F001,Waterfront,TCT,kajang,Material/Construction,Level 1,fact_claim,aa
+SPC_05_160_F001,Waterfront,TCT,woven or canvas covers,Material/Construction,Level 1,fact_claim,aa
+SPC_05_160_F001,Waterfront,TCT,Singapore. River Scene.,Signage Transcription,Level 2,fact_claim,aa
+SPC_05_160_F001,Waterfront,TCT,ocean-going ships,Transport Mode,Level 2,fact_claim,aa
+SPC_05_160_F001,Waterfront,TCT,postcard,Other: Media Format,Level 2,fact_claim,aa
+SPC_05_160_F001,Waterfront,TCT,late 19th or early 20th-century,Date/Time Period,Level 2,fact_claim,aa
+SPC_05_160_F001,Waterfront,TCT,2003,Date/Time Period,Level 2,fact_claim,aa
+SPC_05_160_F001,Waterfront,TCT,The Singapore River: A Social History,Other: Publication,Level 2,fact_claim,ww1
+SPC_05_160_F001,Waterfront,TCT,Dobbs,Person/Organization Name,Level 2,fact_claim,aa
+SPC_05_160_F001,Waterfront,TCT,massive government clean-up campaign in the 1980s,Historical Event/Context,Level 2,fact_claim,aa
+SPC_05_160_F001,Waterfront,TCT,Tanjong Pagar,Place/Location Name,Level 2,fact_claim,ww1
+SPC_05_160_F001,Waterfront,TCT,1820s,Date/Time Period,Level 2,fact_claim,aa
+SPC_05_160_F001,Waterfront,TCT,2003,Date/Time Period,Level 3,fact_claim,aa
+SPC_05_160_F001,Waterfront,TCT,The Singapore River: A Social History,Other: Publication,Level 3,fact_claim,ww1
+SPC_05_160_F001,Waterfront,TCT,Dobbs,Person/Organization Name,Level 3,fact_claim,aa
+SPC_05_160_F001,Waterfront,TCT,1980s,Date/Time Period,Level 3,fact_claim,aa
+SPC_05_160_F001,Waterfront,TCT,clean-up and urban redevelopment,Historical Event/Context,Level 3,fact_claim,//
+SPC_05_160_F001,Waterfront,TCT,masonry,Material/Construction,Level 3,fact_claim,//
+SPC_05_160_F001,Waterfront,TCT,Singapore. River Scene,Signage Transcription,Level 3,fact_claim,aa
+SPC_05_160_F001,Waterfront,TCT,scaffolding,Architectural Terminology,Level 3,arch_term,aa
+SPC_05_160_F001,Waterfront,TCT,canvas awnings,Architectural Terminology,Level 3,arch_term,aa
+SPC_05_160_F001,Waterfront,TCT,arcaded ground floors,Architectural Terminology,Level 3,arch_term,aa
+SPC_05_160_F001,Waterfront,TCT,quay wall,Architectural Terminology,Level 3,arch_term,//
+SPC_05_160_F001,Waterfront,TCT,warehouses,Architectural Terminology,Level 3,arch_term,aa
+SPC_05_160_F001,Waterfront,TCT,stone steps,Architectural Terminology,Level 2,arch_term,ug
+SPC_05_160_F001,Waterfront,TCT,masonry quay wall,Architectural Terminology,Level 2,arch_term,ug
+SPC_05_160_F001,Waterfront,TCT,scaffolding,Architectural Terminology,Level 2,arch_term,aa
+SPC_05_160_F001,Waterfront,TCT,arcaded ground floors,Architectural Terminology,Level 2,arch_term,aa
+SPC_05_160_F001,Waterfront,TCT,terraced shophouses,Architectural Terminology,Level 2,arch_term,aa
+SPC_05_160_F001,Waterfront,TCT,masonry quay,Architectural Terminology,Level 2,arch_term,ug
+SPC_05_160_F001,Waterfront,TCT,quay wall,Architectural Terminology,Level 1,arch_term,aa
+SPC_05_160_F001,Waterfront,TCT,pyramidal/hipped roof,Architectural Terminology,Level 1,arch_term,aa
+SPC_05_160_F001,Waterfront,TCT,Scaffolding,Architectural Terminology,Level 1,arch_term,aa
+SPC_05_160_F001,Waterfront,TCT,five-foot ways,Architectural Terminology,Level 1,arch_term,aa
+SPC_05_160_F001,Waterfront,TCT,arcades,Architectural Terminology,Level 1,arch_term,aa
+SPC_05_160_F001,Waterfront,TCT,colonnades,Architectural Terminology,Level 1,arch_term,ww1
+SPC_05_160_F001,Waterfront,TCT,shuttered windows,Architectural Terminology,Level 1,arch_term,ug
+SPC_05_160_F001,Waterfront,TCT,facades,Architectural Terminology,Level 1,arch_term,aa
+SPC_05_160_F001,Waterfront,TCT,ridge lines,Architectural Terminology,Level 1,arch_term,aa
+SPC_05_160_F001,Waterfront,TCT,terraced buildings,Architectural Terminology,Level 1,arch_term,aa
+SPC_05_161_F001,Waterfront,TCT,Entrance to the Singapore River,Signage Transcription,Level 2,fact_claim,aa
+SPC_05_161_F001,Waterfront,TCT,Fullerton Square,Place/Location Name,Level 2,fact_claim,//
+SPC_05_161_F001,Waterfront,TCT,Master Attendant's Office,Building Name,Level 2,fact_claim,ww
+SPC_05_161_F001,Waterfront,TCT,Johnston's Pier,Building Name,Level 2,fact_claim,aa
+SPC_05_161_F001,Waterfront,TCT,printed postcard,Material/Construction,Level 2,fact_claim,//
+SPC_05_161_F001,Waterfront,TCT,hand-tinted lithograph,Material/Construction,Level 2,fact_claim,//
+SPC_05_161_F001,Waterfront,TCT,manual labor,Cultural/Social Claim,Level 2,fact_claim,//
+SPC_05_161_F001,Waterfront,TCT,"Urban Redevelopment Authority, Singapore",Person/Organization Name,Level 3,fact_claim,wsc
+SPC_05_161_F001,Waterfront,TCT,Johnston's Pier,Building Name,Level 3,fact_claim,aa
+SPC_05_161_F001,Waterfront,TCT,Master Attendant's Office,Building Name,Level 3,fact_claim,ww2
+SPC_05_161_F001,Waterfront,TCT,tinted postcard medium,Other: Media/Format,Level 3,fact_claim,aa
+SPC_05_161_F001,Waterfront,TCT,seawall,Architectural Terminology,Level 3,arch_term,//
+SPC_05_161_F001,Waterfront,TCT,roofs,Architectural Terminology,Level 2,arch_term,//
+SPC_05_161_F001,Waterfront,TCT,pier on stilts,Architectural Terminology,Level 2,arch_term,aa
+SPC_05_161_F001,Waterfront,TCT,covered pier,Architectural Terminology,Level 2,arch_term,aa
+SPC_05_161_F001,Waterfront,TCT,pedimented building,Architectural Terminology,Level 2,arch_term,ww
+SPC_05_161_F001,Waterfront,TCT,façade,Architectural Terminology,Level 1,arch_term,//
+SPC_05_161_F001,Waterfront,TCT,classical,Architectural Style,Level 1,fact_claim,aa
+SPC_05_161_F001,Waterfront,TCT,ENTRANCE TO THE SINGAPORE RIVER,Signage Transcription,Level 1,fact_claim,aa
+SPC_05_161_F001,Waterfront,TCT,Entrance to the Singapore River.,Signage Transcription,Level 2,fact_claim,aa
+SPC_05_161_F001,Waterfront,TCT,Collyer Quay/Fullerton Square,Place/Location Name,Level 2,fact_claim,aa
+SPC_05_161_F001,Waterfront,TCT,Master Attendant's Office,Building Name,Level 2,fact_claim,ww
+SPC_05_161_F001,Waterfront,TCT,Johnston's Pier,Building Name,Level 2,fact_claim,aa
+SPC_05_161_F001,Waterfront,TCT,Neoclassical,Architectural Style,Level 2,fact_claim,aa
+SPC_05_161_F001,Waterfront,TCT,hand-tinted lithograph or printed postcard,Other: Media Type,Level 2,fact_claim,aa
+SPC_05_161_F001,Waterfront,TCT,Urban Redevelopment Authority,Person/Organization Name,Level 3,fact_claim,wsc
+SPC_05_161_F001,Waterfront,TCT,1920s and 30s,Date/Time Period,Level 3,fact_claim,aa
+SPC_05_161_F001,Waterfront,TCT,Fullerton Building,Building Name,Level 3,fact_claim,aa
+SPC_05_161_F001,Waterfront,TCT,Johnston's Pier,Building Name,Level 3,fact_claim,aa
+SPC_05_161_F001,Waterfront,TCT,Master Attendant's Office,Building Name,Level 3,fact_claim,ww
+SPC_05_161_F001,Waterfront,TCT,lighterage economy,Historical Event/Context,Level 3,fact_claim,aa
+SPC_05_161_F001,Waterfront,TCT,Neoclassical,Architectural Style,Level 3,fact_claim,aa
+SPC_05_161_F001,Waterfront,TCT,masonry seawall,Material/Construction,Level 3,fact_claim,ug
+SPC_05_161_F001,Waterfront,TCT,tinted postcard,Other: Medium,Level 3,fact_claim,//
+SPC_05_161_F001,Waterfront,TCT,Entrance to the Singapore River,Place/Location Name,Level 3,fact_claim,aa
+SPC_05_161_F001,Waterfront,TCT,stilted pier,Architectural Terminology,Level 3,arch_term,aa
+SPC_05_161_F001,Waterfront,TCT,pediment,Architectural Terminology,Level 3,arch_term,ww
+SPC_05_161_F001,Waterfront,TCT,masonry seawall,Architectural Terminology,Level 3,arch_term,ug
+SPC_05_161_F001,Waterfront,TCT,quays,Architectural Terminology,Level 2,arch_term,aa
+SPC_05_161_F001,Waterfront,TCT,masonry seawall,Architectural Terminology,Level 2,arch_term,ug
+SPC_05_161_F001,Waterfront,TCT,stilts,Architectural Terminology,Level 2,arch_term,//
+SPC_05_161_F001,Waterfront,TCT,arched portals,Architectural Terminology,Level 2,arch_term,ww
+SPC_05_161_F001,Waterfront,TCT,triangular pediment,Architectural Terminology,Level 2,arch_term,ww
+SPC_05_161_F001,Waterfront,TCT,seawall,Architectural Terminology,Level 2,arch_term,aa
+SPC_05_161_F001,Waterfront,TCT,pedimented,Architectural Terminology,Level 2,arch_term,//
+SPC_05_161_F001,Waterfront,TCT,seawall,Architectural Terminology,Level 1,arch_term,aa
+SPC_05_161_F001,Waterfront,TCT,roof lanterns,Architectural Terminology,Level 1,arch_term,ww1
+SPC_05_161_F001,Waterfront,TCT,balustrades,Architectural Terminology,Level 1,arch_term,aa
+SPC_05_161_F001,Waterfront,TCT,tiered roof,Architectural Terminology,Level 1,arch_term,aa
+SPC_05_161_F001,Waterfront,TCT,arched doorways,Architectural Terminology,Level 1,arch_term,ww
+SPC_05_161_F001,Waterfront,TCT,triangular pediment,Architectural Terminology,Level 1,arch_term,ww
+SPC_05_161_F001,Waterfront,TCT,façade,Architectural Terminology,Level 1,arch_term,aa
+SPC_05_165_F001,Waterfront,TCT,masted trading craft,Transport Mode,Level 2,fact_claim,//
+SPC_05_165_F001,Waterfront,TCT,steamships,Transport Mode,Level 2,fact_claim,//
+SPC_05_165_F001,Waterfront,TCT,warehouse,Architectural Terminology,Level 2,arch_term,ug
+SPC_05_165_F001,Waterfront,TCT,SINGAPORE,Signage Transcription,Level 1,fact_claim,aa
+SPC_05_165_F001,Waterfront,TCT,FROM THE HARBOUR,Signage Transcription,Level 1,fact_claim,aa
+SPC_05_165_F001,Waterfront,TCT,STAB. ARMANINO GENOVA,Signage Transcription,Level 1,fact_claim,aa
+SPC_05_165_F001,Waterfront,TCT,Steam-and-sail hybrid vessels,Transport Mode,Level 1,fact_claim,aa
+SPC_05_165_F001,Waterfront,TCT,Sailing vessels,Transport Mode,Level 1,fact_claim,aa
+SPC_05_165_F001,Waterfront,TCT,junks,Transport Mode,Level 1,fact_claim,ww1
+SPC_05_165_F001,Waterfront,TCT,sampans,Transport Mode,Level 1,fact_claim,ug
+SPC_05_165_F001,Waterfront,TCT,lighters,Transport Mode,Level 1,fact_claim,ug
+SPC_05_165_F001,Waterfront,TCT,rowboats,Transport Mode,Level 1,fact_claim,ug
+SPC_05_165_F001,Waterfront,TCT,SINGAPORE FROM THE HARBOUR.,Signage Transcription,Level 2,fact_claim,aa
+SPC_05_165_F001,Waterfront,TCT,St. Andrew’s Cathedral,Building Name,Level 2,fact_claim,aa
+SPC_05_165_F001,Waterfront,TCT,Government House,Building Name,Level 2,fact_claim,aa
+SPC_05_165_F001,Waterfront,TCT,European ecclesiastical architecture,Architectural Style,Level 2,fact_claim,aa
+SPC_05_165_F001,Waterfront,TCT,lighters,Transport Mode,Level 2,fact_claim,ug
+SPC_05_165_F001,Waterfront,TCT,late 19th century,Date/Time Period,Level 2,fact_claim,aa
+SPC_05_165_F001,Waterfront,TCT,Stabilimento Armanino Genova,Person/Organization Name,Level 2,fact_claim,aa
+SPC_05_165_F001,Waterfront,TCT,STAB. ARMANINO GENOVA,Signage Transcription,Level 2,fact_claim,aa
+SPC_05_165_F001,Waterfront,TCT,regional masted trading craft,Transport Mode,Level 2,fact_claim,hf
+SPC_05_165_F001,Waterfront,TCT,Western-style steamships,Transport Mode,Level 2,fact_claim,aa
+SPC_05_165_F001,Waterfront,TCT,late 19th or very early 20th century,Date/Time Period,Level 2,fact_claim,aa
+SPC_05_165_F001,Waterfront,TCT,steam-sail hybrids,Transport Mode,Level 2,fact_claim,aa
+SPC_05_165_F001,Waterfront,TCT,National Archives of Singapore,Person/Organization Name,Level 3,fact_claim,wsc
+SPC_05_165_F001,Waterfront,TCT,20th-century,Date/Time Period,Level 3,fact_claim,ww1
+SPC_05_165_F001,Waterfront,TCT,Italy,Place/Location Name,Level 3,fact_claim,aa
+SPC_05_165_F001,Waterfront,TCT,STAB. ARMANINO GENOVA,Signage Transcription,Level 3,fact_claim,aa
+SPC_05_165_F001,Waterfront,TCT,lighters,Transport Mode,Level 3,fact_claim,ug
+SPC_05_165_F001,Waterfront,TCT,European architectural traditions,Architectural Style,Level 3,fact_claim,aa
+SPC_05_165_F001,Waterfront,TCT,late 19th century,Date/Time Period,Level 3,fact_claim,aa
+SPC_05_165_F001,Waterfront,TCT,regional trading craft,Transport Mode,Level 3,fact_claim,hf
+SPC_05_165_F001,Waterfront,TCT,masted sailing ships,Transport Mode,Level 3,fact_claim,aa
+SPC_05_165_F001,Waterfront,TCT,steam-powered vessels,Transport Mode,Level 3,fact_claim,aa
+SPC_05_165_F001,Waterfront,TCT,SINGAPORE FROM THE HARBOUR,Signage Transcription,Level 3,fact_claim,aa
+SPC_05_165_F001,Waterfront,TCT,elevation,Architectural Terminology,Level 3,arch_term,//
+SPC_05_165_F001,Waterfront,TCT,godown,Architectural Terminology,Level 2,arch_term,ug
+SPC_05_165_F001,Waterfront,TCT,steeple,Architectural Terminology,Level 2,arch_term,aa
+SPC_05_165_F001,Waterfront,TCT,earthworks,Architectural Terminology,Level 1,arch_term,hf
+SPC_05_165_F001,Waterfront,TCT,facades,Architectural Terminology,Level 1,arch_term,aa
+SPC_05_165_F001,Waterfront,TCT,arched/rectangular windows,Architectural Terminology,Level 1,arch_term,ug
+SPC_05_165_F001,Waterfront,TCT,three-to-four storey,Architectural Terminology,Level 1,arch_term,ww2
+SPC_05_165_F001,Waterfront,TCT,multi-bay,Architectural Terminology,Level 1,arch_term,aa
+SPC_05_165_F001,Waterfront,TCT,steeple,Architectural Terminology,Level 1,arch_term,aa
+SPC_05_168_F001,Waterfront,TCT,steam/ferry travel,Transport Mode,Level 2,fact_claim,aa
+SPC_05_168_F001,Waterfront,TCT,commercial postcard,Other: Media Type,Level 2,fact_claim,aa
+SPC_05_168_F001,Waterfront,TCT,lighters,Transport Mode,Level 2,fact_claim,ww1
+SPC_05_168_F001,Waterfront,TCT,land reclamation,Historical Event/Context,Level 2,fact_claim,aa
+SPC_05_168_F001,Waterfront,TCT,racing gigs,Transport Mode,Level 2,fact_claim,ww1
+SPC_05_168_F001,Waterfront,TCT,One Hundred Years of Singapore,Other: Publication Name,Level 2,fact_claim,aa
+SPC_05_168_F001,Waterfront,TCT,"Makepeace, Brooke, & Braddell",Person/Organization Name,Level 2,fact_claim,aa
+SPC_05_168_F001,Waterfront,TCT,façade,Architectural Terminology,Level 3,arch_term,aa
+SPC_05_168_F001,Waterfront,TCT,façades,Architectural Terminology,Level 1,arch_term,aa
+SPC_05_168_F001,Waterfront,TCT,ferry,Transport Mode,Level 1,fact_claim,aa
+SPC_05_168_F001,Waterfront,TCT,coastal steamer,Transport Mode,Level 1,fact_claim,aa
+SPC_05_168_F001,Waterfront,TCT,racing gigs,Transport Mode,Level 1,fact_claim,ww1
+SPC_05_168_F001,Waterfront,TCT,English script,Other: Language/Script,Level 1,fact_claim,aa
+SPC_05_168_F001,Waterfront,TCT,Singapore from the roads.,Signage Transcription,Level 1,fact_claim,aa
+SPC_05_168_F001,Waterfront,TCT,passenger vessel/ship,Transport Mode,Level 1,fact_claim,aa
+SPC_05_168_F001,Waterfront,TCT,Singapore Roads,Place/Location Name,Level 2,fact_claim,hf
+SPC_05_168_F001,Waterfront,TCT,Singapore from the roads.,Signage Transcription,Level 2,fact_claim,aa
+SPC_05_168_F001,Waterfront,TCT,Esplanade,Place/Location Name,Level 2,fact_claim,aa
+SPC_05_168_F001,Waterfront,TCT,Collyer Quay,Place/Location Name,Level 2,fact_claim,aa
+SPC_05_168_F001,Waterfront,TCT,European neoclassical,Architectural Style,Level 2,fact_claim,aa
+SPC_05_168_F001,Waterfront,TCT,sampan,Transport Mode,Level 2,fact_claim,aa
+SPC_05_168_F001,Waterfront,TCT,steam/ferry,Transport Mode,Level 2,fact_claim,//
+SPC_05_168_F001,Waterfront,TCT,longboats,Transport Mode,Level 2,fact_claim,aa
+SPC_05_168_F001,Waterfront,TCT,commercial postcard,Other: Media Type,Level 2,fact_claim,aa
+SPC_05_168_F001,Waterfront,TCT,Siam (Thailand),Place/Location Name,Level 2,fact_claim,hf
+SPC_05_168_F001,Waterfront,TCT,Chinese or Malay,Cultural/Social Claim,Level 2,fact_claim,hf
+SPC_05_168_F001,Waterfront,TCT,regatta,Historical Event/Context,Level 2,fact_claim,aa
+SPC_05_168_F001,Waterfront,TCT,National Library Board Singapore,Person/Organization Name,Level 2,fact_claim,aa
+SPC_05_168_F001,Waterfront,TCT,20th century,Date/Time Period,Level 2,fact_claim,aa
+SPC_05_168_F001,Waterfront,TCT,1921,Date/Time Period,Level 2,fact_claim,aa
+SPC_05_168_F001,Waterfront,TCT,"Makepeace, Brooke, & Braddell",Person/Organization Name,Level 2,fact_claim,aa
+SPC_05_168_F001,Waterfront,TCT,New Year Regatta,Historical Event/Context,Level 2,fact_claim,aa
+SPC_05_168_F001,Waterfront,TCT,the roads,Place/Location Name,Level 3,fact_claim,hf
+SPC_05_168_F001,Waterfront,TCT,1921,Date/Time Period,Level 3,fact_claim,aa
+SPC_05_168_F001,Waterfront,TCT,Makepeace et al.,Person/Organization Name,Level 3,fact_claim,aa
+SPC_05_168_F001,Waterfront,TCT,highly segregated colonial society,Cultural/Social Claim,Level 3,fact_claim,hf
+SPC_05_168_F001,Waterfront,TCT,European-style racing gigs,Transport Mode,Level 3,fact_claim,ww2
+SPC_05_168_F001,Waterfront,TCT,European-styled,Architectural Style,Level 3,fact_claim,aa
+SPC_05_168_F001,Waterfront,TCT,civic architecture,Architectural Terminology,Level 3,arch_term,ww
+SPC_05_168_F001,Waterfront,TCT,façade,Architectural Terminology,Level 3,arch_term,aa
+SPC_05_168_F001,Waterfront,TCT,colonnaded,Architectural Terminology,Level 3,arch_term,ug
+SPC_05_168_F001,Waterfront,TCT,market pavilion,Architectural Terminology,Level 2,arch_term,ug
+SPC_05_168_F001,Waterfront,TCT,godown,Architectural Terminology,Level 2,arch_term,ug
+SPC_05_168_F001,Waterfront,TCT,pier shed,Architectural Terminology,Level 2,arch_term,ug
+SPC_05_168_F001,Waterfront,TCT,arched colonnades,Architectural Terminology,Level 2,arch_term,ww1
+SPC_05_168_F001,Waterfront,TCT,colonnaded,Architectural Terminology,Level 2,arch_term,ug
+SPC_05_168_F001,Waterfront,TCT,posts,Architectural Terminology,Level 1,arch_term,ug
+SPC_05_168_F001,Waterfront,TCT,columns,Architectural Terminology,Level 1,arch_term,ug
+SPC_05_168_F001,Waterfront,TCT,shutters,Architectural Terminology,Level 1,arch_term,ug
+SPC_05_168_F001,Waterfront,TCT,arcades,Architectural Terminology,Level 1,arch_term,aa
+SPC_05_168_F001,Waterfront,TCT,façades,Architectural Terminology,Level 1,arch_term,aa
+SPC_05_168_F001,Waterfront,TCT,pyramidal,Architectural Terminology,Level 1,arch_term,aa
+SPC_05_168_F001,Waterfront,TCT,hipped,Architectural Terminology,Level 1,arch_term,aa
+SPC_05_168_F001,Waterfront,TCT,pitched,Architectural Terminology,Level 1,arch_term,aa
+SPC_05_168_F001,Waterfront,TCT,storey,Architectural Terminology,Level 1,arch_term,//
+SPC_05_172_F001,Waterfront,TCT,dressed timber,Material/Construction,Level 1,fact_claim,ug
+SPC_05_172_F001,Waterfront,TCT,mature trees,Vegetation/Landscape,Level 1,fact_claim,aa
+SPC_05_172_F001,Waterfront,TCT,steam-powered sawmills,Building Name,Level 2,fact_claim,ug
+SPC_05_172_F001,Waterfront,TCT,administrative registry number,Historical Event/Context,Level 2,fact_claim,aa
+SPC_05_172_F001,Waterfront,TCT,coolie,Cultural/Social Claim,Level 2,fact_claim,aa
+SPC_05_172_F001,Waterfront,TCT,"brickworks, sawmills, and ice works",Building Name,Level 2,fact_claim,hf
+SPC_05_172_F001,Waterfront,TCT,timber trade,Other: Economic Activity,Level 3,fact_claim,aa
+SPC_05_172_F001,Waterfront,TCT,conical hats,Cultural/Social Claim,Level 3,fact_claim,hf
+SPC_05_172_F001,Waterfront,TCT,telegraph pole,Other: Infrastructure,Level 3,fact_claim,aa
+SPC_05_172_F001,Waterfront,TCT,concrete canalization,Architectural Terminology,Level 2,arch_term,wc
+SPC_05_172_F001,Waterfront,TCT,masonry smokestacks,Architectural Terminology,Level 2,arch_term,ug
+SPC_05_172_F001,Waterfront,TCT,blinds,Architectural Terminology,Level 2,arch_term,aa
+SPC_05_172_F001,Waterfront,TCT,masonry elements,Architectural Terminology,Level 2,arch_term,ug
+SPC_05_172_F001,Waterfront,TCT,corrugated metal,Material/Construction,Level 1,fact_claim,aa
+SPC_05_172_F001,Waterfront,TCT,woven blinds (chicks),Material/Construction,Level 1,fact_claim,aa
+SPC_05_172_F001,Waterfront,TCT,timber stilts,Material/Construction,Level 1,fact_claim,aa
+SPC_05_172_F001,Waterfront,TCT,3745,Signage Transcription,Level 1,fact_claim,aa
+SPC_05_172_F001,Waterfront,TCT,ROCHORE CANAL / SINGAPORE,Signage Transcription,Level 1,fact_claim,aa
+SPC_05_172_F001,Waterfront,TCT,408,Signage Transcription,Level 1,fact_claim,aa
+SPC_05_172_F001,Waterfront,TCT,wide-brimmed conical hats,Cultural/Social Claim,Level 1,fact_claim,hf
+SPC_05_172_F001,Waterfront,TCT,Rochor Canal,Place/Location Name,Level 2,fact_claim,aa
+SPC_05_172_F001,Waterfront,TCT,ROCHORE CANAL SINGAPORE,Signage Transcription,Level 2,fact_claim,aa
+SPC_05_172_F001,Waterfront,TCT,timber piles,Material/Construction,Level 2,fact_claim,aa
+SPC_05_172_F001,Waterfront,TCT,Stilted Vernacular,Architectural Style,Level 2,fact_claim,aa
+SPC_05_172_F001,Waterfront,TCT,rattan/bamboo,Material/Construction,Level 2,fact_claim,aa
+SPC_05_172_F001,Waterfront,TCT,Colonial Vernacular Hybrid,Architectural Style,Level 2,fact_claim,//
+SPC_05_172_F001,Waterfront,TCT,Rochor and Kallang rivers,Place/Location Name,Level 2,fact_claim,ww1
+SPC_05_172_F001,Waterfront,TCT,steam-powered sawmills,Other: Industrial Facility,Level 2,fact_claim,ug
+SPC_05_172_F001,Waterfront,TCT,3745,Signage Transcription,Level 2,fact_claim,aa
+SPC_05_172_F001,Waterfront,TCT,telegraph/telephone pole,Other: Infrastructure,Level 2,fact_claim,aa
+SPC_05_172_F001,Waterfront,TCT,conical hats,Cultural/Social Claim,Level 2,fact_claim,hf
+SPC_05_172_F001,Waterfront,TCT,Chinese immigrant manual laborers,Cultural/Social Claim,Level 2,fact_claim,aa
+SPC_05_172_F001,Waterfront,TCT,"""coolie"" class",Cultural/Social Claim,Level 2,fact_claim,aa
+SPC_05_172_F001,Waterfront,TCT,National Library Board Singapore Infopedia,Person/Organization Name,Level 2,fact_claim,hf
+SPC_05_172_F001,Waterfront,TCT,"brickworks, sawmills, and ice works",Other: Industrial Facilities,Level 2,fact_claim,hf
+SPC_05_172_F001,Waterfront,TCT,19th century,Date/Time Period,Level 2,fact_claim,hf
+SPC_05_172_F001,Waterfront,TCT,concrete,Material/Construction,Level 2,fact_claim,//
+SPC_05_172_F001,Waterfront,TCT,NLB Singapore Infopedia,Person/Organization Name,Level 3,fact_claim,wsc
+SPC_05_172_F001,Waterfront,TCT,flood mitigation and sanitation,Historical Event/Context,Level 3,fact_claim,aa
+SPC_05_172_F001,Waterfront,TCT,urban redevelopment,Historical Event/Context,Level 3,fact_claim,aa
+SPC_05_172_F001,Waterfront,TCT,concrete canalization,Material/Construction,Level 3,fact_claim,wc
+SPC_05_172_F001,Waterfront,TCT,mid-20th-century,Date/Time Period,Level 3,fact_claim,ww2
+SPC_05_172_F001,Waterfront,TCT,colonial administrative control,Historical Event/Context,Level 3,fact_claim,ug
+SPC_05_172_F001,Waterfront,TCT,3745,Signage Transcription,Level 3,fact_claim,aa
+SPC_05_172_F001,Waterfront,TCT,timber trade,Other: Economic Activity,Level 3,fact_claim,aa
+SPC_05_172_F001,Waterfront,TCT,modernization of urban utilities,Historical Event/Context,Level 3,fact_claim,//
+SPC_05_172_F001,Waterfront,TCT,steam power,Historical Event/Context,Level 3,fact_claim,aa
+SPC_05_172_F001,Waterfront,TCT,early industrialization,Historical Event/Context,Level 3,fact_claim,aa
+SPC_05_172_F001,Waterfront,TCT,Rochor Canal,Place/Location Name,Level 3,fact_claim,aa
+SPC_05_172_F001,Waterfront,TCT,vernacular architecture,Architectural Terminology,Level 3,arch_term,aa
+SPC_05_172_F001,Waterfront,TCT,canalization,Architectural Terminology,Level 3,arch_term,//
+SPC_05_172_F001,Waterfront,TCT,embankments,Architectural Terminology,Level 3,arch_term,aa
+SPC_05_172_F001,Waterfront,TCT,smokestacks,Architectural Terminology,Level 3,arch_term,aa
+SPC_05_172_F001,Waterfront,TCT,wooden architecture,Architectural Terminology,Level 3,arch_term,aa
+SPC_05_172_F001,Waterfront,TCT,stilted,Architectural Terminology,Level 3,arch_term,aa
+SPC_05_172_F001,Waterfront,TCT,typologies,Architectural Terminology,Level 3,arch_term,//
+SPC_05_172_F001,Waterfront,TCT,built environment,Architectural Terminology,Level 3,arch_term,//
+SPC_05_172_F001,Waterfront,TCT,smokestacks,Architectural Terminology,Level 2,arch_term,//
+SPC_05_172_F001,Waterfront,TCT,chicks,Architectural Terminology,Level 2,arch_term,aa
+SPC_05_172_F001,Waterfront,TCT,hipped roof,Architectural Terminology,Level 2,arch_term,aa
+SPC_05_172_F001,Waterfront,TCT,colonnades,Architectural Terminology,Level 2,arch_term,ww1
+SPC_05_172_F001,Waterfront,TCT,timber piles,Architectural Terminology,Level 2,arch_term,wc
+SPC_05_172_F001,Waterfront,TCT,retaining walls,Architectural Terminology,Level 1,arch_term,aa
+SPC_05_172_F001,Waterfront,TCT,smokestacks,Architectural Terminology,Level 1,arch_term,ww1
+SPC_05_172_F001,Waterfront,TCT,jack roof,Architectural Terminology,Level 1,arch_term,ww2
+SPC_05_172_F001,Waterfront,TCT,awning,Architectural Terminology,Level 1,arch_term,ww1
+SPC_05_172_F001,Waterfront,TCT,verandah,Architectural Terminology,Level 1,arch_term,aa
+SPC_05_172_F001,Waterfront,TCT,colonnade,Architectural Terminology,Level 1,arch_term,ww1
+SPC_05_172_F001,Waterfront,TCT,hipped roof,Architectural Terminology,Level 1,arch_term,aa
+SPC_02_082_F001,Waterfront,TCT,longest natural river,Other: Geographic Fact,Level 2,fact_claim,aa
+SPC_02_082_F001,Waterfront,TCT,Kampong Air,Other: Settlement Type,Level 2,fact_claim,aa
+SPC_02_082_F001,Waterfront,TCT,commercial postcard,Other: Media Format,Level 2,fact_claim,aa
+SPC_02_082_F001,Waterfront,TCT,bare-chested attire,Cultural/Social Claim,Level 2,fact_claim,aa
+SPC_02_082_F001,Waterfront,TCT,Chinese,Cultural/Social Claim,Level 2,fact_claim,//
+SPC_02_082_F001,Waterfront,TCT,Malay,Cultural/Social Claim,Level 2,fact_claim,//
+SPC_02_082_F001,Waterfront,TCT,Bugis,Cultural/Social Claim,Level 2,fact_claim,//
+SPC_02_082_F001,Waterfront,TCT,Kallang Basin's,Place/Location Name,Level 3,fact_claim,aa
+SPC_02_082_F001,Waterfront,TCT,commercial postcard,Other: Artifact Type,Level 3,fact_claim,aa
+SPC_02_082_F001,Waterfront,TCT,upper storey,Architectural Terminology,Level 1,arch_term,ug
+SPC_02_082_F001,Waterfront,TCT,timber stilts,Material/Construction,Level 1,fact_claim,aa
+SPC_02_082_F001,Waterfront,TCT,wooden structures,Material/Construction,Level 1,fact_claim,aa
+SPC_02_082_F001,Waterfront,TCT,corrugated materials,Material/Construction,Level 1,fact_claim,ww1
+SPC_02_082_F001,Waterfront,TCT,thatch (attap),Material/Construction,Level 1,fact_claim,aa
+SPC_02_082_F001,Waterfront,TCT,vertical wooden planks,Material/Construction,Level 1,fact_claim,ug
+SPC_02_082_F001,Waterfront,TCT,canvas awning,Material/Construction,Level 1,fact_claim,ug
+SPC_02_082_F001,Waterfront,TCT,dual-masted wooden sailing/cargo vessel,Transport Mode,Level 1,fact_claim,aa
+SPC_02_082_F001,Waterfront,TCT,wooden boat,Transport Mode,Level 1,fact_claim,aa
+SPC_02_082_F001,Waterfront,TCT,wooden rowboat,Transport Mode,Level 1,fact_claim,aa
+SPC_02_082_F001,Waterfront,TCT,"Singapore,....................................",Signage Transcription,Level 1,fact_claim,aa
+SPC_02_082_F001,Waterfront,TCT,Kallang River.,Signage Transcription,Level 1,fact_claim,aa
+SPC_02_082_F001,Waterfront,TCT,53843,Signage Transcription,Level 1,fact_claim,aa
+SPC_02_082_F001,Waterfront,TCT,lighter/tongkang,Transport Mode,Level 1,fact_claim,aa
+SPC_02_082_F001,Waterfront,TCT,longest natural river,Other: Geographic Fact,Level 2,fact_claim,//
+SPC_02_082_F001,Waterfront,TCT,"Singapore,",Signage Transcription,Level 2,fact_claim,aa
+SPC_02_082_F001,Waterfront,TCT,Kallang River.,Signage Transcription,Level 2,fact_claim,aa
+SPC_02_082_F001,Waterfront,TCT,traditional vernacular architecture,Architectural Style,Level 2,fact_claim,aa
+SPC_02_082_F001,Waterfront,TCT,pitched thatch roofs,Material/Construction,Level 2,fact_claim,aa
+SPC_02_082_F001,Waterfront,TCT,timber stilts,Material/Construction,Level 2,fact_claim,aa
+SPC_02_082_F001,Waterfront,TCT,Kampong Air,Other: Settlement Type,Level 2,fact_claim,//
+SPC_02_082_F001,Waterfront,TCT,lighter,Transport Mode,Level 2,fact_claim,aa
+SPC_02_082_F001,Waterfront,TCT,crossed-oar rowing style,Cultural/Social Claim,Level 2,fact_claim,aa
+SPC_02_082_F001,Waterfront,TCT,commercial postcard,Other: Media Format,Level 2,fact_claim,//
+SPC_02_082_F001,Waterfront,TCT,53843,Signage Transcription,Level 2,fact_claim,aa
+SPC_02_082_F001,Waterfront,TCT,National Library Board Singapore,Person/Organization Name,Level 2,fact_claim,ww1
+SPC_02_082_F001,Waterfront,TCT,Kallang Airport,Building Name,Level 2,fact_claim,aa
+SPC_02_082_F001,Waterfront,TCT,cleared in the 1930s,Date/Time Period,Level 2,fact_claim,aa
+SPC_02_082_F001,Waterfront,TCT,"Bugis, Malay, and later Chinese communities",Cultural/Social Claim,Level 2,fact_claim,ww2
+SPC_02_082_F001,Waterfront,TCT,Kallang River Basin,Place/Location Name,Level 2,fact_claim,aa
+SPC_02_082_F001,Waterfront,TCT,state-driven land reclamation,Historical Event/Context,Level 3,fact_claim,aa
+SPC_02_082_F001,Waterfront,TCT,Kallang Airport,Building Name,Level 3,fact_claim,aa
+SPC_02_082_F001,Waterfront,TCT,1937,Date/Time Period,Level 3,fact_claim,aa
+SPC_02_082_F001,Waterfront,TCT,Kallang Basin,Place/Location Name,Level 3,fact_claim,aa
+SPC_02_082_F001,Waterfront,TCT,commercial postcard,Other: Artifact Type,Level 3,fact_claim,aa
+SPC_02_082_F001,Waterfront,TCT,rowboat,Transport Mode,Level 3,fact_claim,aa
+SPC_02_082_F001,Waterfront,TCT,masted cargo lighter,Transport Mode,Level 3,fact_claim,aa
+SPC_02_082_F001,Waterfront,TCT,timber and thatch,Material/Construction,Level 3,fact_claim,aa
+SPC_02_082_F001,Waterfront,TCT,kampong air,Cultural/Social Claim,Level 3,fact_claim,aa
+SPC_02_082_F001,Waterfront,TCT,mid-20th-century,Date/Time Period,Level 3,fact_claim,ww2
+SPC_02_082_F001,Waterfront,TCT,Kallang River,Place/Location Name,Level 3,fact_claim,aa
+SPC_02_082_F001,Waterfront,TCT,stilt villages,Architectural Terminology,Level 3,arch_term,aa
+SPC_02_082_F001,Waterfront,TCT,vernacular,Architectural Terminology,Level 3,arch_term,aa
+SPC_02_082_F001,Waterfront,TCT,kampongs,Architectural Terminology,Level 2,arch_term,aa
+SPC_02_082_F001,Waterfront,TCT,stilt settlements,Architectural Terminology,Level 2,arch_term,aa
+SPC_02_082_F001,Waterfront,TCT,warehouses,Architectural Terminology,Level 2,arch_term,aa
+SPC_02_082_F001,Waterfront,TCT,vernacular architecture,Architectural Terminology,Level 2,arch_term,aa
+SPC_02_082_F001,Waterfront,TCT,pitched thatch roofs,Architectural Terminology,Level 2,arch_term,aa
+SPC_02_082_F001,Waterfront,TCT,timber stilts,Architectural Terminology,Level 2,arch_term,aa
+SPC_02_082_F001,Waterfront,TCT,structural foundations,Architectural Terminology,Level 1,arch_term,aa
+SPC_02_082_F001,Waterfront,TCT,timber stilts,Architectural Terminology,Level 1,arch_term,aa
+SPC_06_133_F001,Waterfront,TCT,hand-tinted postcard,Other: Media Type,Level 1,fact_claim,aa
+SPC_06_133_F001,Waterfront,TCT,zebu type,Other: Fauna,Level 1,fact_claim,ug
+SPC_06_133_F001,Waterfront,TCT,strict sanitary zoning,Historical Event/Context,Level 2,fact_claim,//
+SPC_06_133_F001,Waterfront,TCT,National Heritage Board,Person/Organization Name,Level 2,fact_claim,wsc
+SPC_06_133_F001,Waterfront,TCT,concretized,Material/Construction,Level 3,fact_claim,hf
+SPC_06_133_F001,Waterfront,TCT,Japanese souvenir stamp,Other: Artifact,Level 3,fact_claim,ww
+SPC_06_133_F001,Waterfront,TCT,hand-tinting,Other: Photographic Technique,Level 3,fact_claim,aa
+SPC_06_133_F001,Waterfront,TCT,earthen-banked,Material/Construction,Level 3,fact_claim,//
+SPC_06_133_F001,Waterfront,TCT,multi-tiered telegraph pole,Other: Infrastructure,Level 3,fact_claim,aa
+SPC_06_133_F001,Waterfront,TCT,pillars,Architectural Terminology,Level 1,arch_term,//
+SPC_06_133_F001,Waterfront,TCT,wooden,Material/Construction,Level 1,fact_claim,ug
+SPC_06_133_F001,Waterfront,TCT,hand-tinted postcard,Other: Media Type,Level 1,fact_claim,aa
+SPC_06_133_F001,Waterfront,TCT,Singapore Road and Rechor Road,Signage Transcription,Level 1,fact_claim,aa
+SPC_06_133_F001,Waterfront,TCT,Rechor Road,Place/Location Name,Level 1,fact_claim,//
+SPC_06_133_F001,Waterfront,TCT,Singapore Road,Place/Location Name,Level 1,fact_claim,//
+SPC_06_133_F001,Waterfront,TCT,purple ink,Material/Construction,Level 1,fact_claim,aa
+SPC_06_133_F001,Waterfront,TCT,SINGAPORE,Signage Transcription,Level 1,fact_claim,aa
+SPC_06_133_F001,Waterfront,TCT,10 . 3 . 18,Date/Time Period,Level 1,fact_claim,wc: [date/time period → signage transcription]
+SPC_06_133_F001,Waterfront,TCT,10 . 3 . 18,Signage Transcription,Level 1,fact_claim,aa
+SPC_06_133_F001,Waterfront,TCT,渡航,Signage Transcription,Level 1,fact_claim,aa
+SPC_06_133_F001,Waterfront,TCT,航渡,Signage Transcription,Level 1,fact_claim,aa
+SPC_06_133_F001,Waterfront,TCT,紀念,Signage Transcription,Level 1,fact_claim,aa
+SPC_06_133_F001,Waterfront,TCT,念記,Signage Transcription,Level 1,fact_claim,aa
+SPC_06_133_F001,Waterfront,TCT,好文館,Signage Transcription,Level 1,fact_claim,ww1
+SPC_06_133_F001,Waterfront,TCT,館文好,Signage Transcription,Level 1,fact_claim,aa
+SPC_06_133_F001,Waterfront,TCT,horse-drawn carriage,Transport Mode,Level 1,fact_claim,ug
+SPC_06_133_F001,Waterfront,TCT,rickshaw,Transport Mode,Level 1,fact_claim,hf
+SPC_06_133_F001,Waterfront,TCT,hand-pulled cart,Transport Mode,Level 1,fact_claim,hf
+SPC_06_133_F001,Waterfront,TCT,gharrie,Transport Mode,Level 1,fact_claim,ug
+SPC_06_133_F001,Waterfront,TCT,zebu type,Other: Fauna,Level 1,fact_claim,ug
+SPC_06_133_F001,Waterfront,TCT,Rochor Canal,Place/Location Name,Level 2,fact_claim,aa
+SPC_06_133_F001,Waterfront,TCT,Rochor Road,Place/Location Name,Level 2,fact_claim,aa
+SPC_06_133_F001,Waterfront,TCT,Rechor Road,Place/Location Name,Level 2,fact_claim,aa
+SPC_06_133_F001,Waterfront,TCT,Victoria Bridge,Building Name,Level 2,fact_claim,//
+SPC_06_133_F001,Waterfront,TCT,Straits Settlements shophouse,Architectural Style,Level 2,fact_claim,ug
+SPC_06_133_F001,Waterfront,TCT,hand-pulled cart,Transport Mode,Level 2,fact_claim,hf
+SPC_06_133_F001,Waterfront,TCT,horse-drawn carriage,Transport Mode,Level 2,fact_claim,ug
+SPC_06_133_F001,Waterfront,TCT,Kōbunkan,Person/Organization Name,Level 2,fact_claim,hf
+SPC_06_133_F001,Waterfront,TCT,好文館,Signage Transcription,Level 2,fact_claim,aa
+SPC_06_133_F001,Waterfront,TCT,渡航,Signage Transcription,Level 2,fact_claim,aa
+SPC_06_133_F001,Waterfront,TCT,紀念,Signage Transcription,Level 2,fact_claim,aa
+SPC_06_133_F001,Waterfront,TCT,1918,Date/Time Period,Level 2,fact_claim,aa
+SPC_06_133_F001,Waterfront,TCT,10.3.18,Signage Transcription,Level 2,fact_claim,aa
+SPC_06_133_F001,Waterfront,TCT,before strict sanitary zoning,Historical Event/Context,Level 2,fact_claim,aa
+SPC_06_133_F001,Waterfront,TCT,"National Heritage Board, Singapore",Person/Organization Name,Level 2,fact_claim,other
+SPC_06_133_F001,Waterfront,TCT,Sim Lim Square,Building Name,Level 2,fact_claim,hf
+SPC_06_133_F001,Waterfront,TCT,mid-to-late 20th century,Date/Time Period,Level 2,fact_claim,hf
+SPC_06_133_F001,Waterfront,TCT,concretized,Material/Construction,Level 2,fact_claim,hf
+SPC_06_133_F001,Waterfront,TCT,flood alleviation,Historical Event/Context,Level 3,fact_claim,aa
+SPC_06_133_F001,Waterfront,TCT,Kōbunkan,Person/Organization Name,Level 3,fact_claim,hf
+SPC_06_133_F001,Waterfront,TCT,Japanese souvenir stamp,Other: Artifact/Object,Level 3,fact_claim,ww
+SPC_06_133_F001,Waterfront,TCT,1918,Date/Time Period,Level 3,fact_claim,aa
+SPC_06_133_F001,Waterfront,TCT,hand-tinting,Other: Photographic Technique,Level 3,fact_claim,aa
+SPC_06_133_F001,Waterfront,TCT,strict sanitary zoning,Historical Event/Context,Level 3,fact_claim,//
+SPC_06_133_F001,Waterfront,TCT,colonial town planning ordinances,Historical Event/Context,Level 3,fact_claim,hf
+SPC_06_133_F001,Waterfront,TCT,low-rise,Architectural Terminology,Level 3,arch_term,aa
+SPC_06_133_F001,Waterfront,TCT,earthen-banked canal,Architectural Terminology,Level 3,arch_term,aa
+SPC_06_133_F001,Waterfront,TCT,arcaded,Architectural Terminology,Level 3,arch_term,ww1
+SPC_06_133_F001,Waterfront,TCT,low-rise,Architectural Terminology,Level 2,arch_term,aa
+SPC_06_133_F001,Waterfront,TCT,masonry wall,Architectural Terminology,Level 2,arch_term,aa
+SPC_06_133_F001,Waterfront,TCT,five-foot way,Architectural Terminology,Level 2,arch_term,aa
+SPC_06_133_F001,Waterfront,TCT,arcade,Architectural Terminology,Level 2,arch_term,ww1
+SPC_06_133_F001,Waterfront,TCT,shophouse,Architectural Terminology,Level 2,arch_term,ug
+SPC_06_133_F001,Waterfront,TCT,masonry pillars,Architectural Terminology,Level 1,arch_term,ug
+SPC_06_133_F001,Waterfront,TCT,covered walkways,Architectural Terminology,Level 1,arch_term,aa
+SPC_06_133_F001,Waterfront,TCT,arcades,Architectural Terminology,Level 1,arch_term,ww1
+SPC_06_134_F001,Waterfront,TCT,postcard,Other: Document Type,Level 1,fact_claim,aa
+SPC_06_134_F001,Waterfront,TCT,English script,Other: Language,Level 1,fact_claim,aa
+SPC_06_134_F001,Waterfront,TCT,Malay village,Place/Location Name,Level 1,fact_claim,//
+SPC_06_134_F001,Waterfront,TCT,Blakan Mati Island,Place/Location Name,Level 1,fact_claim,//
+SPC_06_134_F001,Waterfront,TCT,colorization technique,Other: Photographic Technique,Level 1,fact_claim,aa
+SPC_06_134_F001,Waterfront,TCT,colorized picture postcard,Other: Media Type,Level 2,fact_claim,aa
+SPC_06_134_F001,Waterfront,TCT,spatial planning,Architectural Terminology,Level 3,arch_term,wc: [other: analytical/interpretive term]
+SPC_06_134_F001,Waterfront,TCT,barracks,Architectural Terminology,Level 3,arch_term,//
+SPC_06_134_F001,Waterfront,TCT,façades,Architectural Terminology,Level 1,arch_term,//
+SPC_06_134_F001,Waterfront,TCT,thatch/vernacular materials,Material/Construction,Level 1,fact_claim,aa
+SPC_06_134_F001,Waterfront,TCT,Blakan Mati Island with Malay village in front.,Signage Transcription,Level 1,fact_claim,aa
+SPC_06_134_F001,Waterfront,TCT,Mount Faber,Place/Location Name,Level 2,fact_claim,ww1
+SPC_06_134_F001,Waterfront,TCT,Blakan Mati Island,Signage Transcription,Level 2,fact_claim,aa
+SPC_06_134_F001,Waterfront,TCT,attap/thatch,Material/Construction,Level 2,fact_claim,aa
+SPC_06_134_F001,Waterfront,TCT,timber,Material/Construction,Level 2,fact_claim,aa
+SPC_06_134_F001,Waterfront,TCT,kampong air,Architectural Style,Level 2,fact_claim,wc
+SPC_06_134_F001,Waterfront,TCT,traditional maritime Southeast Asian settlement architecture,Architectural Style,Level 2,fact_claim,aa
+SPC_06_134_F001,Waterfront,TCT,Malay village,Signage Transcription,Level 2,fact_claim,aa
+SPC_06_134_F001,Waterfront,TCT,late 19th and early 20th centuries,Date/Time Period,Level 2,fact_claim,aa
+SPC_06_134_F001,Waterfront,TCT,"National Library Board, Singapore",Person/Organization Name,Level 2,fact_claim,hf
+SPC_06_134_F001,Waterfront,TCT,1972,Date/Time Period,Level 2,fact_claim,hf2
+SPC_06_134_F001,Waterfront,TCT,Sentosa,Place/Location Name,Level 2,fact_claim,hf
+SPC_06_134_F001,Waterfront,TCT,Singapore government,Person/Organization Name,Level 2,fact_claim,hf
+SPC_06_134_F001,Waterfront,TCT,late 19th century,Date/Time Period,Level 2,fact_claim,hf
+SPC_06_134_F001,Waterfront,TCT,British Royal Engineers,Person/Organization Name,Level 2,fact_claim,hf
+SPC_06_134_F001,Waterfront,TCT,Pulau Blakan Mati,Place/Location Name,Level 2,fact_claim,hf
+SPC_06_134_F001,Waterfront,TCT,early 20th-century,Date/Time Period,Level 3,fact_claim,aa
+SPC_06_134_F001,Waterfront,TCT,late 20th century,Date/Time Period,Level 3,fact_claim,hf
+SPC_06_134_F001,Waterfront,TCT,Sentosa leisure resort,Place/Location Name,Level 3,fact_claim,hf
+SPC_06_134_F001,Waterfront,TCT,modern land reclamation,Historical Event/Context,Level 3,fact_claim,aa
+SPC_06_134_F001,Waterfront,TCT,military barracks,Building Name,Level 3,fact_claim,wc
+SPC_06_134_F001,Waterfront,TCT,British military installations,Building Name,Level 3,fact_claim,wc
+SPC_06_134_F001,Waterfront,TCT,kampong air,Cultural/Social Claim,Level 3,fact_claim,wc
+SPC_06_134_F001,Waterfront,TCT,indigenous maritime settlement patterns,Cultural/Social Claim,Level 3,fact_claim,aa
+SPC_06_134_F001,Waterfront,TCT,masonry,Material/Construction,Level 3,fact_claim,//
+SPC_06_134_F001,Waterfront,TCT,stilted villages,Architectural Terminology,Level 3,arch_term,aa
+SPC_06_134_F001,Waterfront,TCT,military barracks,Architectural Terminology,Level 3,arch_term,aa
+SPC_06_134_F001,Waterfront,TCT,stilted dwellings,Architectural Terminology,Level 3,arch_term,aa
+SPC_06_134_F001,Waterfront,TCT,masonry buildings,Architectural Terminology,Level 3,arch_term,ug
+SPC_06_134_F001,Waterfront,TCT,attap/thatch,Architectural Terminology,Level 2,arch_term,wc
+SPC_06_134_F001,Waterfront,TCT,vernacular materials,Architectural Terminology,Level 2,arch_term,aa
+SPC_06_134_F001,Waterfront,TCT,kampong air,Architectural Terminology,Level 2,arch_term,aa
+SPC_06_134_F001,Waterfront,TCT,stilted,Architectural Terminology,Level 2,arch_term,aa
+SPC_06_134_F001,Waterfront,TCT,masonry retaining wall,Architectural Terminology,Level 2,arch_term,ug
+SPC_06_134_F001,Waterfront,TCT,boat sheds,Architectural Terminology,Level 2,arch_term,//
+SPC_06_134_F001,Waterfront,TCT,administrative blocks,Architectural Terminology,Level 2,arch_term,ww1
+SPC_06_134_F001,Waterfront,TCT,barracks,Architectural Terminology,Level 2,arch_term,aa
+SPC_06_134_F001,Waterfront,TCT,stilted houses,Architectural Terminology,Level 1,arch_term,aa
+SPC_06_134_F001,Waterfront,TCT,seawall,Architectural Terminology,Level 1,arch_term,aa
+SPC_06_134_F001,Waterfront,TCT,single-storey dwellings,Architectural Terminology,Level 1,arch_term,aa
+SPC_06_134_F001,Waterfront,TCT,pitched/hipped roofs,Architectural Terminology,Level 1,arch_term,aa
+SPC_06_134_F001,Waterfront,TCT,hipped and pitched roofs,Architectural Terminology,Level 1,arch_term,aa
+SPC_06_134_F001,Waterfront,TCT,façades,Architectural Terminology,Level 1,arch_term,//
+SPC_06_134_F001,Waterfront,TCT,multi-storey structures,Architectural Terminology,Level 1,arch_term,aa
+SPC_06_137_F001,Waterfront,TCT,canoe,Transport Mode,Level 1,fact_claim,//
+SPC_06_137_F001,Waterfront,TCT,rowboat,Transport Mode,Level 1,fact_claim,//
+SPC_06_137_F001,Waterfront,TCT,colorized lithograph postcard,Other: Media Type,Level 1,fact_claim,//
+SPC_06_137_F001,Waterfront,TCT,hand-tinted photograph,Other: Media Type,Level 1,fact_claim,//
+SPC_06_137_F001,Waterfront,TCT,smelting works,Building Name,Level 2,fact_claim,//
+SPC_06_137_F001,Waterfront,TCT,tin-smelting,Other: Industrial Process,Level 2,fact_claim,aa
+SPC_06_137_F001,Waterfront,TCT,timber,Material/Construction,Level 2,fact_claim,//
+SPC_06_137_F001,Waterfront,TCT,brick or concrete,Material/Construction,Level 2,fact_claim,ug
+SPC_06_137_F001,Waterfront,TCT,pre-automobile,Date/Time Period,Level 2,fact_claim,wc: [date/time period]
+SPC_06_137_F001,Waterfront,TCT,small boat,Transport Mode,Level 2,fact_claim,ug
+SPC_06_137_F001,Waterfront,TCT,wooden,Material/Construction,Level 2,fact_claim,//
+SPC_06_137_F001,Waterfront,TCT,commercial postcard production,Other: Media Format,Level 2,fact_claim,aa
+SPC_06_137_F001,Waterfront,TCT,hand-applied pastel colors,Other: Photographic Technique,Level 2,fact_claim,ww1
+SPC_06_137_F001,Waterfront,TCT,"National Heritage Board, Singapore",Person/Organization Name,Level 3,fact_claim,wsc
+SPC_06_137_F001,Waterfront,TCT,kampong residents,Cultural/Social Claim,Level 3,fact_claim,//
+SPC_06_137_F001,Waterfront,TCT,indigenous housing,Architectural Terminology,Level 2,arch_term,aa
+SPC_06_137_F001,Waterfront,TCT,Vernacular Maritime Architecture,Architectural Terminology,Level 2,arch_term,aa
+SPC_06_137_F001,Waterfront,TCT,rowboat or canoe,Transport Mode,Level 1,fact_claim,//
+SPC_06_137_F001,Waterfront,TCT,tropical trees,Vegetation/Landscape,Level 1,fact_claim,ug
+SPC_06_137_F001,Waterfront,TCT,hand-tinted photograph or colorized lithograph postcard,Other: Media Type,Level 1,fact_claim,aa
+SPC_06_137_F001,Waterfront,TCT,tin-smelting,Other: Industrial Process,Level 2,fact_claim,aa
+SPC_06_137_F001,Waterfront,TCT,National Archives of Singapore,Person/Organization Name,Level 2,fact_claim,wsc
+SPC_06_137_F001,Waterfront,TCT,Keppel Harbour,Place/Location Name,Level 2,fact_claim,aa
+SPC_06_137_F001,Waterfront,TCT,Straits Trading Company’s smelting works,Building Name,Level 2,fact_claim,wc
+SPC_06_137_F001,Waterfront,TCT,commercial postcard,Other: Media Format,Level 2,fact_claim,//
+SPC_06_137_F001,Waterfront,TCT,early 20th-century,Date/Time Period,Level 2,fact_claim,aa
+SPC_06_137_F001,Waterfront,TCT,National Heritage Board,Person/Organization Name,Level 3,fact_claim,wsc
+SPC_06_137_F001,Waterfront,TCT,relocation of the island's kampong residents,Historical Event/Context,Level 3,fact_claim,aa
+SPC_06_137_F001,Waterfront,TCT,largest tin smelters in the world,Historical Event/Context,Level 3,fact_claim,hf
+SPC_06_137_F001,Waterfront,TCT,Straits Trading Company smelter,Building Name,Level 3,fact_claim,wc
+SPC_06_137_F001,Waterfront,TCT,early 20th-century,Date/Time Period,Level 3,fact_claim,aa
+SPC_06_137_F001,Waterfront,TCT,smelter,Architectural Terminology,Level 3,arch_term,//
+SPC_06_137_F001,Waterfront,TCT,timber piles,Architectural Terminology,Level 2,arch_term,aa
+SPC_06_137_F001,Waterfront,TCT,jetty,Architectural Terminology,Level 1,arch_term,ww1
+SPC_07_068_F001,Waterfront,TCT,physical postcard,Other: Document Type,Level 1,fact_claim,aa
+SPC_07_068_F001,Waterfront,TCT,sampan/canoe,Transport Mode,Level 1,fact_claim,//
+SPC_07_068_F001,Waterfront,TCT,photomechanical print,Other: Image Medium,Level 1,fact_claim,aa
+SPC_07_068_F001,Waterfront,TCT,"land reclamation, river clean-up campaigns, and the transition to high-rise public housing",Historical Event/Context,Level 2,fact_claim,aa
+SPC_07_068_F001,Waterfront,TCT,telecommunications infrastructure,Other: Infrastructure,Level 3,fact_claim,//
+SPC_07_068_F001,Waterfront,TCT,built over water,Material/Construction,Level 3,fact_claim,aa
+SPC_07_068_F001,Waterfront,TCT,wooden shingles,Material/Construction,Level 1,fact_claim,ug
+SPC_07_068_F001,Waterfront,TCT,attap/thatch,Material/Construction,Level 1,fact_claim,aa
+SPC_07_068_F001,Waterfront,TCT,wooden planks,Material/Construction,Level 1,fact_claim,aa
+SPC_07_068_F001,Waterfront,TCT,Wooden stilts,Material/Construction,Level 1,fact_claim,aa
+SPC_07_068_F001,Waterfront,TCT,physical postcard,Other: Media Type,Level 1,fact_claim,aa
+SPC_07_068_F001,Waterfront,TCT,"Singapore,..............................",Signage Transcription,Level 1,fact_claim,aa
+SPC_07_068_F001,Waterfront,TCT,Malay Village.,Signage Transcription,Level 1,fact_claim,aa
+SPC_07_068_F001,Waterfront,TCT,78091,Signage Transcription,Level 1,fact_claim,aa
+SPC_07_068_F001,Waterfront,TCT,sampan/canoe type,Transport Mode,Level 1,fact_claim,aa
+SPC_07_068_F001,Waterfront,TCT,coconut palms,Vegetation/Landscape,Level 1,fact_claim,ug
+SPC_07_068_F001,Waterfront,TCT,photomechanical print,Other: Media Type,Level 1,fact_claim,aa
+SPC_07_068_F001,Waterfront,TCT,hatching techniques,Other: Artistic Technique,Level 1,fact_claim,ww1
+SPC_07_068_F001,Waterfront,TCT,Tanjong Rhu,Place/Location Name,Level 2,fact_claim,aa
+SPC_07_068_F001,Waterfront,TCT,Kampong Gelam,Place/Location Name,Level 2,fact_claim,aa
+SPC_07_068_F001,Waterfront,TCT,Kallang,Place/Location Name,Level 2,fact_claim,aa
+SPC_07_068_F001,Waterfront,TCT,Malay Village,Signage Transcription,Level 2,fact_claim,aa
+SPC_07_068_F001,Waterfront,TCT,rumah panggung,Architectural Style,Level 2,fact_claim,aa
+SPC_07_068_F001,Waterfront,TCT,attap (woven palm fronds),Material/Construction,Level 2,fact_claim,//
+SPC_07_068_F001,Waterfront,TCT,sampan,Transport Mode,Level 2,fact_claim,aa
+SPC_07_068_F001,Waterfront,TCT,78091,Signage Transcription,Level 2,fact_claim,aa
+SPC_07_068_F001,Waterfront,TCT,"Singapore,..............................",Signage Transcription,Level 2,fact_claim,aa
+SPC_07_068_F001,Waterfront,TCT,National Library Board Singapore,Person/Organization Name,Level 2,fact_claim,wsc
+SPC_07_068_F001,Waterfront,TCT,transition to high-rise public housing,Historical Event/Context,Level 2,fact_claim,//
+SPC_07_068_F001,Waterfront,TCT,river clean-up campaigns,Historical Event/Context,Level 2,fact_claim,//
+SPC_07_068_F001,Waterfront,TCT,20th century,Date/Time Period,Level 2,fact_claim,aa
+SPC_07_068_F001,Waterfront,TCT,Malay Village,Signage Transcription,Level 3,fact_claim,aa
+SPC_07_068_F001,Waterfront,TCT,colonial telecommunications infrastructure,Historical Event/Context,Level 3,fact_claim,ww3
+SPC_07_068_F001,Waterfront,TCT,attap roofs,Material/Construction,Level 3,fact_claim,aa
+SPC_07_068_F001,Waterfront,TCT,rumah panggung,Other: Architectural Typology,Level 3,fact_claim,wc
+SPC_07_068_F001,Waterfront,TCT,vernacular spaces,Architectural Terminology,Level 3,arch_term,aa
+SPC_07_068_F001,Waterfront,TCT,attap roofs,Architectural Terminology,Level 3,arch_term,wc
+SPC_07_068_F001,Waterfront,TCT,rumah panggung,Architectural Terminology,Level 3,arch_term,wc
+SPC_07_068_F001,Waterfront,TCT,steeply pitched roofs,Architectural Terminology,Level 2,arch_term,aa
+SPC_07_068_F001,Waterfront,TCT,rumah panggung,Architectural Terminology,Level 2,arch_term,wc
+SPC_07_068_F001,Waterfront,TCT,crossarms,Architectural Terminology,Level 1,arch_term,ww3
+SPC_07_068_F001,Waterfront,TCT,utility pole,Architectural Terminology,Level 1,arch_term,ww3
+SPC_07_068_F001,Waterfront,TCT,jetty,Architectural Terminology,Level 1,arch_term,ww1
+SPC_07_068_F001,Waterfront,TCT,platform,Architectural Terminology,Level 1,arch_term,aa
+SPC_07_068_F001,Waterfront,TCT,window spaces,Architectural Terminology,Level 1,arch_term,aa
+SPC_07_068_F001,Waterfront,TCT,doorways,Architectural Terminology,Level 1,arch_term,aa
+SPC_07_068_F001,Waterfront,TCT,pitched roofs,Architectural Terminology,Level 1,arch_term,aa
+SPC_07_068_F001,Waterfront,TCT,Gabled,Architectural Terminology,Level 1,arch_term,aa
+SPC_07_068_F001,Waterfront,TCT,stilt-supported,Architectural Terminology,Level 1,arch_term,aa
+SPC_07_050_F001,Waterfront,TCT,mouth of the Singapore River,Place/Location Name,Level 2,fact_claim,aa
+SPC_07_050_F001,Waterfront,TCT,lighters,Transport Mode,Level 2,fact_claim,aa
+SPC_07_050_F001,Waterfront,TCT,Southeast Asian waters,Place/Location Name,Level 2,fact_claim,aa
+SPC_07_050_F001,Waterfront,TCT,standing up and pushing the oars forward in a crossed fashion,Cultural/Social Claim,Level 2,fact_claim,aa
+SPC_07_050_F001,Waterfront,TCT,printed postcard,Other: Media Format,Level 2,fact_claim,aa
+SPC_07_050_F001,Waterfront,TCT,prior to the widespread motorization of harbour craft,Historical Event/Context,Level 2,fact_claim,aa
+SPC_07_050_F001,Waterfront,TCT,Extensive land reclamation,Historical Event/Context,Level 2,fact_claim,aa
+SPC_07_050_F001,Waterfront,TCT,modern Singapore's financial district,Place/Location Name,Level 3,fact_claim,//
+SPC_07_050_F001,Waterfront,TCT,thresholds,Architectural Terminology,Level 3,arch_term,//
+SPC_07_050_F001,Waterfront,TCT,ground-floor arched colonnades,Architectural Terminology,Level 2,arch_term,ww1
+SPC_07_050_F001,Waterfront,TCT,colonnaded commercial buildings,Architectural Terminology,Level 2,arch_term,ww1
+SPC_07_050_F001,Waterfront,TCT,multi-storey,Architectural Terminology,Level 1,arch_term,aa
+SPC_07_050_F001,Waterfront,TCT,Native Boats.,Signage Transcription,Level 1,fact_claim,aa
+SPC_07_050_F001,Waterfront,TCT,SINGAPORE,Signage Transcription,Level 1,fact_claim,aa
+SPC_07_050_F001,Waterfront,TCT,wooden,Material/Construction,Level 1,fact_claim,aa
+SPC_07_050_F001,Waterfront,TCT,SINGAPORE,Signage Transcription,Level 2,fact_claim,aa
+SPC_07_050_F001,Waterfront,TCT,Singapore River,Place/Location Name,Level 2,fact_claim,//
+SPC_07_050_F001,Waterfront,TCT,Inner Harbour,Place/Location Name,Level 2,fact_claim,aa
+SPC_07_050_F001,Waterfront,TCT,Native Boats,Signage Transcription,Level 2,fact_claim,aa
+SPC_07_050_F001,Waterfront,TCT,wide-brimmed or conical hats,Cultural/Social Claim,Level 2,fact_claim,aa
+SPC_07_050_F001,Waterfront,TCT,late 19th or early 20th-century,Date/Time Period,Level 2,fact_claim,aa
+SPC_07_050_F001,Waterfront,TCT,"National Library Board, Singapore",Person/Organization Name,Level 2,fact_claim,//
+SPC_07_050_F001,Waterfront,TCT,Central Business District,Place/Location Name,Level 2,fact_claim,//
+SPC_07_050_F001,Waterfront,TCT,mid-20th century,Date/Time Period,Level 2,fact_claim,aa
+SPC_07_050_F001,Waterfront,TCT,"National Library Board, Singapore",Person/Organization Name,Level 3,fact_claim,//
+SPC_07_050_F001,Waterfront,TCT,Singapore's financial district,Place/Location Name,Level 3,fact_claim,//
+SPC_07_050_F001,Waterfront,TCT,lighter vessels,Transport Mode,Level 3,fact_claim,aa
+SPC_07_050_F001,Waterfront,TCT,sampan,Transport Mode,Level 3,fact_claim,aa
+SPC_07_050_F001,Waterfront,TCT,native boats,Transport Mode,Level 3,fact_claim,aa
+SPC_07_050_F001,Waterfront,TCT,European-style,Architectural Style,Level 3,fact_claim,aa
+SPC_07_050_F001,Waterfront,TCT,high-rise,Architectural Terminology,Level 3,arch_term,//
+SPC_07_050_F001,Waterfront,TCT,sheltered thresholds,Architectural Terminology,Level 3,arch_term,ww1
+SPC_07_050_F001,Waterfront,TCT,arched arcades,Architectural Terminology,Level 3,arch_term,aa
+SPC_07_050_F001,Waterfront,TCT,seawall,Architectural Terminology,Level 3,arch_term,aa
+SPC_07_050_F001,Waterfront,TCT,colonnaded,Architectural Terminology,Level 3,arch_term,wc: arcaded
+SPC_07_050_F001,Waterfront,TCT,skyscrapers,Architectural Terminology,Level 2,arch_term,//
+SPC_07_050_F001,Waterfront,TCT,low-rise,Architectural Terminology,Level 2,arch_term,aa
+SPC_07_050_F001,Waterfront,TCT,quays,Architectural Terminology,Level 2,arch_term,aa
+SPC_07_050_F001,Waterfront,TCT,trading houses,Architectural Terminology,Level 2,arch_term,aa
+SPC_07_050_F001,Waterfront,TCT,arched colonnades,Architectural Terminology,Level 2,arch_term,ww1
+SPC_07_050_F001,Waterfront,TCT,classical colonial commercial architecture,Architectural Terminology,Level 2,arch_term,aa
+SPC_07_050_F001,Waterfront,TCT,seawall,Architectural Terminology,Level 2,arch_term,aa
+SPC_07_050_F001,Waterfront,TCT,colonnaded,Architectural Terminology,Level 2,arch_term,//
+SPC_07_050_F001,Waterfront,TCT,quay edge,Architectural Terminology,Level 1,arch_term,aa
+SPC_07_050_F001,Waterfront,TCT,seawall,Architectural Terminology,Level 1,arch_term,wc: [infrastructure terminology]
+SPC_07_050_F001,Waterfront,TCT,arcade,Architectural Terminology,Level 1,arch_term,aa
+SPC_07_050_F001,Waterfront,TCT,arched colonnade,Architectural Terminology,Level 1,arch_term,ww1
+SPC_07_076_F001,Waterfront,TCT,wooden walkways/platforms,Material/Construction,Level 1,fact_claim,aa
+SPC_07_076_F001,Waterfront,TCT,timber plank walls,Material/Construction,Level 1,fact_claim,wc
+SPC_07_076_F001,Waterfront,TCT,thatched (attap) roofs,Material/Construction,Level 1,fact_claim,wc
+SPC_07_076_F001,Waterfront,TCT,masonry building,Material/Construction,Level 1,fact_claim,ug
+SPC_07_076_F001,Waterfront,TCT,woven roof canopies/awnings,Material/Construction,Level 1,fact_claim,ug
+SPC_07_076_F001,Waterfront,TCT,HARTWIG & CO. / * / SINGAPORE,Signage Transcription,Level 1,fact_claim,aa
+SPC_07_076_F001,Waterfront,TCT,Pfahlhütten der Eingeborenen,Signage Transcription,Level 1,fact_claim,aa
+SPC_07_076_F001,Waterfront,TCT,...(uncertain)ehel's Reisebuchhandlung,Signage Transcription,Level 1,fact_claim,ug
+SPC_07_076_F001,Waterfront,TCT,"ending in ""09""",Date/Time Period,Level 1,fact_claim,ug
+SPC_07_076_F001,Waterfront,TCT,turban or songkok,Cultural/Social Claim,Level 1,fact_claim,aa
+SPC_07_076_F001,Waterfront,TCT,steamships/sailing ships,Transport Mode,Level 1,fact_claim,aa
+SPC_07_076_F001,Waterfront,TCT,ocean-going vessels,Transport Mode,Level 1,fact_claim,aa
+SPC_07_076_F001,Waterfront,TCT,Hartwig & Co. / Singapore,Signage Transcription,Level 2,fact_claim,aa
+SPC_07_076_F001,Waterfront,TCT,Pfahlhütten der Eingeborenen,Signage Transcription,Level 2,fact_claim,aa
+SPC_07_076_F001,Waterfront,TCT,masonry,Material/Construction,Level 2,fact_claim,ug
+SPC_07_076_F001,Waterfront,TCT,multi-masted steam/sailing ships,Transport Mode,Level 2,fact_claim,aa
+SPC_07_076_F001,Waterfront,TCT,early 20th-century,Date/Time Period,Level 2,fact_claim,aa
+SPC_07_076_F001,Waterfront,TCT,"A History of Modern Singapore, 1819-2005",Other: Publication Title,Level 3,fact_claim,wsc
+SPC_07_076_F001,Waterfront,TCT,local merchant’s ink stamp,Other: Artifact Feature,Level 3,fact_claim,aa
+SPC_07_076_F001,Waterfront,TCT,Straits Settlements postage stamp,Other: Artifact Feature,Level 3,fact_claim,aa
+SPC_07_076_F001,Waterfront,TCT,German captions,Other: Artifact Feature,Level 3,fact_claim,aa
+SPC_07_076_F001,Waterfront,TCT,attap,Architectural Terminology,Level 2,arch_term,aa
+SPC_07_076_F001,Waterfront,TCT,canopies/awnings,Architectural Terminology,Level 1,arch_term,//
+SPC_07_076_F001,Waterfront,TCT,masonry building,Architectural Terminology,Level 1,arch_term,ug
+SPC_07_076_F001,Waterfront,TCT,godowns/warehouses,Architectural Terminology,Level 1,arch_term,ug
+SPC_07_076_F001,Waterfront,TCT,low-rise structures,Architectural Terminology,Level 1,arch_term,aa
+SPC_07_076_F001,Waterfront,TCT,timber plank walls,Architectural Terminology,Level 1,arch_term,aa
+SPC_07_076_F001,Waterfront,TCT,pitched roofs,Architectural Terminology,Level 1,arch_term,aa
+SPC_07_076_F001,Waterfront,TCT,timber plank,Material/Construction,Level 1,fact_claim,//
+SPC_07_076_F001,Waterfront,TCT,thatched (attap),Material/Construction,Level 1,fact_claim,//
+SPC_07_076_F001,Waterfront,TCT,wooden pylons,Material/Construction,Level 1,fact_claim,aa
+SPC_07_076_F001,Waterfront,TCT,masonry,Material/Construction,Level 1,fact_claim,//
+SPC_07_076_F001,Waterfront,TCT,HARTWIG & CO. / * / SINGAPORE,Signage Transcription,Level 1,fact_claim,aa
+SPC_07_076_F001,Waterfront,TCT,HARTWIG & CO.,Person/Organization Name,Level 1,fact_claim,//
+SPC_07_076_F001,Waterfront,TCT,printed postcard,Other: Object Type,Level 1,fact_claim,aa
+SPC_07_076_F001,Waterfront,TCT,Singapore,Signage Transcription,Level 1,fact_claim,aa
+SPC_07_076_F001,Waterfront,TCT,German,Other: Language,Level 1,fact_claim,aa
+SPC_07_076_F001,Waterfront,TCT,Pfahlhütten der Eingeborenen,Signage Transcription,Level 1,fact_claim,aa
+SPC_07_076_F001,Waterfront,TCT,...(uncertain)ehel's Reisebuchhandlung,Signage Transcription,Level 1,fact_claim,ug
+SPC_07_076_F001,Waterfront,TCT,1 c,Signage Transcription,Level 1,fact_claim,aa
+SPC_07_076_F001,Waterfront,TCT,POSTAGE,Signage Transcription,Level 1,fact_claim,aa
+SPC_07_076_F001,Waterfront,TCT,STRAITS SETTLEMENTS,Signage Transcription,Level 1,fact_claim,aa
+SPC_07_076_F001,Waterfront,TCT,9,Date/Time Period,Level 1,fact_claim,ug
+SPC_07_076_F001,Waterfront,TCT,baju,Cultural/Social Claim,Level 1,fact_claim,aa
+SPC_07_076_F001,Waterfront,TCT,sailing ships,Transport Mode,Level 1,fact_claim,//
+SPC_07_076_F001,Waterfront,TCT,steamships,Transport Mode,Level 1,fact_claim,//
+SPC_07_076_F001,Waterfront,TCT,Hartwig & Co. / Singapore,Signage Transcription,Level 2,fact_claim,aa
+SPC_07_076_F001,Waterfront,TCT,National Archives of Singapore,Person/Organization Name,Level 2,fact_claim,hf
+SPC_07_076_F001,Waterfront,TCT,20th-century reclamation,Historical Event/Context,Level 2,fact_claim,aa
+SPC_07_076_F001,Waterfront,TCT,Kampong Bugis/Kallang Basin,Place/Location Name,Level 2,fact_claim,aa
+SPC_07_076_F001,Waterfront,TCT,Keppel Harbour area,Place/Location Name,Level 2,fact_claim,aa
+SPC_07_076_F001,Waterfront,TCT,attap (nipa palm thatch),Material/Construction,Level 2,fact_claim,aa
+SPC_07_076_F001,Waterfront,TCT,timber stilts,Material/Construction,Level 2,fact_claim,aa
+SPC_07_076_F001,Waterfront,TCT,Southeast Asian coastal vernacular,Architectural Style,Level 2,fact_claim,aa
+SPC_07_076_F001,Waterfront,TCT,Pfahlhütten der Eingeborenen,Signage Transcription,Level 2,fact_claim,aa
+SPC_07_076_F001,Waterfront,TCT,lighterage,Historical Event/Context,Level 2,fact_claim,wc
+SPC_07_076_F001,Waterfront,TCT,steam/sailing ships,Transport Mode,Level 2,fact_claim,//
+SPC_07_076_F001,Waterfront,TCT,Reisebuchhandlung,Signage Transcription,Level 2,fact_claim,aa
+SPC_07_076_F001,Waterfront,TCT,1909,Date/Time Period,Level 2,fact_claim,ug
+SPC_07_076_F001,Waterfront,TCT,9,Signage Transcription,Level 2,fact_claim,ug
+SPC_07_076_F001,Waterfront,TCT,King Edward VII,Person/Organization Name,Level 2,fact_claim,ww3
+SPC_07_076_F001,Waterfront,TCT,Straits Settlements 1c,Signage Transcription,Level 2,fact_claim,aa
+SPC_07_076_F001,Waterfront,TCT,"A History of Modern Singapore, 1819-2005",Other: Publication Title,Level 3,fact_claim,wsc
+SPC_07_076_F001,Waterfront,TCT,"Turnbull, C.M.",Person/Organization Name,Level 3,fact_claim,wsc
+SPC_07_076_F001,Waterfront,TCT,public housing policies,Historical Event/Context,Level 3,fact_claim,aa
+SPC_07_076_F001,Waterfront,TCT,port expansion,Historical Event/Context,Level 3,fact_claim,aa
+SPC_07_076_F001,Waterfront,TCT,Straits Settlements,Place/Location Name,Level 3,fact_claim,//
+SPC_07_076_F001,Waterfront,TCT,German captions,Other: Artifact Feature,Level 3,fact_claim,aa
+SPC_07_076_F001,Waterfront,TCT,masonry,Material/Construction,Level 3,fact_claim,ug
+SPC_07_076_F001,Waterfront,TCT,steamships,Transport Mode,Level 3,fact_claim,aa
+SPC_07_076_F001,Waterfront,TCT,timber,Material/Construction,Level 3,fact_claim,aa
+SPC_07_076_F001,Waterfront,TCT,attap,Material/Construction,Level 3,fact_claim,aa
+SPC_07_076_F001,Waterfront,TCT,early 20th-century,Date/Time Period,Level 3,fact_claim,aa
+SPC_07_076_F001,Waterfront,TCT,stilt-house typology,Architectural Terminology,Level 3,arch_term,aa
+SPC_07_076_F001,Waterfront,TCT,masonry building,Architectural Terminology,Level 3,arch_term,ug
+SPC_07_076_F001,Waterfront,TCT,vernacular,Architectural Terminology,Level 3,arch_term,aa
+SPC_07_076_F001,Waterfront,TCT,kampong,Architectural Terminology,Level 3,arch_term,aa
+SPC_07_076_F001,Waterfront,TCT,masonry building,Architectural Terminology,Level 2,arch_term,ug
+SPC_07_076_F001,Waterfront,TCT,roofing,Architectural Terminology,Level 2,arch_term,aa
+SPC_07_076_F001,Waterfront,TCT,Stilt huts,Architectural Terminology,Level 2,arch_term,aa
+SPC_07_076_F001,Waterfront,TCT,colonial-style building,Architectural Terminology,Level 2,arch_term,ug
+SPC_07_076_F001,Waterfront,TCT,water village,Architectural Terminology,Level 2,arch_term,aa
+SPC_07_076_F001,Waterfront,TCT,awnings,Architectural Terminology,Level 1,arch_term,//
+SPC_07_076_F001,Waterfront,TCT,canopies,Architectural Terminology,Level 1,arch_term,//
+SPC_07_076_F001,Waterfront,TCT,masonry,Architectural Terminology,Level 1,arch_term,//
+SPC_07_076_F001,Waterfront,TCT,low-rise,Architectural Terminology,Level 1,arch_term,//
+SPC_07_076_F001,Waterfront,TCT,timber plank,Architectural Terminology,Level 1,arch_term,//
+SPC_07_076_F001,Waterfront,TCT,attap,Architectural Terminology,Level 1,arch_term,//
+SPC_07_076_F001,Waterfront,TCT,thatched,Architectural Terminology,Level 1,arch_term,//
+SPC_07_076_F001,Waterfront,TCT,pylons,Architectural Terminology,Level 1,arch_term,//
+SPC_07_124_F001,Waterfront,TCT,Wooden plank walls,Material/Construction,Level 1,fact_claim,aa
+SPC_07_124_F001,Waterfront,TCT,"Singapore liegt an der Südküste der Insel gleichen Namens, die nur 80 englische Meilen vom Aequator entfernt ist. Es ist der Mittelpunkt des Schiffsverkehrs zwischen West- und Ostasien, und die Flaggen aller Handelsvölker wehen in seinem Hafen. Wenige Plätze sind für den Reisenden von mehr Interesse als die Stadt Singapore, wo man Menschentypen der verschiedensten orientalischen Rassen, verschiedener Religionen und Sitten beobachten kann. Man sieht hier Chinesen, Japaner, Malaien, Javaner, Hindus, Araber, Klinges, Singhalesen usw. in buntestem Gemisch nebeneinander, Menschen in den verschiedenartigsten Farben. Die Stadt hat eine ansehnliche Zahl stattlicher Gebäude aufzuweisen, und ihre Umgebung ist sehr hübsch.",Signage Transcription,Level 1,fact_claim,aa
+SPC_07_124_F001,Waterfront,TCT,sarong,Cultural/Social Claim,Level 1,fact_claim,ug
+SPC_07_124_F001,Waterfront,TCT,timber and thatch (attap),Material/Construction,Level 2,fact_claim,aa
+SPC_07_124_F001,Waterfront,TCT,Southeast Asian coastal vernacular architecture,Architectural Style,Level 2,fact_claim,aa
+SPC_07_124_F001,Waterfront,TCT,European colonial leisure wear,Cultural/Social Claim,Level 2,fact_claim,ug
+SPC_07_124_F001,Waterfront,TCT,HAPAG,Person/Organization Name,Level 2,fact_claim,//
+SPC_07_124_F001,Waterfront,TCT,timber stilts,Material/Construction,Level 1,fact_claim,aa
+SPC_07_124_F001,Waterfront,TCT,corrugated materials,Material/Construction,Level 1,fact_claim,ww2
+SPC_07_124_F001,Waterfront,TCT,thatch (attap),Material/Construction,Level 1,fact_claim,aa
+SPC_07_124_F001,Waterfront,TCT,Wooden plank,Material/Construction,Level 1,fact_claim,//
+SPC_07_124_F001,Waterfront,TCT,sailing vessels,Transport Mode,Level 1,fact_claim,aa
+SPC_07_124_F001,Waterfront,TCT,Hamburg-Amerika Linie,Person/Organization Name,Level 1,fact_claim,//
+SPC_07_124_F001,Waterfront,TCT,Weltreisen der Hamburg-Amerika Linie.,Signage Transcription,Level 1,fact_claim,aa
+SPC_07_124_F001,Waterfront,TCT,Singapore — Hafenbild.,Signage Transcription,Level 1,fact_claim,aa
+SPC_07_124_F001,Waterfront,TCT,"Singapore liegt an der Südküste der Insel gleichen Namens, die nur 80 englische Meilen vom Aequator entfernt ist. Es ist der Mittelpunkt des Schiffsverkehrs zwischen West- und Ostasien, und die Flaggen aller Handelsvölker wehen in seinem Hafen. Wenige Plätze sind für den Reisenden von mehr Interesse als die Stadt Singapore, wo man Menschentypen der verschiedensten orientalischen Rassen, verschiedener Religionen und Sitten beobachten kann. Man sieht hier Chinesen, Japaner, Malaien, Javaner, Hindus, Araber, Klinges, Singhalesen usw. in buntestem Gemisch nebeneinander, Menschen in den verschiedenartigsten Farben. Die Stadt hat eine ansehnliche Zahl stattlicher Gebäude aufzuweisen, und ihre Umgebung ist sehr hübsch.",Signage Transcription,Level 1,fact_claim,aa
+SPC_07_124_F001,Waterfront,TCT,Western/European female attire,Cultural/Social Claim,Level 1,fact_claim,ug
+SPC_07_124_F001,Waterfront,TCT,deep-water ships,Transport Mode,Level 1,fact_claim,aa
+SPC_07_124_F001,Waterfront,TCT,Hafenbild,Signage Transcription,Level 2,fact_claim,aa
+SPC_07_124_F001,Waterfront,TCT,thatch (attap),Material/Construction,Level 2,fact_claim,//
+SPC_07_124_F001,Waterfront,TCT,ocean-going trade vessels,Transport Mode,Level 2,fact_claim,aa
+SPC_07_124_F001,Waterfront,TCT,Hamburg America Line,Person/Organization Name,Level 2,fact_claim,//
+SPC_07_124_F001,Waterfront,TCT,Weltreisen der Hamburg-Amerika Linie,Signage Transcription,Level 2,fact_claim,aa
+SPC_07_124_F001,Waterfront,TCT,Menschentypen der verschiedensten orientalischen Rassen,Signage Transcription,Level 2,fact_claim,aa
+SPC_07_124_F001,Waterfront,TCT,National Archives of Singapore,Person/Organization Name,Level 2,fact_claim,wsc
+SPC_07_124_F001,Waterfront,TCT,20th century,Date/Time Period,Level 2,fact_claim,aa
+SPC_07_124_F001,Waterfront,TCT,Keppel Harbour,Place/Location Name,Level 2,fact_claim,aa
+SPC_07_124_F001,Waterfront,TCT,Kallang Basin,Place/Location Name,Level 2,fact_claim,aa
+SPC_07_124_F001,Waterfront,TCT,late 19th and early 20th centuries,Date/Time Period,Level 2,fact_claim,aa
+SPC_07_124_F001,Waterfront,TCT,Hamburg America Line (HAPAG),Person/Organization Name,Level 2,fact_claim,aa
+SPC_07_124_F001,Waterfront,TCT,Singapore’s central coastline,Place/Location Name,Level 3,fact_claim,aa
+SPC_07_124_F001,Waterfront,TCT,oriental races,Cultural/Social Claim,Level 3,fact_claim,aa
+SPC_07_124_F001,Waterfront,TCT,Hamburg-Amerika Linie,Person/Organization Name,Level 3,fact_claim,aa
+SPC_07_124_F001,Waterfront,TCT,early 20th-century,Date/Time Period,Level 3,fact_claim,aa
+SPC_07_124_F001,Waterfront,TCT,water-settlements,Architectural Terminology,Level 3,arch_term,aa
+SPC_07_124_F001,Waterfront,TCT,urban typologies,Architectural Terminology,Level 3,arch_term,//
+SPC_07_124_F001,Waterfront,TCT,stilt houses,Architectural Terminology,Level 3,arch_term,aa
+SPC_07_124_F001,Waterfront,TCT,vernacular architecture,Architectural Terminology,Level 2,arch_term,//
+SPC_07_124_F001,Waterfront,TCT,attap,Architectural Terminology,Level 2,arch_term,//
+SPC_07_124_F001,Waterfront,TCT,coastal vernacular architecture,Architectural Terminology,Level 2,arch_term,//
+SPC_07_124_F001,Waterfront,TCT,stilt houses,Architectural Terminology,Level 2,arch_term,aa
+SPC_07_124_F001,Waterfront,TCT,vernacular stilt architecture,Architectural Terminology,Level 2,arch_term,aa
+SPC_07_124_F001,Waterfront,TCT,stilt houses,Architectural Terminology,Level 1,arch_term,aa
+SPC_07_124_F001,Waterfront,TCT,structural poles,Architectural Terminology,Level 1,arch_term,aa
+SPC_07_124_F001,Waterfront,TCT,walkways,Architectural Terminology,Level 1,arch_term,ug
+SPC_07_124_F001,Waterfront,TCT,verandahs,Architectural Terminology,Level 1,arch_term,aa
+SPC_07_124_F001,Waterfront,TCT,walls,Architectural Terminology,Level 1,arch_term,//
+SPC_07_124_F001,Waterfront,TCT,Pitched/gable roofs,Architectural Terminology,Level 1,arch_term,aa
+SPC_07_126_F001,Waterfront,TCT,lighterage,Other: Maritime Activity,Level 1,fact_claim,aa
+SPC_07_126_F001,Waterfront,TCT,phased out in the 1980s,Date/Time Period,Level 2,fact_claim,//
+SPC_07_126_F001,Waterfront,TCT,party walls,Architectural Terminology,Level 2,arch_term,//
+SPC_07_126_F001,Waterfront,TCT,frontages,Architectural Terminology,Level 2,arch_term,//
+SPC_07_126_F001,Waterfront,TCT,Ground floors,Architectural Terminology,Level 1,arch_term,//
+SPC_07_126_F001,Waterfront,TCT,overlapping tiles,Architectural Terminology,Level 1,arch_term,ug
+SPC_07_126_F001,Waterfront,TCT,WORLD CRUISE • HAMBURG-AMERICA LINIE • WELTREISE,Signage Transcription,Level 1,fact_claim,ww2
+SPC_07_126_F001,Waterfront,TCT,SINGAPORE,Signage Transcription,Level 1,fact_claim,aa
+SPC_07_126_F001,Waterfront,TCT,Printed in Germany,Signage Transcription,Level 1,fact_claim,aa
+SPC_07_126_F001,Waterfront,TCT,lighterage,Other: Maritime Activity,Level 1,fact_claim,wc: [transport mode]
+SPC_07_126_F001,Waterfront,TCT,SINGAPORE,Signage Transcription,Level 2,fact_claim,aa
+SPC_07_126_F001,Waterfront,TCT,Boat Quay,Place/Location Name,Level 2,fact_claim,ug
+SPC_07_126_F001,Waterfront,TCT,Southeast Asian shophouse,Architectural Style,Level 2,fact_claim,aa
+SPC_07_126_F001,Waterfront,TCT,lighterage craft,Transport Mode,Level 2,fact_claim,aa
+SPC_07_126_F001,Waterfront,TCT,Hamburg-America Line (HAPAG),Person/Organization Name,Level 2,fact_claim,aa
+SPC_07_126_F001,Waterfront,TCT,WORLD CRUISE • HAMBURG-AMERICA LINIE • WELTREISE,Signage Transcription,Level 2,fact_claim,ww2
+SPC_07_126_F001,Waterfront,TCT,working-class,Cultural/Social Claim,Level 2,fact_claim,//
+SPC_07_126_F001,Waterfront,TCT,"National Heritage Board, Singapore",Person/Organization Name,Level 2,fact_claim,hf
+SPC_07_126_F001,Waterfront,TCT,Clean River Campaign,Historical Event/Context,Level 2,fact_claim,//
+SPC_07_126_F001,Waterfront,TCT,1980s,Date/Time Period,Level 2,fact_claim,//
+SPC_07_126_F001,Waterfront,TCT,"National Heritage Board, Singapore",Person/Organization Name,Level 3,fact_claim,hf
+SPC_07_126_F001,Waterfront,TCT,relocated all shipping operations to modern container ports,Historical Event/Context,Level 3,fact_claim,//
+SPC_07_126_F001,Waterfront,TCT,1980s,Date/Time Period,Level 3,fact_claim,//
+SPC_07_126_F001,Waterfront,TCT,wooden lighterage craft,Transport Mode,Level 3,fact_claim,aa
+SPC_07_126_F001,Waterfront,TCT,early-20th-century,Date/Time Period,Level 3,fact_claim,aa
+SPC_07_126_F001,Waterfront,TCT,Hamburg-America Line,Person/Organization Name,Level 3,fact_claim,aa
+SPC_07_126_F001,Waterfront,TCT,facades,Architectural Terminology,Level 3,arch_term,aa
+SPC_07_126_F001,Waterfront,TCT,quays,Architectural Terminology,Level 3,arch_term,aa
+SPC_07_126_F001,Waterfront,TCT,louvered windows,Architectural Terminology,Level 3,arch_term,hf
+SPC_07_126_F001,Waterfront,TCT,warehouse,Architectural Terminology,Level 3,arch_term,//
+SPC_07_126_F001,Waterfront,TCT,godown,Architectural Terminology,Level 3,arch_term,aa
+SPC_07_126_F001,Waterfront,TCT,pitched-roof,Architectural Terminology,Level 3,arch_term,aa
+SPC_07_126_F001,Waterfront,TCT,two- and three-storey,Architectural Terminology,Level 3,arch_term,aa
+SPC_07_126_F001,Waterfront,TCT,quay,Architectural Terminology,Level 2,arch_term,aa
+SPC_07_126_F001,Waterfront,TCT,passive ventilation,Architectural Terminology,Level 2,arch_term,hf
+SPC_07_126_F001,Waterfront,TCT,louvered upper-floor windows,Architectural Terminology,Level 2,arch_term,hf
+SPC_07_126_F001,Waterfront,TCT,shared party walls,Architectural Terminology,Level 2,arch_term,hf
+SPC_07_126_F001,Waterfront,TCT,narrow frontages,Architectural Terminology,Level 2,arch_term,hf
+SPC_07_126_F001,Waterfront,TCT,louvered,Architectural Terminology,Level 2,arch_term,ug
+SPC_07_126_F001,Waterfront,TCT,pitched-roof,Architectural Terminology,Level 2,arch_term,aa
+SPC_07_126_F001,Waterfront,TCT,awning,Architectural Terminology,Level 1,arch_term,aa
+SPC_07_126_F001,Waterfront,TCT,retaining wall,Architectural Terminology,Level 1,arch_term,aa
+SPC_07_126_F001,Waterfront,TCT,quay,Architectural Terminology,Level 1,arch_term,aa
+SPC_07_126_F001,Waterfront,TCT,louvered shutters,Architectural Terminology,Level 1,arch_term,ug
+SPC_07_126_F001,Waterfront,TCT,arched windows,Architectural Terminology,Level 1,arch_term,ww
+SPC_07_126_F001,Waterfront,TCT,Facades,Architectural Terminology,Level 1,arch_term,aa
+SPC_07_126_F001,Waterfront,TCT,tiles,Architectural Terminology,Level 1,arch_term,//
+SPC_07_126_F001,Waterfront,TCT,storey,Architectural Terminology,Level 1,arch_term,aa
+SPC_07_163_F001,Waterfront,TCT,masonry or metal chimney stack,Material/Construction,Level 1,fact_claim,ug
+SPC_07_163_F001,Waterfront,TCT,timber piers,Material/Construction,Level 1,fact_claim,ug
+SPC_07_163_F001,Waterfront,TCT,masonry or concrete basin,Material/Construction,Level 1,fact_claim,ug
+SPC_07_163_F001,Waterfront,TCT,flat-bottomed barge or pontoon,Transport Mode,Level 1,fact_claim,ww
+SPC_07_163_F001,Waterfront,TCT,sheer legs crane,Other: Maritime Infrastructure,Level 2,fact_claim,aa
+SPC_07_163_F001,Waterfront,TCT,colonial government took control of the port's private docks,Historical Event/Context,Level 3,fact_claim,ww1
+SPC_07_163_F001,Waterfront,TCT,French correspondence,Other: Artifact Feature,Level 3,fact_claim,aa
+SPC_07_163_F001,Waterfront,TCT,floating sheer legs crane,Other: Industrial Equipment,Level 3,fact_claim,ug
+SPC_07_163_F001,Waterfront,TCT,two-storey administrative building,Architectural Terminology,Level 3,arch_term,ug
+SPC_07_163_F001,Waterfront,TCT,open-framed timber sheds,Architectural Terminology,Level 3,arch_term,aa
+SPC_07_163_F001,Waterfront,TCT,stepped masonry slipway,Architectural Terminology,Level 3,arch_term,ug
+SPC_07_163_F001,Waterfront,TCT,boat-building shed,Architectural Terminology,Level 2,arch_term,ww1
+SPC_07_163_F001,Waterfront,TCT,basin,Architectural Terminology,Level 1,arch_term,aa
+SPC_07_163_F001,Waterfront,TCT,metal,Material/Construction,Level 1,fact_claim,//
+SPC_07_163_F001,Waterfront,TCT,flat-bottomed barge,Transport Mode,Level 1,fact_claim,ww
+SPC_07_163_F001,Waterfront,TCT,Singapore.,Signage Transcription,Level 1,fact_claim,aa
+SPC_07_163_F001,Waterfront,TCT,Nous embrassons fort la grande Lucienne,Signage Transcription,Level 1,fact_claim,ug
+SPC_07_163_F001,Waterfront,TCT,Sylvain,Signage Transcription,Level 1,fact_claim,ug
+SPC_07_163_F001,Waterfront,TCT,22-4-07,Date/Time Period,Level 1,fact_claim,aa
+SPC_07_163_F001,Waterfront,TCT,work barge,Transport Mode,Level 1,fact_claim,ww
+SPC_07_163_F001,Waterfront,TCT,earthen embankments,Vegetation/Landscape,Level 1,fact_claim,ug
+SPC_07_163_F001,Waterfront,TCT,mudflats,Vegetation/Landscape,Level 1,fact_claim,ug
+SPC_07_163_F001,Waterfront,TCT,dense vegetation,Vegetation/Landscape,Level 1,fact_claim,aa
+SPC_07_163_F001,Waterfront,TCT,rolling hills,Vegetation/Landscape,Level 1,fact_claim,aa
+SPC_07_163_F001,Waterfront,TCT,sheer legs crane,Other: Maritime Infrastructure,Level 2,fact_claim,ug
+SPC_07_163_F001,Waterfront,TCT,forested hills,Vegetation/Landscape,Level 2,fact_claim,aa
+SPC_07_163_F001,Waterfront,TCT,New Harbour,Place/Location Name,Level 2,fact_claim,aa
+SPC_07_163_F001,Waterfront,TCT,Keppel Harbour,Place/Location Name,Level 2,fact_claim,aa
+SPC_07_163_F001,Waterfront,TCT,Industrial Vernacular,Architectural Style,Level 2,fact_claim,aa
+SPC_07_163_F001,Waterfront,TCT,barge,Transport Mode,Level 2,fact_claim,ww
+SPC_07_163_F001,Waterfront,TCT,1907,Date/Time Period,Level 2,fact_claim,aa
+SPC_07_163_F001,Waterfront,TCT,Singapore Infopedia,Person/Organization Name,Level 2,fact_claim,hf
+SPC_07_163_F001,Waterfront,TCT,Tanjong Pagar Dock Board,Person/Organization Name,Level 2,fact_claim,aa
+SPC_07_163_F001,Waterfront,TCT,expropriated the private docks,Historical Event/Context,Level 2,fact_claim,aa
+SPC_07_163_F001,Waterfront,TCT,1905,Date/Time Period,Level 2,fact_claim,aa
+SPC_07_163_F001,Waterfront,TCT,Tanjong Pagar Dock Company,Person/Organization Name,Level 2,fact_claim,aa
+SPC_07_163_F001,Waterfront,TCT,early 1900s,Date/Time Period,Level 2,fact_claim,aa
+SPC_07_163_F001,Waterfront,TCT,2016,Date/Time Period,Level 3,fact_claim,ww1
+SPC_07_163_F001,Waterfront,TCT,National Library Board Singapore,Person/Organization Name,Level 3,fact_claim,aa
+SPC_07_163_F001,Waterfront,TCT,colonial government took control of the port's private docks,Historical Event/Context,Level 3,fact_claim,ww2
+SPC_07_163_F001,Waterfront,TCT,French correspondence,Other: Artifact Feature,Level 3,fact_claim,aa
+SPC_07_163_F001,Waterfront,TCT,administrative building,Building Name,Level 3,fact_claim,ug
+SPC_07_163_F001,Waterfront,TCT,floating sheer legs crane,Other: Maritime Equipment,Level 3,fact_claim,ug
+SPC_07_163_F001,Waterfront,TCT,steam-powered winch house,Building Name,Level 3,fact_claim,ug
+SPC_07_163_F001,Waterfront,TCT,April 1907,Date/Time Period,Level 3,fact_claim,aa
+SPC_07_163_F001,Waterfront,TCT,workshops,Architectural Terminology,Level 3,arch_term,aa
+SPC_07_163_F001,Waterfront,TCT,sheds,Architectural Terminology,Level 3,arch_term,//
+SPC_07_163_F001,Waterfront,TCT,open-framed,Architectural Terminology,Level 3,arch_term,//
+SPC_07_163_F001,Waterfront,TCT,winch house,Architectural Terminology,Level 3,arch_term,//
+SPC_07_163_F001,Waterfront,TCT,boiler house,Architectural Terminology,Level 2,arch_term,aa
+SPC_07_163_F001,Waterfront,TCT,A-frame structure,Architectural Terminology,Level 2,arch_term,aa
+SPC_07_163_F001,Waterfront,TCT,hipped-roof,Architectural Terminology,Level 2,arch_term,aa
+SPC_07_163_F001,Waterfront,TCT,stepped masonry basin,Architectural Terminology,Level 2,arch_term,ug
+SPC_07_163_F001,Waterfront,TCT,godown,Architectural Terminology,Level 2,arch_term,aa
+SPC_07_163_F001,Waterfront,TCT,open-fronted shed,Architectural Terminology,Level 2,arch_term,aa
+SPC_07_163_F001,Waterfront,TCT,arched entrance,Architectural Terminology,Level 1,arch_term,ug
+SPC_07_163_F001,Waterfront,TCT,paneling,Architectural Terminology,Level 1,arch_term,ug
+SPC_07_163_F001,Waterfront,TCT,open framework,Architectural Terminology,Level 1,arch_term,aa
+SPC_07_163_F001,Waterfront,TCT,facade,Architectural Terminology,Level 1,arch_term,aa
+SPC_08_009_F001,Waterfront,TCT,built on stilts,Material/Construction,Level 1,fact_claim,aa
+SPC_08_009_F001,Waterfront,TCT,boats/barges,Transport Mode,Level 1,fact_claim,aa
+SPC_08_009_F001,Waterfront,TCT,kampong (village),Cultural/Social Claim,Level 2,fact_claim,//
+SPC_08_009_F001,Waterfront,TCT,National Library Board,Person/Organization Name,Level 2,fact_claim,//
+SPC_08_009_F001,Waterfront,TCT,container port facilities,Other: Infrastructure,Level 3,fact_claim,wsc
+SPC_08_009_F001,Waterfront,TCT,brick,Material/Construction,Level 3,fact_claim,//
+SPC_08_009_F001,Waterfront,TCT,tin,Other: Natural Resource,Level 3,fact_claim,aa
+SPC_08_009_F001,Waterfront,TCT,housing on stilts,Architectural Terminology,Level 2,arch_term,aa
+SPC_08_009_F001,Waterfront,TCT,berths,Architectural Terminology,Level 2,arch_term,aa
+SPC_08_009_F001,Waterfront,TCT,Smelting Works,Architectural Terminology,Level 1,arch_term,aa
+SPC_08_009_F001,Waterfront,TCT,Barracks,Architectural Terminology,Level 1,arch_term,aa
+SPC_08_009_F001,Waterfront,TCT,wharf/pier,Architectural Terminology,Level 1,arch_term,//
+SPC_08_009_F001,Waterfront,TCT,shed-like structures,Architectural Terminology,Level 1,arch_term,aa
+SPC_08_009_F001,Waterfront,TCT,low-rise,Architectural Terminology,Level 1,arch_term,aa
+SPC_08_009_F001,Waterfront,TCT,freighters/steamships,Transport Mode,Level 1,fact_claim,aa
+SPC_08_009_F001,Waterfront,TCT,Borneo Wharf.,Signage Transcription,Level 1,fact_claim,aa
+SPC_08_009_F001,Waterfront,TCT,Royal Engineers,Person/Organization Name,Level 1,fact_claim,aa
+SPC_08_009_F001,Waterfront,TCT,Royal Artillery,Person/Organization Name,Level 1,fact_claim,aa
+SPC_08_009_F001,Waterfront,TCT,Barracks of Royal Artillery and Royal Engineers.,Signage Transcription,Level 1,fact_claim,aa
+SPC_08_009_F001,Waterfront,TCT,Smelting Works of Straits Trading Company.,Signage Transcription,Level 1,fact_claim,aa
+SPC_08_009_F001,Waterfront,TCT,coastal boats/barges,Transport Mode,Level 1,fact_claim,//
+SPC_08_009_F001,Waterfront,TCT,ocean-going ships,Transport Mode,Level 1,fact_claim,//
+SPC_08_009_F001,Waterfront,TCT,Smelting Works of Straits Trading Company,Building Name,Level 2,fact_claim,aa
+SPC_08_009_F001,Waterfront,TCT,Barracks of Royal Artillery and Royal Engineers,Building Name,Level 2,fact_claim,ww1
+SPC_08_009_F001,Waterfront,TCT,Borneo Wharf,Place/Location Name,Level 2,fact_claim,aa
+SPC_08_009_F001,Waterfront,TCT,Sentosa,Place/Location Name,Level 2,fact_claim,aa
+SPC_08_009_F001,Waterfront,TCT,Blakang Mati,Place/Location Name,Level 2,fact_claim,aa
+SPC_08_009_F001,Waterfront,TCT,Telok Blangah Hill,Place/Location Name,Level 2,fact_claim,ww1
+SPC_08_009_F001,Waterfront,TCT,timber,Material/Construction,Level 2,fact_claim,aa
+SPC_08_009_F001,Waterfront,TCT,attap (thatch),Material/Construction,Level 2,fact_claim,//
+SPC_08_009_F001,Waterfront,TCT,Vernacular Architecture,Architectural Style,Level 2,fact_claim,//
+SPC_08_009_F001,Waterfront,TCT,industrial-revolution-era architecture,Architectural Style,Level 2,fact_claim,//
+SPC_08_009_F001,Waterfront,TCT,steamships,Transport Mode,Level 2,fact_claim,aa
+SPC_08_009_F001,Waterfront,TCT,"National Library Board, Singapore",Person/Organization Name,Level 2,fact_claim,aa
+SPC_08_009_F001,Waterfront,TCT,Malayan peninsula,Place/Location Name,Level 2,fact_claim,aa
+SPC_08_009_F001,Waterfront,TCT,"National Library Board, Singapore",Person/Organization Name,Level 3,fact_claim,aa
+SPC_08_009_F001,Waterfront,TCT,container port facilities,Other: Infrastructure,Level 3,fact_claim,aa
+SPC_08_009_F001,Waterfront,TCT,1990s,Date/Time Period,Level 3,fact_claim,ww3
+SPC_08_009_F001,Waterfront,TCT,over a century,Date/Time Period,Level 3,fact_claim,ww2
+SPC_08_009_F001,Waterfront,TCT,Pulau Brani smelter,Building Name,Level 3,fact_claim,aa
+SPC_08_009_F001,Waterfront,TCT,brick smokestacks,Material/Construction,Level 3,fact_claim,ug
+SPC_08_009_F001,Waterfront,TCT,attap roof,Material/Construction,Level 3,fact_claim,//
+SPC_08_009_F001,Waterfront,TCT,Barracks of Royal Artillery and Royal Engineers,Building Name,Level 3,fact_claim,wc: [building name / military unit]
+SPC_08_009_F001,Waterfront,TCT,ocean-going vessels,Transport Mode,Level 3,fact_claim,aa
+SPC_08_009_F001,Waterfront,TCT,Borneo Wharf,Place/Location Name,Level 3,fact_claim,aa
+SPC_08_009_F001,Waterfront,TCT,tin,Other: Natural Resource,Level 3,fact_claim,aa
+SPC_08_009_F001,Waterfront,TCT,Smelting Works of Straits Trading Company,Building Name,Level 3,fact_claim,aa
+SPC_08_009_F001,Waterfront,TCT,attap roof,Architectural Terminology,Level 3,arch_term,aa
+SPC_08_009_F001,Waterfront,TCT,barracks,Architectural Terminology,Level 3,arch_term,//
+SPC_08_009_F001,Waterfront,TCT,berths,Architectural Terminology,Level 3,arch_term,aa
+SPC_08_009_F001,Waterfront,TCT,stacks,Architectural Terminology,Level 3,arch_term,aa
+SPC_08_009_F001,Waterfront,TCT,kampong (village) housing,Architectural Terminology,Level 2,arch_term,aa
+SPC_08_009_F001,Waterfront,TCT,pier,Architectural Terminology,Level 2,arch_term,//
+SPC_08_009_F001,Waterfront,TCT,ore furnaces,Architectural Terminology,Level 2,arch_term,ug
+SPC_08_009_F001,Waterfront,TCT,processing sheds,Architectural Terminology,Level 2,arch_term,ww1
+SPC_08_009_F001,Waterfront,TCT,barracks,Architectural Terminology,Level 2,arch_term,//
+SPC_08_009_F001,Waterfront,TCT,stilted timber buildings,Architectural Terminology,Level 2,arch_term,aa
+SPC_08_009_F001,Waterfront,TCT,steeply pitched attap (thatch) roof,Architectural Terminology,Level 2,arch_term,aa
+SPC_08_009_F001,Waterfront,TCT,wharf/pier structure,Architectural Terminology,Level 1,arch_term,aa
+SPC_08_009_F001,Waterfront,TCT,pier/jetty,Architectural Terminology,Level 1,arch_term,aa
+SPC_08_009_F001,Waterfront,TCT,industrial complex,Architectural Terminology,Level 1,arch_term,aa
+SPC_08_009_F001,Waterfront,TCT,multi-storey,Architectural Terminology,Level 1,arch_term,aa
+SPC_08_009_F001,Waterfront,TCT,pitched roofs,Architectural Terminology,Level 1,arch_term,aa
+SPC_08_009_F001,Waterfront,TCT,low-rise structures,Architectural Terminology,Level 1,arch_term,aa
+SPC_08_009_F001,Waterfront,TCT,gabled-roof,Architectural Terminology,Level 1,arch_term,aa
+SPC_08_009_F001,Waterfront,TCT,steeply pitched roof,Architectural Terminology,Level 1,arch_term,aa
+SPC_08_044_F001,Waterfront,TCT,HDB,Person/Organization Name,Level 2,fact_claim,//
+SPC_08_044_F001,Waterfront,TCT,resettled into modern HDB public housing estates,Historical Event/Context,Level 2,fact_claim,aa
+SPC_08_044_F001,Waterfront,TCT,town planning,Architectural Terminology,Level 3,arch_term,aa
+SPC_08_044_F001,Waterfront,TCT,paved infrastructure,Architectural Terminology,Level 3,arch_term,aa
+SPC_08_044_F001,Waterfront,TCT,jetty,Architectural Terminology,Level 1,arch_term,ww1
+SPC_08_044_F001,Waterfront,TCT,corrugated,Material/Construction,Level 1,fact_claim,hf
+SPC_08_044_F001,Waterfront,TCT,thatch (attap),Material/Construction,Level 1,fact_claim,aa
+SPC_08_044_F001,Waterfront,TCT,sampan,Transport Mode,Level 1,fact_claim,hf
+SPC_08_044_F001,Waterfront,TCT,Latin script,Other: Script,Level 1,fact_claim,wc
+SPC_08_044_F001,Waterfront,TCT,English,Other: Language,Level 1,fact_claim,aa
+SPC_08_044_F001,Waterfront,TCT,"MALAY VILLAGE, SINGAPORE.",Signage Transcription,Level 1,fact_claim,aa
+SPC_08_044_F001,Waterfront,TCT,songkok,Cultural/Social Claim,Level 1,fact_claim,//
+SPC_08_044_F001,Waterfront,TCT,coconut palm,Vegetation/Landscape,Level 1,fact_claim,aa
+SPC_08_044_F001,Waterfront,TCT,"MALAY VILLAGE, SINGAPORE.",Signage Transcription,Level 2,fact_claim,//
+SPC_08_044_F001,Waterfront,TCT,attap thatch,Material/Construction,Level 2,fact_claim,aa
+SPC_08_044_F001,Waterfront,TCT,vernacular Kampong architecture,Architectural Style,Level 2,fact_claim,aa
+SPC_08_044_F001,Waterfront,TCT,maritime transport,Transport Mode,Level 2,fact_claim,aa
+SPC_08_044_F001,Waterfront,TCT,traditional songkok,Cultural/Social Claim,Level 2,fact_claim,hf
+SPC_08_044_F001,Waterfront,TCT,Malaya,Place/Location Name,Level 2,fact_claim,//
+SPC_08_044_F001,Waterfront,TCT,late 19th to early/mid-20th-century,Date/Time Period,Level 2,fact_claim,aa
+SPC_08_044_F001,Waterfront,TCT,Singapore Infopedia,Person/Organization Name,Level 2,fact_claim,wc: [source/reference]
+SPC_08_044_F001,Waterfront,TCT,HDB public housing estates,Building Name,Level 2,fact_claim,//
+SPC_08_044_F001,Waterfront,TCT,land reclaimed,Historical Event/Context,Level 2,fact_claim,aa
+SPC_08_044_F001,Waterfront,TCT,systematically cleared,Historical Event/Context,Level 2,fact_claim,aa
+SPC_08_044_F001,Waterfront,TCT,1960s onward,Date/Time Period,Level 2,fact_claim,aa
+SPC_08_044_F001,Waterfront,TCT,Kallang Basin,Place/Location Name,Level 2,fact_claim,ug
+SPC_08_044_F001,Waterfront,TCT,Singapore Infopedia,Person/Organization Name,Level 3,fact_claim,//
+SPC_08_044_F001,Waterfront,TCT,late 20th century,Date/Time Period,Level 3,fact_claim,aa
+SPC_08_044_F001,Waterfront,TCT,rapid modernization policies,Historical Event/Context,Level 3,fact_claim,aa
+SPC_08_044_F001,Waterfront,TCT,coconut palm,Vegetation/Landscape,Level 3,fact_claim,//
+SPC_08_044_F001,Waterfront,TCT,sampan,Transport Mode,Level 3,fact_claim,//
+SPC_08_044_F001,Waterfront,TCT,heavy masonry,Material/Construction,Level 3,fact_claim,//
+SPC_08_044_F001,Waterfront,TCT,wooden stilt foundations,Material/Construction,Level 3,fact_claim,aa
+SPC_08_044_F001,Waterfront,TCT,"MALAY VILLAGE, SINGAPORE.",Signage Transcription,Level 3,fact_claim,//
+SPC_08_044_F001,Waterfront,TCT,vernacular settlements,Architectural Terminology,Level 3,arch_term,aa
+SPC_08_044_F001,Waterfront,TCT,seawalls,Architectural Terminology,Level 2,arch_term,aa
+SPC_08_044_F001,Waterfront,TCT,plank walls,Architectural Terminology,Level 2,arch_term,aa
+SPC_08_044_F001,Waterfront,TCT,wooden stilts,Architectural Terminology,Level 2,arch_term,//
+SPC_08_044_F001,Waterfront,TCT,kampong,Architectural Terminology,Level 2,arch_term,aa
+SPC_08_044_F001,Waterfront,TCT,houses on stilts,Architectural Terminology,Level 2,arch_term,aa
+SPC_08_044_F001,Waterfront,TCT,foundational infrastructure,Architectural Terminology,Level 1,arch_term,aa
+SPC_08_044_F001,Waterfront,TCT,stairs,Architectural Terminology,Level 1,arch_term,aa
+SPC_08_044_F001,Waterfront,TCT,ladders,Architectural Terminology,Level 1,arch_term,//
+SPC_08_044_F001,Waterfront,TCT,shutters,Architectural Terminology,Level 1,arch_term,ug
+SPC_08_044_F001,Waterfront,TCT,window and door openings,Architectural Terminology,Level 1,arch_term,aa
+SPC_08_044_F001,Waterfront,TCT,Walls,Architectural Terminology,Level 1,arch_term,//
+SPC_08_044_F001,Waterfront,TCT,pilings,Architectural Terminology,Level 1,arch_term,aa
+SPC_08_067_F001,Waterfront,TCT,Pulo Brani,Place/Location Name,Level 1,fact_claim,//
+SPC_08_067_F001,Waterfront,TCT,indigenous vernacular architecture,Architectural Style,Level 2,fact_claim,aa
+SPC_08_067_F001,Waterfront,TCT,masonry or brick,Material/Construction,Level 2,fact_claim,aa
+SPC_08_067_F001,Waterfront,TCT,Singapore Infopedia,Other: Publication,Level 2,fact_claim,wsc
+SPC_08_067_F001,Waterfront,TCT,Singapore's southern islands,Place/Location Name,Level 3,fact_claim,aa
+SPC_08_067_F001,Waterfront,TCT,indigenous vernacular architecture,Architectural Style,Level 3,fact_claim,//
+SPC_08_067_F001,Waterfront,TCT,coastal dwellings,Architectural Terminology,Level 3,arch_term,//
+SPC_08_067_F001,Waterfront,TCT,wooden stilts,Material/Construction,Level 1,fact_claim,aa
+SPC_08_067_F001,Waterfront,TCT,wooden planks,Material/Construction,Level 1,fact_claim,aa
+SPC_08_067_F001,Waterfront,TCT,corrugated metal,Material/Construction,Level 1,fact_claim,//
+SPC_08_067_F001,Waterfront,TCT,thatched/attap,Material/Construction,Level 1,fact_claim,aa
+SPC_08_067_F001,Waterfront,TCT,wooden pilings,Material/Construction,Level 1,fact_claim,aa
+SPC_08_067_F001,Waterfront,TCT,sampans,Transport Mode,Level 1,fact_claim,aa
+SPC_08_067_F001,Waterfront,TCT,Singapore. Pulo Brani.,Signage Transcription,Level 1,fact_claim,//
+SPC_08_067_F001,Waterfront,TCT,southern coast of mainland Singapore,Place/Location Name,Level 2,fact_claim,ww1
+SPC_08_067_F001,Waterfront,TCT,Pulau Brani,Place/Location Name,Level 2,fact_claim,//
+SPC_08_067_F001,Waterfront,TCT,Pulo Brani,Signage Transcription,Level 2,fact_claim,//
+SPC_08_067_F001,Waterfront,TCT,Keppel Harbour,Place/Location Name,Level 2,fact_claim,aa
+SPC_08_067_F001,Waterfront,TCT,kampong ayer,Cultural/Social Claim,Level 2,fact_claim,ww2
+SPC_08_067_F001,Waterfront,TCT,sampans,Transport Mode,Level 2,fact_claim,//
+SPC_08_067_F001,Waterfront,TCT,National Library Board,Person/Organization Name,Level 2,fact_claim,aa
+SPC_08_067_F001,Waterfront,TCT,Singapore Infopedia,Other: Publication,Level 2,fact_claim,//
+SPC_08_067_F001,Waterfront,TCT,Brani Container Terminal,Building Name,Level 2,fact_claim,aa
+SPC_08_067_F001,Waterfront,TCT,Brani Naval Base,Building Name,Level 2,fact_claim,aa
+SPC_08_067_F001,Waterfront,TCT,Later in the 20th century,Date/Time Period,Level 2,fact_claim,aa
+SPC_08_067_F001,Waterfront,TCT,Fort Connaught,Building Name,Level 2,fact_claim,hf3
+SPC_08_067_F001,Waterfront,TCT,British military,Person/Organization Name,Level 2,fact_claim,aa
+SPC_08_067_F001,Waterfront,TCT,tin smelting plant,Building Name,Level 2,fact_claim,wc
+SPC_08_067_F001,Waterfront,TCT,Straits Trading Company,Person/Organization Name,Level 2,fact_claim,//
+SPC_08_067_F001,Waterfront,TCT,late 19th and early 20th centuries,Date/Time Period,Level 2,fact_claim,aa
+SPC_08_067_F001,Waterfront,TCT,Singapore's southern islands,Place/Location Name,Level 3,fact_claim,//
+SPC_08_067_F001,Waterfront,TCT,National Library Board,Person/Organization Name,Level 3,fact_claim,//
+SPC_08_067_F001,Waterfront,TCT,container port,Other: Infrastructure,Level 3,fact_claim,aa
+SPC_08_067_F001,Waterfront,TCT,modern land reclamation,Historical Event/Context,Level 3,fact_claim,aa
+SPC_08_067_F001,Waterfront,TCT,tin smelting operations,Historical Event/Context,Level 3,fact_claim,aa
+SPC_08_067_F001,Waterfront,TCT,Straits Trading Company,Person/Organization Name,Level 3,fact_claim,aa
+SPC_08_067_F001,Waterfront,TCT,British military,Person/Organization Name,Level 3,fact_claim,//
+SPC_08_067_F001,Waterfront,TCT,small watercraft,Transport Mode,Level 3,fact_claim,//
+SPC_08_067_F001,Waterfront,TCT,wooden stilts,Material/Construction,Level 3,fact_claim,//
+SPC_08_067_F001,Waterfront,TCT,kampong ayer,Cultural/Social Claim,Level 3,fact_claim,//
+SPC_08_067_F001,Waterfront,TCT,Pulau Brani,Place/Location Name,Level 3,fact_claim,//
+SPC_08_067_F001,Waterfront,TCT,institutional structures,Architectural Terminology,Level 3,arch_term,aa
+SPC_08_067_F001,Waterfront,TCT,continuous verandahs,Architectural Terminology,Level 3,arch_term,aa
+SPC_08_067_F001,Waterfront,TCT,multi-storey buildings,Architectural Terminology,Level 3,arch_term,aa
+SPC_08_067_F001,Waterfront,TCT,vernacular architecture,Architectural Terminology,Level 3,arch_term,aa
+SPC_08_067_F001,Waterfront,TCT,continuous verandahs,Architectural Terminology,Level 2,arch_term,aa
+SPC_08_067_F001,Waterfront,TCT,brick,Architectural Terminology,Level 2,arch_term,ug
+SPC_08_067_F001,Waterfront,TCT,vernacular architecture,Architectural Terminology,Level 2,arch_term,aa
+SPC_08_067_F001,Waterfront,TCT,stilted,Architectural Terminology,Level 2,arch_term,aa
+SPC_08_067_F001,Waterfront,TCT,substructures,Architectural Terminology,Level 1,arch_term,wc: visual_description
+SPC_08_067_F001,Waterfront,TCT,pilings,Architectural Terminology,Level 1,arch_term,aa
+SPC_08_067_F001,Waterfront,TCT,columns/pillars,Architectural Terminology,Level 1,arch_term,aa
+SPC_08_067_F001,Waterfront,TCT,facade,Architectural Terminology,Level 1,arch_term,aa
+SPC_08_067_F001,Waterfront,TCT,arcades,Architectural Terminology,Level 1,arch_term,ww1
+SPC_08_067_F001,Waterfront,TCT,pitched roof,Architectural Terminology,Level 1,arch_term,aa
+SPC_08_067_F001,Waterfront,TCT,vernacular structures,Architectural Terminology,Level 1,arch_term,aa
+SPC_08_079_F001,Waterfront,TCT,Latin script/English language,Other: Language,Level 1,fact_claim,aa
+SPC_08_079_F001,Waterfront,TCT,shrubs,Vegetation/Landscape,Level 1,fact_claim,aa
+SPC_08_079_F001,Waterfront,TCT,trees,Vegetation/Landscape,Level 1,fact_claim,aa
+SPC_08_079_F001,Waterfront,TCT,hand-tinted photographic postcard,Other: Media Type,Level 2,fact_claim,wc
+SPC_08_079_F001,Waterfront,TCT,extensive land reclamation,Historical Event/Context,Level 3,fact_claim,aa
+SPC_08_079_F001,Waterfront,TCT,kampong air,Architectural Style,Level 3,fact_claim,aa
+SPC_08_079_F001,Waterfront,TCT,indigenous settlement,Cultural/Social Claim,Level 3,fact_claim,aa
+SPC_08_079_F001,Waterfront,TCT,kampong air,Architectural Terminology,Level 3,arch_term,wc: [architectural style]
+SPC_08_079_F001,Waterfront,TCT,wooden stilts/piles,Material/Construction,Level 1,fact_claim,//
+SPC_08_079_F001,Waterfront,TCT,corrugated materials,Material/Construction,Level 1,fact_claim,//
+SPC_08_079_F001,Waterfront,TCT,thatch (attap),Material/Construction,Level 1,fact_claim,aa
+SPC_08_079_F001,Waterfront,TCT,woven materials,Material/Construction,Level 1,fact_claim,//
+SPC_08_079_F001,Waterfront,TCT,timber planks,Material/Construction,Level 1,fact_claim,aa
+SPC_08_079_F001,Waterfront,TCT,sampans,Transport Mode,Level 1,fact_claim,aa
+SPC_08_079_F001,Waterfront,TCT,Singapore. Malay Village St. James,Signage Transcription,Level 1,fact_claim,aa
+SPC_08_079_F001,Waterfront,TCT,wooded headland,Vegetation/Landscape,Level 1,fact_claim,aa
+SPC_08_079_F001,Waterfront,TCT,palms,Vegetation/Landscape,Level 1,fact_claim,aa
+SPC_08_079_F001,Waterfront,TCT,tropical foliage,Vegetation/Landscape,Level 1,fact_claim,aa
+SPC_08_079_F001,Waterfront,TCT,"strait, estuary, or protected coastal area",Vegetation/Landscape,Level 1,fact_claim,aa
+SPC_08_079_F001,Waterfront,TCT,mountain ridge,Vegetation/Landscape,Level 1,fact_claim,aa
+SPC_08_079_F001,Waterfront,TCT,Rolling hills,Vegetation/Landscape,Level 1,fact_claim,aa
+SPC_08_079_F001,Waterfront,TCT,southern coast of early Singapore,Place/Location Name,Level 2,fact_claim,aa
+SPC_08_079_F001,Waterfront,TCT,Malay Village St. James,Signage Transcription,Level 2,fact_claim,//
+SPC_08_079_F001,Waterfront,TCT,National Archives of Singapore,Person/Organization Name,Level 2,fact_claim,aa
+SPC_08_079_F001,Waterfront,TCT,industrialization of the southern waterfront,Historical Event/Context,Level 2,fact_claim,aa
+SPC_08_079_F001,Waterfront,TCT,Keppel Harbour,Place/Location Name,Level 2,fact_claim,aa
+SPC_08_079_F001,Waterfront,TCT,Telok Blangah,Place/Location Name,Level 2,fact_claim,aa
+SPC_08_079_F001,Waterfront,TCT,St. James area,Place/Location Name,Level 2,fact_claim,aa
+SPC_08_079_F001,Waterfront,TCT,timber piles,Material/Construction,Level 2,fact_claim,aa
+SPC_08_079_F001,Waterfront,TCT,kampong air,Architectural Style,Level 2,fact_claim,//
+SPC_08_079_F001,Waterfront,TCT,Southeast Asian vernacular design,Architectural Style,Level 2,fact_claim,//
+SPC_08_079_F001,Waterfront,TCT,hand-tinted photographic postcard,Other: Media Type,Level 2,fact_claim,aa
+SPC_08_079_F001,Waterfront,TCT,Urban Redevelopment Authority,Person/Organization Name,Level 3,fact_claim,aa
+SPC_08_079_F001,Waterfront,TCT,completed 1927,Date/Time Period,Level 3,fact_claim,aa
+SPC_08_079_F001,Waterfront,TCT,St. James Power Station,Building Name,Level 3,fact_claim,aa
+SPC_08_079_F001,Waterfront,TCT,cleared for port expansion,Historical Event/Context,Level 3,fact_claim,aa
+SPC_08_079_F001,Waterfront,TCT,Keppel Harbour,Place/Location Name,Level 3,fact_claim,aa
+SPC_08_079_F001,Waterfront,TCT,timber stilts,Material/Construction,Level 3,fact_claim,aa
+SPC_08_079_F001,Waterfront,TCT,wooden dwellings,Material/Construction,Level 3,fact_claim,aa
+SPC_08_079_F001,Waterfront,TCT,kampong air,Other: Settlement Type,Level 3,fact_claim,//
+SPC_08_079_F001,Waterfront,TCT,Malay Village St. James,Signage Transcription,Level 3,fact_claim,aa
+SPC_08_079_F001,Waterfront,TCT,vernacular,Architectural Terminology,Level 3,arch_term,aa
+SPC_08_079_F001,Waterfront,TCT,wooden piles,Architectural Terminology,Level 3,arch_term,aa
+SPC_08_079_F001,Waterfront,TCT,timber stilts,Architectural Terminology,Level 3,arch_term,//
+SPC_08_079_F001,Waterfront,TCT,steep-roofed,Architectural Terminology,Level 3,arch_term,aa
+SPC_08_079_F001,Waterfront,TCT,architectural typology,Architectural Terminology,Level 3,arch_term,//
+SPC_08_079_F001,Waterfront,TCT,stilted homes,Architectural Terminology,Level 2,arch_term,aa
+SPC_08_079_F001,Waterfront,TCT,steeply pitched gable roofs,Architectural Terminology,Level 2,arch_term,aa
+SPC_08_079_F001,Waterfront,TCT,vernacular architectural adaptation,Architectural Terminology,Level 2,arch_term,aa
+SPC_08_079_F001,Waterfront,TCT,timber piles,Architectural Terminology,Level 2,arch_term,aa
+SPC_08_079_F001,Waterfront,TCT,kampong air,Architectural Terminology,Level 2,arch_term,//
+SPC_08_079_F001,Waterfront,TCT,gable ends,Architectural Terminology,Level 1,arch_term,aa
+SPC_08_079_F001,Waterfront,TCT,piles,Architectural Terminology,Level 1,arch_term,aa
+SPC_08_083_F001,Waterfront,TCT,Wooden pier/jetty,Material/Construction,Level 1,fact_claim,aa
+SPC_08_083_F001,Waterfront,TCT,wooden wharf/pier,Material/Construction,Level 1,fact_claim,aa
+SPC_08_083_F001,Waterfront,TCT,boats/lighters,Transport Mode,Level 1,fact_claim,aa
+SPC_08_083_F001,Waterfront,TCT,Singapore.,Signage Transcription,Level 1,fact_claim,aa
+SPC_08_083_F001,Waterfront,TCT,vegetated hills,Vegetation/Landscape,Level 1,fact_claim,aa
+SPC_08_083_F001,Waterfront,TCT,3-cent Straits Settlements stamp,Other: Postal Artifact,Level 2,fact_claim,ww
+SPC_08_083_F001,Waterfront,TCT,Singapore: A Pictorial History 1819-2000,Other: Publication,Level 2,fact_claim,aa
+SPC_08_083_F001,Waterfront,TCT,expropriated the company,Historical Event/Context,Level 2,fact_claim,aa
+SPC_08_083_F001,Waterfront,TCT,Singapore's southern coastline,Place/Location Name,Level 3,fact_claim,aa
+SPC_08_083_F001,Waterfront,TCT,Italian,Cultural/Social Claim,Level 3,fact_claim,aa
+SPC_08_083_F001,Waterfront,TCT,timber piers,Material/Construction,Level 3,fact_claim,aa
+SPC_08_083_F001,Waterfront,TCT,timber wharves,Material/Construction,Level 3,fact_claim,aa
+SPC_08_083_F001,Waterfront,TCT,berths,Architectural Terminology,Level 2,arch_term,aa
+SPC_08_083_F001,Waterfront,TCT,coaling facility,Architectural Terminology,Level 2,arch_term,ug
+SPC_08_083_F001,Waterfront,TCT,sawmill,Architectural Terminology,Level 2,arch_term,ug
+SPC_08_083_F001,Waterfront,TCT,multi-storey tower,Architectural Terminology,Level 1,arch_term,ww1
+SPC_08_083_F001,Waterfront,TCT,steamer,Transport Mode,Level 1,fact_claim,ug
+SPC_08_083_F001,Waterfront,TCT,tugboat,Transport Mode,Level 1,fact_claim,ug
+SPC_08_083_F001,Waterfront,TCT,Steam-powered vessel,Transport Mode,Level 1,fact_claim,aa
+SPC_08_083_F001,Waterfront,TCT,lighters,Transport Mode,Level 1,fact_claim,aa
+SPC_08_083_F001,Waterfront,TCT,Saluti da Giacomo,Signage Transcription,Level 1,fact_claim,aa
+SPC_08_083_F001,Waterfront,TCT,1904,Signage Transcription,Level 1,fact_claim,aa
+SPC_08_083_F001,Waterfront,TCT,APL 23,Signage Transcription,Level 1,fact_claim,aa
+SPC_08_083_F001,Waterfront,TCT,TANJONG PAGAR,Signage Transcription,Level 1,fact_claim,aa
+SPC_08_083_F001,Waterfront,TCT,POSTAGE,Signage Transcription,Level 1,fact_claim,aa
+SPC_08_083_F001,Waterfront,TCT,3 c,Signage Transcription,Level 1,fact_claim,ww
+SPC_08_083_F001,Waterfront,TCT,STRAITS SETTLEMENTS,Signage Transcription,Level 1,fact_claim,aa
+SPC_08_083_F001,Waterfront,TCT,TANJONG PAGAR,Signage Transcription,Level 2,fact_claim,aa
+SPC_08_083_F001,Waterfront,TCT,Keppel Harbour,Place/Location Name,Level 2,fact_claim,aa
+SPC_08_083_F001,Waterfront,TCT,Tanjong Pagar,Place/Location Name,Level 2,fact_claim,aa
+SPC_08_083_F001,Waterfront,TCT,southern ridges,Place/Location Name,Level 2,fact_claim,aa
+SPC_08_083_F001,Waterfront,TCT,godowns,Building Name,Level 2,fact_claim,wc
+SPC_08_083_F001,Waterfront,TCT,reinforced concrete,Material/Construction,Level 2,fact_claim,aa
+SPC_08_083_F001,Waterfront,TCT,timber,Material/Construction,Level 2,fact_claim,aa
+SPC_08_083_F001,Waterfront,TCT,lighters (barges),Transport Mode,Level 2,fact_claim,aa
+SPC_08_083_F001,Waterfront,TCT,steam vessel,Transport Mode,Level 2,fact_claim,aa
+SPC_08_083_F001,Waterfront,TCT,1904,Date/Time Period,Level 2,fact_claim,aa
+SPC_08_083_F001,Waterfront,TCT,King Edward VII,Person/Organization Name,Level 2,fact_claim,aa
+SPC_08_083_F001,Waterfront,TCT,3-cent Straits Settlements stamp,Other: Postal Artifact,Level 2,fact_claim,ww
+SPC_08_083_F001,Waterfront,TCT,Giacomo,Person/Organization Name,Level 2,fact_claim,//
+SPC_08_083_F001,Waterfront,TCT,Saluti da Giacomo,Signage Transcription,Level 2,fact_claim,aa
+SPC_08_083_F001,Waterfront,TCT,APL 23 1904,Date/Time Period,Level 2,fact_claim,aa
+SPC_08_083_F001,Waterfront,TCT,1999,Date/Time Period,Level 2,fact_claim,aa
+SPC_08_083_F001,Waterfront,TCT,Gretchen Liu,Person/Organization Name,Level 2,fact_claim,aa
+SPC_08_083_F001,Waterfront,TCT,Singapore: A Pictorial History 1819-2000,Other: Publication,Level 2,fact_claim,aa
+SPC_08_083_F001,Waterfront,TCT,1905,Date/Time Period,Level 2,fact_claim,aa
+SPC_08_083_F001,Waterfront,TCT,Tanjong Pagar Dock Board,Person/Organization Name,Level 2,fact_claim,aa
+SPC_08_083_F001,Waterfront,TCT,expropriated the company to form the Tanjong Pagar Dock Board,Historical Event/Context,Level 2,fact_claim,ww1
+SPC_08_083_F001,Waterfront,TCT,late 19th century,Date/Time Period,Level 2,fact_claim,aa
+SPC_08_083_F001,Waterfront,TCT,Tanjong Pagar Dock Company,Person/Organization Name,Level 2,fact_claim,aa
+SPC_08_083_F001,Waterfront,TCT,Singapore's southern coastline,Place/Location Name,Level 3,fact_claim,aa
+SPC_08_083_F001,Waterfront,TCT,1905,Date/Time Period,Level 3,fact_claim,aa
+SPC_08_083_F001,Waterfront,TCT,Tanjong Pagar docks,Building Name,Level 3,fact_claim,aa
+SPC_08_083_F001,Waterfront,TCT,take over the Tanjong Pagar docks in 1905,Historical Event/Context,Level 3,fact_claim,aa
+SPC_08_083_F001,Waterfront,TCT,colonial government,Person/Organization Name,Level 3,fact_claim,wc: [historical event/context]
+SPC_08_083_F001,Waterfront,TCT,Saluti da Giacomo,Signage Transcription,Level 3,fact_claim,aa
+SPC_08_083_F001,Waterfront,TCT,Straits Settlements,Place/Location Name,Level 3,fact_claim,aa
+SPC_08_083_F001,Waterfront,TCT,King Edward VII,Person/Organization Name,Level 3,fact_claim,aa
+SPC_08_083_F001,Waterfront,TCT,Tanjong Pagar,Place/Location Name,Level 3,fact_claim,aa
+SPC_08_083_F001,Waterfront,TCT,1904,Date/Time Period,Level 3,fact_claim,aa
+SPC_08_083_F001,Waterfront,TCT,late 19th and early 20th-century,Date/Time Period,Level 3,fact_claim,//
+SPC_08_083_F001,Waterfront,TCT,steam vessel,Transport Mode,Level 3,fact_claim,aa
+SPC_08_083_F001,Waterfront,TCT,timber,Material/Construction,Level 3,fact_claim,aa
+SPC_08_083_F001,Waterfront,TCT,docks,Architectural Terminology,Level 3,arch_term,aa
+SPC_08_083_F001,Waterfront,TCT,godowns,Architectural Terminology,Level 3,arch_term,aa
+SPC_08_083_F001,Waterfront,TCT,deep-water berths,Architectural Terminology,Level 2,arch_term,aa
+SPC_08_083_F001,Waterfront,TCT,ship-repair workshops,Architectural Terminology,Level 2,arch_term,aa
+SPC_08_083_F001,Waterfront,TCT,warehouses,Architectural Terminology,Level 2,arch_term,ww1
+SPC_08_083_F001,Waterfront,TCT,godowns,Architectural Terminology,Level 2,arch_term,aa
+SPC_08_083_F001,Waterfront,TCT,industrial sheds,Architectural Terminology,Level 2,arch_term,//
+SPC_08_083_F001,Waterfront,TCT,wooden wharves,Architectural Terminology,Level 2,arch_term,aa
+SPC_08_083_F001,Waterfront,TCT,wheelhouse,Architectural Terminology,Level 1,arch_term,aa
+SPC_08_083_F001,Waterfront,TCT,shed,Architectural Terminology,Level 1,arch_term,aa
+SPC_08_083_F001,Waterfront,TCT,wharf,Architectural Terminology,Level 1,arch_term,aa
+SPC_08_083_F001,Waterfront,TCT,jetty,Architectural Terminology,Level 1,arch_term,aa
+SPC_08_083_F001,Waterfront,TCT,pier,Architectural Terminology,Level 1,arch_term,aa
+SPC_08_083_F001,Waterfront,TCT,pyramidal roof,Architectural Terminology,Level 1,arch_term,aa
+SPC_08_105_F001,Waterfront,TCT,wooden sampans,Transport Mode,Level 2,fact_claim,aa
+SPC_08_105_F001,Waterfront,TCT,divided-back postcards,Historical Event/Context,Level 2,fact_claim,//
+SPC_08_105_F001,Waterfront,TCT,shipbuilding hub,Other: Industry,Level 3,fact_claim,aa
+SPC_08_105_F001,Waterfront,TCT,civic district,Place/Location Name,Level 3,fact_claim,//
+SPC_08_105_F001,Waterfront,TCT,iron,Material/Construction,Level 3,fact_claim,//
+SPC_08_105_F001,Waterfront,TCT,infrastructure,Architectural Terminology,Level 3,arch_term,//
+SPC_08_105_F001,Waterfront,TCT,structure,Architectural Terminology,Level 3,arch_term,//
+SPC_08_105_F001,Waterfront,TCT,kelong,Architectural Terminology,Level 2,arch_term,//
+SPC_08_105_F001,Waterfront,TCT,kampong,Architectural Terminology,Level 2,arch_term,//
+SPC_08_105_F001,Waterfront,TCT,wooden stilts,Material/Construction,Level 1,fact_claim,ug
+SPC_08_105_F001,Waterfront,TCT,corrugated sheeting,Material/Construction,Level 1,fact_claim,aa
+SPC_08_105_F001,Waterfront,TCT,thatch/attap,Material/Construction,Level 1,fact_claim,aa
+SPC_08_105_F001,Waterfront,TCT,wooden plank,Material/Construction,Level 1,fact_claim,aa
+SPC_08_105_F001,Waterfront,TCT,wooden walkway,Material/Construction,Level 1,fact_claim,ug
+SPC_08_105_F001,Waterfront,TCT,wooden poles,Material/Construction,Level 1,fact_claim,aa
+SPC_08_105_F001,Waterfront,TCT,"Tanjong Rhu, Singapore",Signage Transcription,Level 1,fact_claim,aa
+SPC_08_105_F001,Waterfront,TCT,97441,Signage Transcription,Level 1,fact_claim,ug
+SPC_08_105_F001,Waterfront,TCT,3c,Signage Transcription,Level 1,fact_claim,aa
+SPC_08_105_F001,Waterfront,TCT,STRAITS SETTLEMENTS,Signage Transcription,Level 1,fact_claim,aa
+SPC_08_105_F001,Waterfront,TCT,DE,Signage Transcription,Level 1,fact_claim,aa
+SPC_08_105_F001,Waterfront,TCT,SINGAPORE,Signage Transcription,Level 1,fact_claim,aa
+SPC_08_105_F001,Waterfront,TCT,rowing/sailing boats,Transport Mode,Level 1,fact_claim,ww1
+SPC_08_105_F001,Waterfront,TCT,Tanjong Rhu,Place/Location Name,Level 2,fact_claim,//
+SPC_08_105_F001,Waterfront,TCT,"Tanjong Rhu, Singapore",Signage Transcription,Level 2,fact_claim,aa
+SPC_08_105_F001,Waterfront,TCT,wooden,Material/Construction,Level 2,fact_claim,ug
+SPC_08_105_F001,Waterfront,TCT,kampong/kelong style,Architectural Style,Level 2,fact_claim,ww1
+SPC_08_105_F001,Waterfront,TCT,vernacular coastal Malay,Architectural Style,Level 2,fact_claim,ug
+SPC_08_105_F001,Waterfront,TCT,divided-back postcards,Other: Postal History,Level 2,fact_claim,//
+SPC_08_105_F001,Waterfront,TCT,early 1900s,Date/Time Period,Level 2,fact_claim,aa
+SPC_08_105_F001,Waterfront,TCT,early 20th century,Date/Time Period,Level 2,fact_claim,aa
+SPC_08_105_F001,Waterfront,TCT,Straits Settlements,Signage Transcription,Level 2,fact_claim,aa
+SPC_08_105_F001,Waterfront,TCT,British Empire,Historical Event/Context,Level 2,fact_claim,wc: [political entity/colonial administration]
+SPC_08_105_F001,Waterfront,TCT,1901–1910,Date/Time Period,Level 2,fact_claim,ww3
+SPC_08_105_F001,Waterfront,TCT,King Edward VII,Person/Organization Name,Level 2,fact_claim,ww3
+SPC_08_105_F001,Waterfront,TCT,"National Library Board, Singapore",Person/Organization Name,Level 2,fact_claim,ww1
+SPC_08_105_F001,Waterfront,TCT,late 20th century,Date/Time Period,Level 2,fact_claim,aa
+SPC_08_105_F001,Waterfront,TCT,land reclamation,Historical Event/Context,Level 2,fact_claim,wsc
+SPC_08_105_F001,Waterfront,TCT,indigenous coastal architecture,Architectural Style,Level 3,fact_claim,aa
+SPC_08_105_F001,Waterfront,TCT,"National Library Board, Singapore",Person/Organization Name,Level 3,fact_claim,ww1
+SPC_08_105_F001,Waterfront,TCT,high-rise residential zones,Other: Urban Development,Level 3,fact_claim,aa
+SPC_08_105_F001,Waterfront,TCT,shipbuilding hub,Other: Economic Activity,Level 3,fact_claim,aa
+SPC_08_105_F001,Waterfront,TCT,land reclamation,Historical Event/Context,Level 3,fact_claim,aa
+SPC_08_105_F001,Waterfront,TCT,early 1900s,Date/Time Period,Level 3,fact_claim,aa
+SPC_08_105_F001,Waterfront,TCT,King Edward VII,Person/Organization Name,Level 3,fact_claim,ww3
+SPC_08_105_F001,Waterfront,TCT,Straits Settlements,Place/Location Name,Level 3,fact_claim,wc
+SPC_08_105_F001,Waterfront,TCT,colonial civic district,Place/Location Name,Level 3,fact_claim,//
+SPC_08_105_F001,Waterfront,TCT,masonry and iron,Material/Construction,Level 3,fact_claim,//
+SPC_08_105_F001,Waterfront,TCT,fishing or small-scale maritime trades,Other: Economic Activity,Level 3,fact_claim,aa
+SPC_08_105_F001,Waterfront,TCT,wooden,Material/Construction,Level 3,fact_claim,aa
+SPC_08_105_F001,Waterfront,TCT,early 20th century,Date/Time Period,Level 3,fact_claim,aa
+SPC_08_105_F001,Waterfront,TCT,Tanjong Rhu,Place/Location Name,Level 3,fact_claim,aa
+SPC_08_105_F001,Waterfront,TCT,architecture,Architectural Terminology,Level 3,arch_term,//
+SPC_08_105_F001,Waterfront,TCT,high-rise,Architectural Terminology,Level 3,arch_term,//
+SPC_08_105_F001,Waterfront,TCT,stilted,Architectural Terminology,Level 3,arch_term,ww1
+SPC_08_105_F001,Waterfront,TCT,condominiums,Architectural Terminology,Level 2,arch_term,aa
+SPC_08_105_F001,Waterfront,TCT,dwelling,Architectural Terminology,Level 2,arch_term,aa
+SPC_08_105_F001,Waterfront,TCT,stilts,Architectural Terminology,Level 2,arch_term,ug
+SPC_08_105_F001,Waterfront,TCT,stilted,Architectural Terminology,Level 2,arch_term,ug
+SPC_08_105_F001,Waterfront,TCT,gangway,Architectural Terminology,Level 1,arch_term,aa
+SPC_08_105_F001,Waterfront,TCT,walkway,Architectural Terminology,Level 1,arch_term,aa
+SPC_08_105_F001,Waterfront,TCT,louvers,Architectural Terminology,Level 1,arch_term,ug
+SPC_08_105_F001,Waterfront,TCT,slats,Architectural Terminology,Level 1,arch_term,ug
+SPC_08_105_F001,Waterfront,TCT,Window openings,Architectural Terminology,Level 1,arch_term,ww1
+SPC_08_105_F001,Waterfront,TCT,exterior walls,Architectural Terminology,Level 1,arch_term,ww2
+SPC_08_105_F001,Waterfront,TCT,Pitched roof,Architectural Terminology,Level 1,arch_term,aa
+SPC_08_105_F001,Waterfront,TCT,stilts,Architectural Terminology,Level 1,arch_term,//
+SPC_08_049_F001,Waterfront,TCT,unpainted wooden structural framing,Material/Construction,Level 1,fact_claim,//
+SPC_08_049_F001,Waterfront,TCT,"Latin script, English",Other: Language/Script,Level 1,fact_claim,aa
+SPC_08_049_F001,Waterfront,TCT,color-tinting process,Other: Photographic Technique,Level 1,fact_claim,aa
+SPC_08_049_F001,Waterfront,TCT,water village style,Architectural Style,Level 2,fact_claim,aa
+SPC_08_049_F001,Waterfront,TCT,hand-tinted or lithographic postcard,Other: Media Format,Level 2,fact_claim,aa
+SPC_08_049_F001,Waterfront,TCT,Singapore: A Visual History,Other: Publication,Level 3,fact_claim,//
+SPC_08_049_F001,Waterfront,TCT,water villages were systematically cleared,Historical Event/Context,Level 3,fact_claim,aa
+SPC_08_049_F001,Waterfront,TCT,multiethnic overlap,Cultural/Social Claim,Level 3,fact_claim,ug
+SPC_08_049_F001,Waterfront,TCT,"Lim, 2001, Singapore: A Visual History",Other: Citation,Level 2,fact_claim,hf3
+SPC_08_049_F001,Waterfront,TCT,public housing (HDB) estates,Architectural Terminology,Level 2,arch_term,//
+SPC_08_049_F001,Waterfront,TCT,water village style,Architectural Terminology,Level 2,arch_term,//
+SPC_08_049_F001,Waterfront,TCT,slats,Architectural Terminology,Level 1,arch_term,//
+SPC_08_049_F001,Waterfront,TCT,stilts/piles,Architectural Terminology,Level 1,arch_term,//
+SPC_08_049_F001,Waterfront,TCT,timber stilts/piles,Material/Construction,Level 1,fact_claim,aa
+SPC_08_049_F001,Waterfront,TCT,thatch (attap),Material/Construction,Level 1,fact_claim,//
+SPC_08_049_F001,Waterfront,TCT,horizontal timber slats,Material/Construction,Level 1,fact_claim,ww1
+SPC_08_049_F001,Waterfront,TCT,wooden structural framing,Material/Construction,Level 1,fact_claim,//
+SPC_08_049_F001,Waterfront,TCT,woven mat or canvas,Material/Construction,Level 1,fact_claim,ug
+SPC_08_049_F001,Waterfront,TCT,"Singapore, Malay Dwellings.",Signage Transcription,Level 1,fact_claim,aa
+SPC_08_049_F001,Waterfront,TCT,tropical forest,Vegetation/Landscape,Level 1,fact_claim,aa
+SPC_08_049_F001,Waterfront,TCT,Broadleaf trees,Vegetation/Landscape,Level 1,fact_claim,aa
+SPC_08_049_F001,Waterfront,TCT,color-tinting process,Other: Photographic Technique,Level 1,fact_claim,//
+SPC_08_049_F001,Waterfront,TCT,"Singapore, Malay Dwellings",Signage Transcription,Level 2,fact_claim,//
+SPC_08_049_F001,Waterfront,TCT,densely forested hill,Vegetation/Landscape,Level 2,fact_claim,ug
+SPC_08_049_F001,Waterfront,TCT,Kampong Ayer,Architectural Style,Level 2,fact_claim,aa
+SPC_08_049_F001,Waterfront,TCT,traditional vernacular stilt architecture,Architectural Style,Level 2,fact_claim,aa
+SPC_08_049_F001,Waterfront,TCT,thatched roofs,Material/Construction,Level 2,fact_claim,aa
+SPC_08_049_F001,Waterfront,TCT,woven palm (attap) walls,Material/Construction,Level 2,fact_claim,ug
+SPC_08_049_F001,Waterfront,TCT,timber piles,Material/Construction,Level 2,fact_claim,aa
+SPC_08_049_F001,Waterfront,TCT,small wooden sampans,Transport Mode,Level 2,fact_claim,aa
+SPC_08_049_F001,Waterfront,TCT,hand-tinted or lithographic postcard,Other: Media Type,Level 2,fact_claim,aa
+SPC_08_049_F001,Waterfront,TCT,"Chinese, Vietnamese, or broader regional agricultural/maritime laborers",Cultural/Social Claim,Level 2,fact_claim,aa
+SPC_08_049_F001,Waterfront,TCT,early 20th-century (circa 1900s–1920s),Date/Time Period,Level 2,fact_claim,aa
+SPC_08_049_F001,Waterfront,TCT,resettlement into public housing (HDB) estates,Historical Event/Context,Level 2,fact_claim,aa
+SPC_08_049_F001,Waterfront,TCT,river clean-up campaigns,Historical Event/Context,Level 2,fact_claim,aa
+SPC_08_049_F001,Waterfront,TCT,state-led land reclamation,Historical Event/Context,Level 2,fact_claim,aa
+SPC_08_049_F001,Waterfront,TCT,Pasir Panjang,Place/Location Name,Level 2,fact_claim,aa
+SPC_08_049_F001,Waterfront,TCT,Kallang Basin,Place/Location Name,Level 2,fact_claim,aa
+SPC_08_049_F001,Waterfront,TCT,Singapore: A Visual History,Other: Publication,Level 3,fact_claim,//
+SPC_08_049_F001,Waterfront,TCT,2001,Date/Time Period,Level 3,fact_claim,//
+SPC_08_049_F001,Waterfront,TCT,Lim,Person/Organization Name,Level 3,fact_claim,//
+SPC_08_049_F001,Waterfront,TCT,post-independence era,Date/Time Period,Level 3,fact_claim,aa
+SPC_08_049_F001,Waterfront,TCT,modern public housing,Historical Event/Context,Level 3,fact_claim,aa
+SPC_08_049_F001,Waterfront,TCT,reclaimed land,Historical Event/Context,Level 3,fact_claim,//
+SPC_08_049_F001,Waterfront,TCT,systematically cleared,Historical Event/Context,Level 3,fact_claim,aa
+SPC_08_049_F001,Waterfront,TCT,Malay,Cultural/Social Claim,Level 3,fact_claim,//
+SPC_08_049_F001,Waterfront,TCT,woven,Material/Construction,Level 3,fact_claim,//
+SPC_08_049_F001,Waterfront,TCT,thatched,Material/Construction,Level 3,fact_claim,//
+SPC_08_049_F001,Waterfront,TCT,masonry,Material/Construction,Level 3,fact_claim,//
+SPC_08_049_F001,Waterfront,TCT,indigenous,Cultural/Social Claim,Level 3,fact_claim,//
+SPC_08_049_F001,Waterfront,TCT,"Singapore, Malay Dwellings",Signage Transcription,Level 3,fact_claim,//
+SPC_08_049_F001,Waterfront,TCT,"Lim, 2001, Singapore: A Visual History",Other: Citation,Level 2,fact_claim,//
+SPC_08_049_F001,Waterfront,TCT,water villages,Architectural Terminology,Level 3,arch_term,//
+SPC_08_049_F001,Waterfront,TCT,canopy,Architectural Terminology,Level 3,arch_term,aa
+SPC_08_049_F001,Waterfront,TCT,cross-ventilation,Architectural Terminology,Level 3,arch_term,aa
+SPC_08_049_F001,Waterfront,TCT,vernacular,Architectural Terminology,Level 3,arch_term,//
+SPC_08_049_F001,Waterfront,TCT,woven walls,Architectural Terminology,Level 3,arch_term,aa
+SPC_08_049_F001,Waterfront,TCT,thatched roofs,Architectural Terminology,Level 3,arch_term,//
+SPC_08_049_F001,Waterfront,TCT,timber structures,Architectural Terminology,Level 3,arch_term,aa
+SPC_08_049_F001,Waterfront,TCT,masonry architecture,Architectural Terminology,Level 3,arch_term,aa
+SPC_08_049_F001,Waterfront,TCT,thatched roofs,Architectural Terminology,Level 2,arch_term,//
+SPC_08_049_F001,Waterfront,TCT,woven palm (attap) walls,Architectural Terminology,Level 2,arch_term,ww1
+SPC_08_049_F001,Waterfront,TCT,timber piles,Architectural Terminology,Level 2,arch_term,//
+SPC_08_049_F001,Waterfront,TCT,structural framing,Architectural Terminology,Level 1,arch_term,//
+SPC_08_049_F001,Waterfront,TCT,timber slats,Architectural Terminology,Level 1,arch_term,//
+SPC_08_049_F001,Waterfront,TCT,piles,Architectural Terminology,Level 1,arch_term,//

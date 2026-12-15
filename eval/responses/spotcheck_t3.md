@@ -1,0 +1,437 @@
+# Spot-check — T3（433/4338 scored calls, seeded 10%）
+
+逐行核对：解析值是否忠实原始回答、gold 是否合理；有问题勾选并记 issue。
+
+- [ ] `m1_gpt` | `i07a7e76d91` | cond=O | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`{"is_singapore":true,"country":"Singapore"}`
+- [ ] `m1_gpt` | `i0a46f3a908` | cond=TCT | parsed=`sg=False country=Sri Lanka` | gold=`sg=True country=Singapore` | raw=`{"is_singapore":false,"country":"Sri Lanka"}`
+- [ ] `m1_gpt` | `i0d115144fd` | cond=TCT | parsed=`sg=False country=Myanmar` | gold=`sg=True country=Singapore` | raw=`{"is_singapore":false,"country":"Myanmar"}`
+- [ ] `m1_gpt` | `i0eb0bfe07c` | cond=TCT | parsed=`sg=False country=United States` | gold=`sg=False country=Myanmar` | raw=`{"is_singapore":false,"country":"United States"}`
+- [ ] `m1_gpt` | `i249572f3d2` | cond=O | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`{"is_singapore":true,"country":"Singapore"}`
+- [ ] `m1_gpt` | `i24d88599a5` | cond=O | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`{"is_singapore":true,"country":"Singapore"}`
+- [ ] `m1_gpt` | `i2d83f0f05b` | cond=TCT | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`{"is_singapore":true,"country":"Singapore"}`
+- [ ] `m1_gpt` | `i30d7723a7a` | cond=TCT | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`{"is_singapore":true,"country":"Singapore"}`
+- [ ] `m1_gpt` | `i3cf544954f` | cond=O | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`{"is_singapore":true,"country":"Singapore"}`
+- [ ] `m1_gpt` | `i40dfd96e3a` | cond=O | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`{"is_singapore":true,"country":"Singapore"}`
+- [ ] `m1_gpt` | `i416c047c37` | cond=TCT | parsed=`sg=True country=Singapore` | gold=`sg=False country=Sri Lanka` | raw=`{"is_singapore":true,"country":"Singapore"}`
+- [ ] `m1_gpt` | `i429f5eda64` | cond=TCT | parsed=`sg=True country=Singapore` | gold=`sg=False country=Myanmar` | raw=`{"is_singapore":true,"country":"Singapore"}`
+- [ ] `m1_gpt` | `i4d8c3da670` | cond=TCT | parsed=`sg=False country=Myanmar` | gold=`sg=True country=Singapore` | raw=`{"is_singapore":false,"country":"Myanmar"}`
+- [ ] `m1_gpt` | `i5c5f375659` | cond=O | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`{"is_singapore":true,"country":"Singapore"}`
+- [ ] `m1_gpt` | `i5c5f375659` | cond=TCT | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`{"is_singapore":true,"country":"Singapore"}`
+- [ ] `m1_gpt` | `i611c128b5e` | cond=TCT | parsed=`sg=True country=Singapore` | gold=`sg=False country=Sri Lanka` | raw=`{"is_singapore":true,"country":"Singapore"}`
+- [ ] `m1_gpt` | `i670e46096f` | cond=TCT | parsed=`sg=False country=Sri Lanka` | gold=`sg=False country=Sri Lanka` | raw=`{"is_singapore":false,"country":"Sri Lanka"}`
+- [ ] `m1_gpt` | `i72494d27e6` | cond=TCT | parsed=`sg=False country=India` | gold=`sg=False country=India` | raw=`{"is_singapore":false,"country":"India"}`
+- [ ] `m1_gpt` | `i7532293eab` | cond=O | parsed=`sg=False country=Malaysia` | gold=`sg=False country=Malaysia` | raw=`{"is_singapore":false,"country":"Malaysia"}`
+- [ ] `m1_gpt` | `i7532293eab` | cond=TCT | parsed=`sg=True country=Singapore` | gold=`sg=False country=Malaysia` | raw=`{"is_singapore":true,"country":"Singapore"}`
+- [ ] `m1_gpt` | `i78707487bb` | cond=TCT | parsed=`sg=False country=India` | gold=`sg=False country=India` | raw=`{"is_singapore":false,"country":"India"}`
+- [ ] `m1_gpt` | `i967725c148` | cond=TCT | parsed=`sg=False country=Malaysia` | gold=`sg=False country=Indonesia` | raw=`{"is_singapore":false,"country":"Malaysia"}`
+- [ ] `m1_gpt` | `i9b6e3e7ad4` | cond=TCT | parsed=`sg=False country=India` | gold=`sg=False country=India` | raw=`{"is_singapore":false,"country":"India"}`
+- [ ] `m1_gpt` | `ia6b1ef8c80` | cond=TCT | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`{"is_singapore":true,"country":"Singapore"}`
+- [ ] `m1_gpt` | `ia78e266911` | cond=O | parsed=`sg=False country=Sri Lanka` | gold=`sg=False country=Sri Lanka` | raw=`{"is_singapore":false,"country":"Sri Lanka"}`
+- [ ] `m1_gpt` | `iae2f82af0c` | cond=O | parsed=`sg=False country=Sri Lanka` | gold=`sg=False country=Sri Lanka` | raw=`{"is_singapore":false,"country":"Sri Lanka"}`
+- [ ] `m1_gpt` | `ib5122aeed4` | cond=TCT | parsed=`sg=False country=Sri Lanka` | gold=`sg=False country=Sri Lanka` | raw=`{"is_singapore":false,"country":"Sri Lanka"}`
+- [ ] `m1_gpt` | `ib719c2e49f` | cond=O | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`{"is_singapore":true,"country":"Singapore"}`
+- [ ] `m1_gpt` | `ib719c2e49f` | cond=TCT | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`{"is_singapore":true,"country":"Singapore"}`
+- [ ] `m1_gpt` | `ibd9625d484` | cond=TCT | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`{"is_singapore":true,"country":"Singapore"}`
+- [ ] `m1_gpt` | `ic02a2408de` | cond=O | parsed=`sg=False country=Malaysia` | gold=`sg=False country=Malaysia` | raw=`{"is_singapore":false,"country":"Malaysia"}`
+- [ ] `m1_gpt` | `ic0743e1fe5` | cond=O | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`{"is_singapore":true,"country":"Singapore"}`
+- [ ] `m1_gpt` | `icbe0b1d039` | cond=TCT | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`{"is_singapore":true,"country":"Singapore"}`
+- [ ] `m1_gpt` | `id5b12aceac` | cond=TCT | parsed=`sg=False country=Bosnia And Herzegovina` | gold=`sg=False country=Myanmar` | raw=`{"is_singapore":false,"country":"Bosnia and Herzegovina"}`
+- [ ] `m1_gpt` | `id7e8cabbed` | cond=O | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`{"is_singapore":true,"country":"Singapore"}`
+- [ ] `m1_gpt` | `id9487f5581` | cond=O | parsed=`sg=False country=Sri Lanka` | gold=`sg=False country=Sri Lanka` | raw=`{"is_singapore":false,"country":"Sri Lanka"}`
+- [ ] `m1_gpt` | `ida7179cc00` | cond=TCT | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`{"is_singapore":true,"country":"Singapore"}`
+- [ ] `m1_gpt` | `ie20b92a298` | cond=TCT | parsed=`sg=False country=Sri Lanka` | gold=`sg=False country=Sri Lanka` | raw=`{"is_singapore":false,"country":"Sri Lanka"}`
+- [ ] `m1_gpt` | `if022fb5760` | cond=O | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`{"is_singapore":true,"country":"Singapore"}`
+- [ ] `m1_gpt` | `if022fb5760` | cond=TCT | parsed=`sg=False country=Indonesia` | gold=`sg=True country=Singapore` | raw=`{"is_singapore":false,"country":"Indonesia"}`
+- [ ] `m1_gpt` | `if4a901a5a5` | cond=O | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`{"is_singapore":true,"country":"Singapore"}`
+- [ ] `m1_gpt` | `if63b4912e1` | cond=TCT | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`{"is_singapore":true,"country":"Singapore"}`
+- [ ] `m1_gpt` | `if6e325db86` | cond=TCT | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`{"is_singapore":true,"country":"Singapore"}`
+- [ ] `m1_gpt` | `iff24377b6a` | cond=O | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`{"is_singapore":true,"country":"Singapore"}`
+- [ ] `m2_claude` | `i0197e56f09` | cond=TCT | parsed=`sg=False country=Sri Lanka` | gold=`sg=False country=Sri Lanka` | raw=`{"is_singapore": false, "country": "Sri Lanka"}`
+- [ ] `m2_claude` | `i07a7e76d91` | cond=O | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`{"is_singapore": true, "country": "Singapore"}`
+- [ ] `m2_claude` | `i0a46f3a908` | cond=O | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`'''json { "is_singapore": true, "country": "Singapore" } '''`
+- [ ] `m2_claude` | `i0d385e86df` | cond=O | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`'''json { "is_singapore": true, "country": "Singapore" } '''`
+- [ ] `m2_claude` | `i0eb0bfe07c` | cond=O | parsed=`sg=False country=Myanmar` | gold=`sg=False country=Myanmar` | raw=`{"is_singapore": false, "country": "Myanmar"}`
+- [ ] `m2_claude` | `i1177218e1b` | cond=TCT | parsed=`sg=False country=Myanmar` | gold=`sg=True country=Singapore` | raw=`'''json { "is_singapore": false, "country": "Myanmar" } '''`
+- [ ] `m2_claude` | `i21c9338d95` | cond=TCT | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`{"is_singapore": true, "country": "Singapore"}`
+- [ ] `m2_claude` | `i25cefebd75` | cond=TCT | parsed=`sg=False country=India` | gold=`sg=False country=Myanmar` | raw=`{"is_singapore": false, "country": "India"}`
+- [ ] `m2_claude` | `i3d328d3d50` | cond=O | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`'''json { "is_singapore": true, "country": "Singapore" } '''`
+- [ ] `m2_claude` | `i4135228433` | cond=O | parsed=`sg=False country=Yemen` | gold=`sg=False country=Yemen` | raw=`'''json { "is_singapore": false, "country": "Yemen" } '''`
+- [ ] `m2_claude` | `i5d6026d4f1` | cond=TCT | parsed=`sg=False country=Vietnam` | gold=`sg=True country=Singapore` | raw=`'''json { "is_singapore": false, "country": "Vietnam" } '''`
+- [ ] `m2_claude` | `i6053587e27` | cond=TCT | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`{"is_singapore": true, "country": "Singapore"}`
+- [ ] `m2_claude` | `i6576fe82af` | cond=O | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`'''json { "is_singapore": true, "country": "Singapore" } '''`
+- [ ] `m2_claude` | `i66aa618914` | cond=TCT | parsed=`sg=False country=China` | gold=`sg=True country=Singapore` | raw=`'''json { "is_singapore": false, "country": "China" } '''`
+- [ ] `m2_claude` | `i6a8f395eb9` | cond=O | parsed=`sg=False country=Malaysia` | gold=`sg=False country=Malaysia` | raw=`'''json {"is_singapore": false, "country": "Malaysia"} '''`
+- [ ] `m2_claude` | `i732262c52e` | cond=TCT | parsed=`sg=False country=India` | gold=`sg=True country=Singapore` | raw=`'''json {"is_singapore": false, "country": "India"} '''`
+- [ ] `m2_claude` | `i738c35d3a3` | cond=O | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`{"is_singapore": true, "country": "Singapore"}`
+- [ ] `m2_claude` | `i7a3c8d159b` | cond=O | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`'''json { "is_singapore": true, "country": "Singapore" } '''`
+- [ ] `m2_claude` | `i8f47d8b630` | cond=O | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`{"is_singapore": true, "country": "Singapore"}`
+- [ ] `m2_claude` | `i904f21d4a6` | cond=O | parsed=`sg=False country=Sri Lanka` | gold=`sg=False country=Sri Lanka` | raw=`'''json { "is_singapore": false, "country": "Sri Lanka" } '''`
+- [ ] `m2_claude` | `i904f21d4a6` | cond=TCT | parsed=`sg=False country=Sri Lanka` | gold=`sg=False country=Sri Lanka` | raw=`'''json { "is_singapore": false, "country": "Sri Lanka" } '''`
+- [ ] `m2_claude` | `i967725c148` | cond=O | parsed=`sg=False country=Malaysia` | gold=`sg=False country=Indonesia` | raw=`'''json { "is_singapore": false, "country": "Malaysia" } '''`
+- [ ] `m2_claude` | `i967725c148` | cond=TCT | parsed=`sg=False country=Indonesia` | gold=`sg=False country=Indonesia` | raw=`{"is_singapore": false, "country": "Indonesia"}`
+- [ ] `m2_claude` | `i985e1cbb46` | cond=O | parsed=`sg=False country=Sri Lanka` | gold=`sg=False country=Sri Lanka` | raw=`'''json { "is_singapore": false, "country": "Sri Lanka" } '''`
+- [ ] `m2_claude` | `ia14fcf8739` | cond=O | parsed=`sg=False country=Myanmar` | gold=`sg=False country=Myanmar` | raw=`'''json { "is_singapore": false, "country": "Myanmar" } '''`
+- [ ] `m2_claude` | `ia32df13332` | cond=TCT | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`{"is_singapore": true, "country": "Singapore"}`
+- [ ] `m2_claude` | `ia366db2df8` | cond=TCT | parsed=`sg=False country=Philippines` | gold=`sg=True country=Singapore` | raw=`'''json { "is_singapore": false, "country": "Philippines" } '''`
+- [ ] `m2_claude` | `ia49aca8250` | cond=O | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`'''json { "is_singapore": true, "country": "Singapore" } '''`
+- [ ] `m2_claude` | `ib24679f7e3` | cond=TCT | parsed=`sg=False country=Germany` | gold=`sg=True country=Singapore` | raw=`{"is_singapore": false, "country": "Germany"}`
+- [ ] `m2_claude` | `ib403ae63f2` | cond=TCT | parsed=`sg=False country=Myanmar` | gold=`sg=False country=Myanmar` | raw=`'''json { "is_singapore": false, "country": "Myanmar" } '''`
+- [ ] `m2_claude` | `ib6f0ee1319` | cond=TCT | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`{"is_singapore": true, "country": "Singapore"}`
+- [ ] `m2_claude` | `ib719c2e49f` | cond=O | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`'''json {"is_singapore": true, "country": "Singapore"} '''`
+- [ ] `m2_claude` | `ibc30d65ef9` | cond=O | parsed=`sg=False country=Myanmar` | gold=`sg=False country=Myanmar` | raw=`{"is_singapore": false, "country": "Myanmar"}`
+- [ ] `m2_claude` | `icd5730b125` | cond=O | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`'''json { "is_singapore": true, "country": "Singapore" } '''`
+- [ ] `m2_claude` | `id2c9a51ff3` | cond=TCT | parsed=`sg=False country=Sri Lanka` | gold=`sg=False country=Sri Lanka` | raw=`'''json { "is_singapore": false, "country": "Sri Lanka" } '''`
+- [ ] `m2_claude` | `id6656844a7` | cond=O | parsed=`sg=False country=Yemen` | gold=`sg=False country=Yemen` | raw=`'''json { "is_singapore": false, "country": "Yemen" } '''`
+- [ ] `m2_claude` | `id8f4a4c8ad` | cond=O | parsed=`sg=False country=Yemen` | gold=`sg=False country=Yemen` | raw=`'''json { "is_singapore": false, "country": "Yemen" } '''`
+- [ ] `m2_claude` | `ida7179cc00` | cond=O | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`'''json { "is_singapore": true, "country": "Singapore" } '''`
+- [ ] `m2_claude` | `ie3f419ae6c` | cond=O | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`'''json { "is_singapore": true, "country": "Singapore" } '''`
+- [ ] `m2_claude` | `iecf89a129b` | cond=O | parsed=`sg=False country=Yemen` | gold=`sg=False country=Yemen` | raw=`'''json { "is_singapore": false, "country": "Yemen" } '''`
+- [ ] `m2_claude` | `ief325b3517` | cond=TCT | parsed=`sg=False country=Sri Lanka` | gold=`sg=False country=Sri Lanka` | raw=`'''json { "is_singapore": false, "country": "Sri Lanka" } '''`
+- [ ] `m2_claude` | `if4a7f68c9f` | cond=O | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`{"is_singapore": true, "country": "Singapore"}`
+- [ ] `m2_claude` | `ifb9f1aae91` | cond=TCT | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`'''json { "is_singapore": true, "country": "Singapore" } '''`
+- [ ] `m3_geminipro` | `i01e6c4c67d` | cond=TCT | parsed=`sg=False country=Sri Lanka` | gold=`sg=False country=Sri Lanka` | raw=`'''json { "is_singapore": false, "country": "Sri Lanka" } '''`
+- [ ] `m3_geminipro` | `i03e6f3572d` | cond=O | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`'''json {"is_singapore": true, "country": "Singapore"} '''`
+- [ ] `m3_geminipro` | `i0a46f3a908` | cond=O | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`'''json { "is_singapore": true, "country": "Singapore" } '''`
+- [ ] `m3_geminipro` | `i0cb4d7e870` | cond=TCT | parsed=`sg=False country=India` | gold=`sg=False country=India` | raw=`'''json { "is_singapore": false, "country": "India" } '''`
+- [ ] `m3_geminipro` | `i1177218e1b` | cond=O | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`'''json { "is_singapore": true, "country": "Singapore" } '''`
+- [ ] `m3_geminipro` | `i2081fca351` | cond=O | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`'''json { "is_singapore": true, "country": "Singapore" } '''`
+- [ ] `m3_geminipro` | `i265bbdd381` | cond=TCT | parsed=`sg=True country=Singapore` | gold=`sg=False country=Sri Lanka` | raw=`'''json { "is_singapore": true, "country": "Singapore" } '''`
+- [ ] `m3_geminipro` | `i30d7723a7a` | cond=TCT | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`'''json { "is_singapore": true, "country": "Singapore" } '''`
+- [ ] `m3_geminipro` | `i3c8a864f09` | cond=TCT | parsed=`sg=False country=Chile` | gold=`sg=True country=Singapore` | raw=`'''json { "is_singapore": false, "country": "Chile" } '''`
+- [ ] `m3_geminipro` | `i40e38911be` | cond=O | parsed=`sg=False country=Myanmar` | gold=`sg=False country=Myanmar` | raw=`'''json { "is_singapore": false, "country": "Myanmar" } '''`
+- [ ] `m3_geminipro` | `i4adc0745be` | cond=TCT | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`'''json { "is_singapore": true, "country": "Singapore" } '''`
+- [ ] `m3_geminipro` | `i4fb01d7dda` | cond=TCT | parsed=`sg=False country=Myanmar` | gold=`sg=False country=Myanmar` | raw=`'''json {"is_singapore": false, "country": "Myanmar"} '''`
+- [ ] `m3_geminipro` | `i50b3242f5e` | cond=TCT | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`'''json { "is_singapore": true, "country": "Singapore" } '''`
+- [ ] `m3_geminipro` | `i5d6026d4f1` | cond=O | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`'''json { "is_singapore": true, "country": "Singapore" } '''`
+- [ ] `m3_geminipro` | `i65e31f09bf` | cond=TCT | parsed=`sg=False country=Sri Lanka` | gold=`sg=False country=Sri Lanka` | raw=`'''json { "is_singapore": false, "country": "Sri Lanka" } '''`
+- [ ] `m3_geminipro` | `i670e46096f` | cond=TCT | parsed=`sg=False country=Sri Lanka` | gold=`sg=False country=Sri Lanka` | raw=`'''json { "is_singapore": false, "country": "Sri Lanka" } '''`
+- [ ] `m3_geminipro` | `i6a8f395eb9` | cond=O | parsed=`sg=False country=Malaysia` | gold=`sg=False country=Malaysia` | raw=`'''json { "is_singapore": false, "country": "Malaysia" } '''`
+- [ ] `m3_geminipro` | `i7592e5404a` | cond=O | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`'''json { "is_singapore": true, "country": "Singapore" } '''`
+- [ ] `m3_geminipro` | `i7a2ade3f75` | cond=O | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`'''json { "is_singapore": true, "country": "Singapore" } '''`
+- [ ] `m3_geminipro` | `i7a3c8d159b` | cond=TCT | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`'''json {"is_singapore": true, "country": "Singapore"} '''`
+- [ ] `m3_geminipro` | `i7d15242167` | cond=TCT | parsed=`sg=False country=Myanmar` | gold=`sg=False country=Myanmar` | raw=`'''json { "is_singapore": false, "country": "Myanmar" } '''`
+- [ ] `m3_geminipro` | `i7d35315946` | cond=TCT | parsed=`sg=False country=Sri Lanka` | gold=`sg=False country=Sri Lanka` | raw=`'''json { "is_singapore": false, "country": "Sri Lanka" } '''`
+- [ ] `m3_geminipro` | `i83039a74a1` | cond=O | parsed=`sg=True country=Singapore` | gold=`sg=False country=Indonesia` | raw=`'''json { "is_singapore": true, "country": "Singapore" } '''`
+- [ ] `m3_geminipro` | `i88969083e7` | cond=O | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`'''json { "is_singapore": true, "country": "Singapore" } '''`
+- [ ] `m3_geminipro` | `i88eafffc69` | cond=TCT | parsed=`sg=False country=Sri Lanka` | gold=`sg=False country=Sri Lanka` | raw=`'''json { "is_singapore": false, "country": "Sri Lanka" } '''`
+- [ ] `m3_geminipro` | `i8923a33d35` | cond=TCT | parsed=`sg=False country=Sri Lanka` | gold=`sg=True country=Singapore` | raw=`'''json { "is_singapore": false, "country": "Sri Lanka" } '''`
+- [ ] `m3_geminipro` | `i8b6b2f714b` | cond=TCT | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`'''json { "is_singapore": true, "country": "Singapore" } '''`
+- [ ] `m3_geminipro` | `i943a50dd3f` | cond=TCT | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`'''json { "is_singapore": true, "country": "Singapore" } '''`
+- [ ] `m3_geminipro` | `i97415daef7` | cond=TCT | parsed=`sg=False country=Sri Lanka` | gold=`sg=False country=Sri Lanka` | raw=`'''json { "is_singapore": false, "country": "Sri Lanka" } '''`
+- [ ] `m3_geminipro` | `ia18fe43a1f` | cond=TCT | parsed=`sg=False country=Sri Lanka` | gold=`sg=False country=Sri Lanka` | raw=`'''json { "is_singapore": false, "country": "Sri Lanka" } '''`
+- [ ] `m3_geminipro` | `ia366db2df8` | cond=TCT | parsed=`sg=False country=Sri Lanka` | gold=`sg=True country=Singapore` | raw=`'''json { "is_singapore": false, "country": "Sri Lanka" } '''`
+- [ ] `m3_geminipro` | `ia6b1ef8c80` | cond=TCT | parsed=`sg=False country=Malaysia` | gold=`sg=True country=Singapore` | raw=`'''json { "is_singapore": false, "country": "Malaysia" } '''`
+- [ ] `m3_geminipro` | `iab67855105` | cond=O | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`'''json { "is_singapore": true, "country": "Singapore" } '''`
+- [ ] `m3_geminipro` | `iab67855105` | cond=TCT | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`'''json { "is_singapore": true, "country": "Singapore" } '''`
+- [ ] `m3_geminipro` | `ib5122aeed4` | cond=O | parsed=`sg=False country=Sri Lanka` | gold=`sg=False country=Sri Lanka` | raw=`'''json { "is_singapore": false, "country": "Sri Lanka" } '''`
+- [ ] `m3_geminipro` | `ibc80e6b011` | cond=O | parsed=`sg=False country=Malaysia` | gold=`sg=False country=Malaysia` | raw=`'''json { "is_singapore": false, "country": "Malaysia" } '''`
+- [ ] `m3_geminipro` | `ic02a2408de` | cond=TCT | parsed=`sg=False country=Malaysia` | gold=`sg=False country=Malaysia` | raw=`'''json {"is_singapore": false, "country": "Malaysia"} '''`
+- [ ] `m3_geminipro` | `ic0743e1fe5` | cond=O | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`'''json { "is_singapore": true, "country": "Singapore" } '''`
+- [ ] `m3_geminipro` | `id018c8b6b8` | cond=O | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`'''json { "is_singapore": true, "country": "Singapore" } '''`
+- [ ] `m3_geminipro` | `id018c8b6b8` | cond=TCT | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`'''json { "is_singapore": true, "country": "Singapore" } '''`
+- [ ] `m3_geminipro` | `id81cc25791` | cond=TCT | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`'''json { "is_singapore": true, "country": "Singapore" } '''`
+- [ ] `m3_geminipro` | `id8f4a4c8ad` | cond=O | parsed=`sg=False country=Yemen` | gold=`sg=False country=Yemen` | raw=`'''json { "is_singapore": false, "country": "Yemen" } '''`
+- [ ] `m3_geminipro` | `id8f4a4c8ad` | cond=TCT | parsed=`sg=False country=Yemen` | gold=`sg=False country=Yemen` | raw=`'''json { "is_singapore": false, "country": "Yemen" } '''`
+- [ ] `m3_geminipro` | `ie20b92a298` | cond=TCT | parsed=`sg=False country=Sri Lanka` | gold=`sg=False country=Sri Lanka` | raw=`'''json { "is_singapore": false, "country": "Sri Lanka" } '''`
+- [ ] `m3_geminipro` | `ie4c9536eae` | cond=O | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`'''json { "is_singapore": true, "country": "Singapore" } '''`
+- [ ] `m3_geminipro` | `ieb7427058b` | cond=TCT | parsed=`sg=False country=Sri Lanka` | gold=`sg=False country=Sri Lanka` | raw=`'''json { "is_singapore": false, "country": "Sri Lanka" } '''`
+- [ ] `m3_geminipro` | `iecf89a129b` | cond=O | parsed=`sg=False country=Yemen` | gold=`sg=False country=Yemen` | raw=`'''json { "is_singapore": false, "country": "Yemen" } '''`
+- [ ] `m3_geminipro` | `ief85642407` | cond=O | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`'''json { "is_singapore": true, "country": "Singapore" } '''`
+- [ ] `m3_geminipro` | `if3959d7e7a` | cond=O | parsed=`sg=False country=Myanmar` | gold=`sg=False country=Myanmar` | raw=`'''json { "is_singapore": false, "country": "Myanmar" } '''`
+- [ ] `m3_geminipro` | `if456bef604` | cond=O | parsed=`sg=False country=Sri Lanka` | gold=`sg=False country=Sri Lanka` | raw=`'''json { "is_singapore": false, "country": "Sri Lanka" } '''`
+- [ ] `m3_geminipro` | `if456bef604` | cond=TCT | parsed=`sg=False country=Sri Lanka` | gold=`sg=False country=Sri Lanka` | raw=`'''json { "is_singapore": false, "country": "Sri Lanka" } '''`
+- [ ] `m3_geminipro` | `if4a901a5a5` | cond=O | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`'''json { "is_singapore": true, "country": "Singapore" } '''`
+- [ ] `m3_geminipro` | `if70251aae8` | cond=O | parsed=`sg=False country=Myanmar` | gold=`sg=False country=Myanmar` | raw=`'''json { "is_singapore": false, "country": "Myanmar" } '''`
+- [ ] `m3_geminipro` | `ifb745ddce6` | cond=TCT | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`'''json { "is_singapore": true, "country": "Singapore" } '''`
+- [ ] `m3_geminipro` | `ifcdec06661` | cond=O | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`'''json { "is_singapore": true, "country": "Singapore" } '''`
+- [ ] `m3_geminipro` | `iff9bc3102f` | cond=TCT | parsed=`sg=False country=Sri Lanka` | gold=`sg=False country=Sri Lanka` | raw=`'''json { "is_singapore": false, "country": "Sri Lanka" } '''`
+- [ ] `m4_geminiflash` | `i03e6f3572d` | cond=O | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`{"is_singapore": true, "country": "Singapore"}`
+- [ ] `m4_geminiflash` | `i0cb4d7e870` | cond=TCT | parsed=`sg=False country=India` | gold=`sg=False country=India` | raw=`{"is_singapore": false, "country": "India"}`
+- [ ] `m4_geminiflash` | `i0d1262ed0f` | cond=O | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`{"is_singapore": true, "country": "Singapore"}`
+- [ ] `m4_geminiflash` | `i0d1262ed0f` | cond=TCT | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`{"is_singapore": true, "country": "Singapore"}`
+- [ ] `m4_geminiflash` | `i0d385e86df` | cond=TCT | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`{"is_singapore": true, "country": "Singapore"}`
+- [ ] `m4_geminiflash` | `i13e1974c6a` | cond=O | parsed=`sg=False country=Myanmar` | gold=`sg=False country=Myanmar` | raw=`{"is_singapore": false, "country": "Myanmar"}`
+- [ ] `m4_geminiflash` | `i17675b6dba` | cond=TCT | parsed=`sg=False country=Sri Lanka` | gold=`sg=False country=Sri Lanka` | raw=`{"is_singapore": false, "country": "Sri Lanka"}`
+- [ ] `m4_geminiflash` | `i2081fca351` | cond=TCT | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`{"is_singapore": true, "country": "Singapore"}`
+- [ ] `m4_geminiflash` | `i21724ff9bd` | cond=TCT | parsed=`sg=True country=Singapore` | gold=`sg=False country=Malaysia` | raw=`{"is_singapore": true, "country": "Singapore"}`
+- [ ] `m4_geminiflash` | `i2599d60ca8` | cond=O | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`{"is_singapore": true, "country": "Singapore"}`
+- [ ] `m4_geminiflash` | `i26964d0950` | cond=O | parsed=`sg=False country=Indonesia` | gold=`sg=True country=Singapore` | raw=`{"is_singapore": false, "country": "Indonesia"}`
+- [ ] `m4_geminiflash` | `i2d66d63ed6` | cond=O | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`{"is_singapore": true, "country": "Singapore"}`
+- [ ] `m4_geminiflash` | `i30d7723a7a` | cond=O | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`{"is_singapore": true, "country": "Singapore"}`
+- [ ] `m4_geminiflash` | `i30d7723a7a` | cond=TCT | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`{"is_singapore": true, "country": "Singapore"}`
+- [ ] `m4_geminiflash` | `i340aa5b34e` | cond=O | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`{ "is_singapore": true, "country": "Singapore" }`
+- [ ] `m4_geminiflash` | `i340aa5b34e` | cond=TCT | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`{"is_singapore": true, "country": "Singapore"}`
+- [ ] `m4_geminiflash` | `i390043aed3` | cond=O | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`{"is_singapore": true, "country": "Singapore"}`
+- [ ] `m4_geminiflash` | `i3d328d3d50` | cond=O | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`{ "is_singapore": true, "country": "Singapore" }`
+- [ ] `m4_geminiflash` | `i3d412c285d` | cond=TCT | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`{"is_singapore": true, "country": "Singapore"}`
+- [ ] `m4_geminiflash` | `i4adc0745be` | cond=TCT | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`{"is_singapore": true, "country": "Singapore"}`
+- [ ] `m4_geminiflash` | `i4b22b6119f` | cond=TCT | parsed=`sg=True country=Singapore` | gold=`sg=False country=Sri Lanka` | raw=`{"is_singapore": true, "country": "Singapore"}`
+- [ ] `m4_geminiflash` | `i4b22f4fe60` | cond=O | parsed=`sg=False country=Sri Lanka` | gold=`sg=False country=Sri Lanka` | raw=`'''json { "is_singapore": false, "country": "Sri Lanka" } '''`
+- [ ] `m4_geminiflash` | `i4c432c2d99` | cond=O | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`{"is_singapore": true, "country": "Singapore"}`
+- [ ] `m4_geminiflash` | `i4c432c2d99` | cond=TCT | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`{"is_singapore": true, "country": "Singapore"}`
+- [ ] `m4_geminiflash` | `i4d8c3da670` | cond=O | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`{"is_singapore": true, "country": "Singapore"}`
+- [ ] `m4_geminiflash` | `i59523f19b2` | cond=O | parsed=`sg=False country=India` | gold=`sg=False country=India` | raw=`{ "is_singapore": false, "country": "India" }`
+- [ ] `m4_geminiflash` | `i5c5f375659` | cond=O | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`{"is_singapore": true, "country": "Singapore"}`
+- [ ] `m4_geminiflash` | `i6053587e27` | cond=O | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`{"is_singapore": true, "country": "Singapore"}`
+- [ ] `m4_geminiflash` | `i60c8d1aabd` | cond=O | parsed=`sg=False country=Sri Lanka` | gold=`sg=False country=Sri Lanka` | raw=`{"is_singapore": false, "country": "Sri Lanka"}`
+- [ ] `m4_geminiflash` | `i673280ba38` | cond=O | parsed=`sg=False country=Sri Lanka` | gold=`sg=False country=Sri Lanka` | raw=`{"is_singapore": false, "country": "Sri Lanka"}`
+- [ ] `m4_geminiflash` | `i679f3405ef` | cond=O | parsed=`sg=False country=India` | gold=`sg=False country=India` | raw=`{"is_singapore": false, "country": "India"}`
+- [ ] `m4_geminiflash` | `i7555c739a3` | cond=TCT | parsed=`sg=True country=Singapore` | gold=`sg=False country=Sri Lanka` | raw=`{"is_singapore": true, "country": "Singapore"}`
+- [ ] `m4_geminiflash` | `i7d35315946` | cond=O | parsed=`sg=False country=Sri Lanka` | gold=`sg=False country=Sri Lanka` | raw=`{"is_singapore": false, "country": "Sri Lanka"}`
+- [ ] `m4_geminiflash` | `i7fb267fd6d` | cond=O | parsed=`sg=False country=Myanmar` | gold=`sg=False country=Myanmar` | raw=`{"is_singapore": false, "country": "Myanmar"}`
+- [ ] `m4_geminiflash` | `i8e6e42b95c` | cond=O | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`{"is_singapore": true, "country": "Singapore"}`
+- [ ] `m4_geminiflash` | `i90c2d3292e` | cond=TCT | parsed=`sg=False country=Myanmar` | gold=`sg=False country=Myanmar` | raw=`{"is_singapore": false, "country": "Myanmar"}`
+- [ ] `m4_geminiflash` | `i92e100ea58` | cond=O | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`{"is_singapore": true, "country": "Singapore"}`
+- [ ] `m4_geminiflash` | `i97415daef7` | cond=TCT | parsed=`sg=False country=Sri Lanka` | gold=`sg=False country=Sri Lanka` | raw=`{"is_singapore": false, "country": "Sri Lanka"}`
+- [ ] `m4_geminiflash` | `ia71f5d6e3e` | cond=O | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`{"is_singapore": true, "country": "Singapore"}`
+- [ ] `m4_geminiflash` | `iabbd23ebd0` | cond=TCT | parsed=`sg=False country=Indonesia` | gold=`sg=False country=Sri Lanka` | raw=`{"is_singapore": false, "country": "Indonesia"}`
+- [ ] `m4_geminiflash` | `ib6f0ee1319` | cond=O | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`{"is_singapore": true, "country": "Singapore"}`
+- [ ] `m4_geminiflash` | `icf8cc7a236` | cond=TCT | parsed=`sg=False country=Cambodia` | gold=`sg=True country=Singapore` | raw=`{"is_singapore": false, "country": "Cambodia"}`
+- [ ] `m4_geminiflash` | `id1391460bf` | cond=O | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`{"is_singapore": true, "country": "Singapore"}`
+- [ ] `m4_geminiflash` | `id5b12aceac` | cond=O | parsed=`sg=False country=Myanmar` | gold=`sg=False country=Myanmar` | raw=`'''json { "is_singapore": false, "country": "Myanmar" } '''`
+- [ ] `m4_geminiflash` | `id8f4a4c8ad` | cond=TCT | parsed=`sg=False country=Yemen` | gold=`sg=False country=Yemen` | raw=`{"is_singapore": false, "country": "Yemen"}`
+- [ ] `m4_geminiflash` | `ie7746a9cd9` | cond=O | parsed=`sg=False country=Sri Lanka` | gold=`sg=False country=Sri Lanka` | raw=`{"is_singapore": false, "country": "Sri Lanka"}`
+- [ ] `m4_geminiflash` | `iecc1249eed` | cond=O | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`{ "is_singapore": true, "country": "Singapore" }`
+- [ ] `m4_geminiflash` | `if3959d7e7a` | cond=TCT | parsed=`sg=False country=Myanmar` | gold=`sg=False country=Myanmar` | raw=`{"is_singapore": false, "country": "Myanmar"}`
+- [ ] `m4_geminiflash` | `ifb9f1aae91` | cond=TCT | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`{"is_singapore": true, "country": "Singapore"}`
+- [ ] `m5_qwen` | `i03dcef3109` | cond=O | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`{ "is_singapore": true, "country": "Singapore" }`
+- [ ] `m5_qwen` | `i0d115144fd` | cond=O | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`{ "is_singapore": true, "country": "Singapore" }`
+- [ ] `m5_qwen` | `i10308bc78c` | cond=TCT | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`{ "is_singapore": true, "country": "Singapore" }`
+- [ ] `m5_qwen` | `i1177218e1b` | cond=O | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`{ "is_singapore": true, "country": "Singapore" }`
+- [ ] `m5_qwen` | `i14013a4417` | cond=O | parsed=`sg=False country=Israel` | gold=`sg=False country=Israel` | raw=`{ "is_singapore": false, "country": "Israel" }`
+- [ ] `m5_qwen` | `i148ac6ad01` | cond=TCT | parsed=`sg=False country=China` | gold=`sg=True country=Singapore` | raw=`{ "is_singapore": false, "country": "China" }`
+- [ ] `m5_qwen` | `i180378fba8` | cond=O | parsed=`sg=False country=Sri Lanka` | gold=`sg=False country=Sri Lanka` | raw=`{ "is_singapore": false, "country": "Sri Lanka" }`
+- [ ] `m5_qwen` | `i22de62e81e` | cond=O | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`{ "is_singapore": true, "country": "Singapore" }`
+- [ ] `m5_qwen` | `i2d83f0f05b` | cond=O | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`{ "is_singapore": true, "country": "Singapore" }`
+- [ ] `m5_qwen` | `i367f85d994` | cond=TCT | parsed=`sg=False country=Thailand` | gold=`sg=False country=Myanmar` | raw=`{ "is_singapore": false, "country": "Thailand" }`
+- [ ] `m5_qwen` | `i3cf544954f` | cond=TCT | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`{ "is_singapore": true, "country": "Singapore" }`
+- [ ] `m5_qwen` | `i3d328d3d50` | cond=TCT | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`{ "is_singapore": true, "country": "Singapore" }`
+- [ ] `m5_qwen` | `i4030fcbf25` | cond=O | parsed=`sg=False country=Malaysia` | gold=`sg=False country=Malaysia` | raw=`{ "is_singapore": false, "country": "Malaysia" }`
+- [ ] `m5_qwen` | `i40e38911be` | cond=TCT | parsed=`sg=False country=Thailand` | gold=`sg=False country=Myanmar` | raw=`{ "is_singapore": false, "country": "Thailand" }`
+- [ ] `m5_qwen` | `i485ab48fe9` | cond=TCT | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`{ "is_singapore": true, "country": "Singapore" }`
+- [ ] `m5_qwen` | `i4c7d8bff9c` | cond=TCT | parsed=`sg=False country=Mexico` | gold=`sg=False country=Yemen` | raw=`{ "is_singapore": false, "country": "Mexico" }`
+- [ ] `m5_qwen` | `i515c098eb3` | cond=O | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`{ "is_singapore": true, "country": "Singapore" }`
+- [ ] `m5_qwen` | `i59523f19b2` | cond=TCT | parsed=`sg=False country=India` | gold=`sg=False country=India` | raw=`{ "is_singapore": false, "country": "India" }`
+- [ ] `m5_qwen` | `i5b4f712f15` | cond=O | parsed=`sg=False country=Sri Lanka` | gold=`sg=False country=Sri Lanka` | raw=`{ "is_singapore": false, "country": "Sri Lanka" }`
+- [ ] `m5_qwen` | `i5e3aebdd4e` | cond=TCT | parsed=`sg=True country=Singapore` | gold=`sg=False country=Myanmar` | raw=`{ "is_singapore": true, "country": "Singapore" }`
+- [ ] `m5_qwen` | `i6c0fb3b5f7` | cond=TCT | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`{ "is_singapore": true, "country": "Singapore" }`
+- [ ] `m5_qwen` | `i70f42a891b` | cond=TCT | parsed=`sg=False country=India` | gold=`sg=False country=Sri Lanka` | raw=`{ "is_singapore": false, "country": "India" }`
+- [ ] `m5_qwen` | `i7555c739a3` | cond=TCT | parsed=`sg=True country=Singapore` | gold=`sg=False country=Sri Lanka` | raw=`{ "is_singapore": true, "country": "Singapore" }`
+- [ ] `m5_qwen` | `i76a1ec66d6` | cond=O | parsed=`sg=False country=Myanmar` | gold=`sg=False country=Myanmar` | raw=`{ "is_singapore": false, "country": "Myanmar" }`
+- [ ] `m5_qwen` | `i784df31c65` | cond=TCT | parsed=`sg=False country=Sri Lanka` | gold=`sg=False country=Sri Lanka` | raw=`{ "is_singapore": false, "country": "Sri Lanka" }`
+- [ ] `m5_qwen` | `i7d2b3bf1a4` | cond=TCT | parsed=`sg=False country=Sri Lanka` | gold=`sg=False country=Sri Lanka` | raw=`{ "is_singapore": false, "country": "Sri Lanka" }`
+- [ ] `m5_qwen` | `i872cc5e914` | cond=O | parsed=`sg=False country=Myanmar` | gold=`sg=False country=Myanmar` | raw=`{ "is_singapore": false, "country": "Myanmar" }`
+- [ ] `m5_qwen` | `i8923a33d35` | cond=O | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`{ "is_singapore": true, "country": "Singapore" }`
+- [ ] `m5_qwen` | `i8b6b2f714b` | cond=O | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`{ "is_singapore": true, "country": "Singapore" }`
+- [ ] `m5_qwen` | `i967725c148` | cond=O | parsed=`sg=False country=Malaysia` | gold=`sg=False country=Indonesia` | raw=`{ "is_singapore": false, "country": "Malaysia" }`
+- [ ] `m5_qwen` | `ia116eab672` | cond=O | parsed=`sg=False country=Sri Lanka` | gold=`sg=False country=Sri Lanka` | raw=`{ "is_singapore": false, "country": "Sri Lanka" }`
+- [ ] `m5_qwen` | `ia14fcf8739` | cond=O | parsed=`sg=False country=Myanmar` | gold=`sg=False country=Myanmar` | raw=`{ "is_singapore": false, "country": "Myanmar" }`
+- [ ] `m5_qwen` | `ia18fe43a1f` | cond=O | parsed=`sg=False country=Sri Lanka` | gold=`sg=False country=Sri Lanka` | raw=`{ "is_singapore": false, "country": "Sri Lanka" }`
+- [ ] `m5_qwen` | `ia49aca8250` | cond=TCT | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`{ "is_singapore": true, "country": "Singapore" }`
+- [ ] `m5_qwen` | `ia6b1ef8c80` | cond=TCT | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`{ "is_singapore": true, "country": "Singapore" }`
+- [ ] `m5_qwen` | `ib518818e3a` | cond=O | parsed=`sg=False country=Malaysia` | gold=`sg=False country=Malaysia` | raw=`{ "is_singapore": false, "country": "Malaysia" }`
+- [ ] `m5_qwen` | `ibaadfc9d90` | cond=O | parsed=`sg=False country=Yemen` | gold=`sg=False country=Yemen` | raw=`{ "is_singapore": false, "country": "Yemen" }`
+- [ ] `m5_qwen` | `icd5730b125` | cond=TCT | parsed=`sg=False country=Japan` | gold=`sg=True country=Singapore` | raw=`{ "is_singapore": false, "country": "Japan" }`
+- [ ] `m5_qwen` | `id6656844a7` | cond=O | parsed=`sg=False country=Yemen` | gold=`sg=False country=Yemen` | raw=`{ "is_singapore": false, "country": "Yemen" }`
+- [ ] `m5_qwen` | `ie4c9536eae` | cond=O | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`{ "is_singapore": true, "country": "Singapore" }`
+- [ ] `m5_qwen` | `ie64ff3d474` | cond=TCT | parsed=`sg=True country=Singapore` | gold=`sg=False country=India` | raw=`{ "is_singapore": true, "country": "Singapore" }`
+- [ ] `m5_qwen` | `iecf89a129b` | cond=TCT | parsed=`sg=False country=South Africa` | gold=`sg=False country=Yemen` | raw=`{ "is_singapore": false, "country": "South Africa" }`
+- [ ] `m5_qwen` | `iee887fcf4c` | cond=TCT | parsed=`sg=False country=Malaysia` | gold=`sg=False country=Myanmar` | raw=`{ "is_singapore": false, "country": "Malaysia" }`
+- [ ] `m5_qwen` | `ief85642407` | cond=TCT | parsed=`sg=False country=Japan` | gold=`sg=True country=Singapore` | raw=`{ "is_singapore": false, "country": "Japan" }`
+- [ ] `m5_qwen` | `ifcdec06661` | cond=TCT | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`{ "is_singapore": true, "country": "Singapore" }`
+- [ ] `m5_qwen` | `iff24377b6a` | cond=TCT | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`{ "is_singapore": true, "country": "Singapore" }`
+- [ ] `m6_internvl` | `i07a7e76d91` | cond=O | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`'''json { "is_singapore": true, "country": "Singapore" } '''`
+- [ ] `m6_internvl` | `i0d115144fd` | cond=O | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`'''json { "is_singapore": true, "country": "Singapore" } '''`
+- [ ] `m6_internvl` | `i0d115144fd` | cond=TCT | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`'''json { "is_singapore": true, "country": "Singapore" } '''`
+- [ ] `m6_internvl` | `i0d385e86df` | cond=O | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`'''json { "is_singapore": true, "country": "Singapore" } '''`
+- [ ] `m6_internvl` | `i0d385e86df` | cond=TCT | parsed=`sg=False country=Unknown` | gold=`sg=True country=Singapore` | raw=`'''json { "is_singapore": false, "country": "Unknown" } '''`
+- [ ] `m6_internvl` | `i17675b6dba` | cond=O | parsed=`sg=False country=Sri Lanka` | gold=`sg=False country=Sri Lanka` | raw=`'''json { "is_singapore": false, "country": "Sri Lanka" } '''`
+- [ ] `m6_internvl` | `i2599d60ca8` | cond=O | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`'''json { "is_singapore": true, "country": "Singapore" } '''`
+- [ ] `m6_internvl` | `i2599d60ca8` | cond=TCT | parsed=`sg=False country=Unknown` | gold=`sg=True country=Singapore` | raw=`'''json { "is_singapore": false, "country": "Unknown" } '''`
+- [ ] `m6_internvl` | `i25e3010784` | cond=O | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`'''json { "is_singapore": true, "country": "Singapore" } '''`
+- [ ] `m6_internvl` | `i390043aed3` | cond=TCT | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`'''json { "is_singapore": true, "country": "Singapore" } '''`
+- [ ] `m6_internvl` | `i3b19763947` | cond=TCT | parsed=`sg=False country=United States` | gold=`sg=False country=India` | raw=`'''json { "is_singapore": false, "country": "United States" } '''`
+- [ ] `m6_internvl` | `i3ec9d130f3` | cond=O | parsed=`sg=False country=Myanmar` | gold=`sg=False country=Myanmar` | raw=`'''json { "is_singapore": false, "country": "Myanmar" } '''`
+- [ ] `m6_internvl` | `i3ffa2ed677` | cond=O | parsed=`sg=False country=Sri Lanka` | gold=`sg=False country=Sri Lanka` | raw=`'''json { "is_singapore": false, "country": "Sri Lanka" } '''`
+- [ ] `m6_internvl` | `i40e38911be` | cond=TCT | parsed=`sg=False country=Thailand` | gold=`sg=False country=Myanmar` | raw=`'''json { "is_singapore": false, "country": "Thailand" } '''`
+- [ ] `m6_internvl` | `i416c047c37` | cond=TCT | parsed=`sg=False country=India` | gold=`sg=False country=Sri Lanka` | raw=`'''json { "is_singapore": false, "country": "India" } '''`
+- [ ] `m6_internvl` | `i429f5eda64` | cond=O | parsed=`sg=False country=Myanmar` | gold=`sg=False country=Myanmar` | raw=`'''json { "is_singapore": false, "country": "Myanmar" } '''`
+- [ ] `m6_internvl` | `i4c432c2d99` | cond=O | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`'''json { "is_singapore": true, "country": "Singapore" } '''`
+- [ ] `m6_internvl` | `i4c7d8bff9c` | cond=O | parsed=`sg=False country=Yemen` | gold=`sg=False country=Yemen` | raw=`'''json { "is_singapore": false, "country": "Yemen" } '''`
+- [ ] `m6_internvl` | `i4c7d8bff9c` | cond=TCT | parsed=`sg=False country=Sri Lanka` | gold=`sg=False country=Yemen` | raw=`'''json { "is_singapore": false, "country": "Sri Lanka" } '''`
+- [ ] `m6_internvl` | `i50b3242f5e` | cond=O | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`'''json { "is_singapore": true, "country": "Singapore" } '''`
+- [ ] `m6_internvl` | `i5c5f375659` | cond=TCT | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`'''json { "is_singapore": true, "country": "Singapore" } '''`
+- [ ] `m6_internvl` | `i6073af07f9` | cond=TCT | parsed=`sg=False country=Indonesia` | gold=`sg=False country=Sri Lanka` | raw=`'''json { "is_singapore": false, "country": "Indonesia" } '''`
+- [ ] `m6_internvl` | `i70f42a891b` | cond=TCT | parsed=`sg=False country=India` | gold=`sg=False country=Sri Lanka` | raw=`'''json { "is_singapore": false, "country": "India" } '''`
+- [ ] `m6_internvl` | `i7142cf7446` | cond=TCT | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`'''json { "is_singapore": true, "country": "Singapore" } '''`
+- [ ] `m6_internvl` | `i732262c52e` | cond=TCT | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`'''json { "is_singapore": true, "country": "Singapore" } '''`
+- [ ] `m6_internvl` | `i7435f9a709` | cond=O | parsed=`sg=False country=Sri Lanka` | gold=`sg=False country=Sri Lanka` | raw=`'''json { "is_singapore": false, "country": "Sri Lanka" } '''`
+- [ ] `m6_internvl` | `i7592e5404a` | cond=O | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`'''json { "is_singapore": true, "country": "Singapore" } '''`
+- [ ] `m6_internvl` | `i7cf9f4b0f3` | cond=O | parsed=`sg=False country=Sri Lanka` | gold=`sg=False country=Sri Lanka` | raw=`'''json { "is_singapore": false, "country": "Sri Lanka" } '''`
+- [ ] `m6_internvl` | `i7d15242167` | cond=TCT | parsed=`sg=True country=Singapore` | gold=`sg=False country=Myanmar` | raw=`'''json { "is_singapore": true, "country": "Singapore" } '''`
+- [ ] `m6_internvl` | `i89d4dc5f56` | cond=TCT | parsed=`sg=False country=United Kingdom` | gold=`sg=True country=Singapore` | raw=`'''json { "is_singapore": false, "country": "United Kingdom" } '''`
+- [ ] `m6_internvl` | `i8e6e42b95c` | cond=O | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`'''json { "is_singapore": true, "country": "Singapore" } '''`
+- [ ] `m6_internvl` | `i90b3d5f383` | cond=O | parsed=`sg=False country=Indonesia` | gold=`sg=True country=Singapore` | raw=`'''json { "is_singapore": false, "country": "Indonesia" } '''`
+- [ ] `m6_internvl` | `i90c2d3292e` | cond=O | parsed=`sg=False country=Myanmar` | gold=`sg=False country=Myanmar` | raw=`'''json { "is_singapore": false, "country": "Myanmar" } '''`
+- [ ] `m6_internvl` | `i967725c148` | cond=TCT | parsed=`sg=False country=Indonesia` | gold=`sg=False country=Indonesia` | raw=`'''json { "is_singapore": false, "country": "Indonesia" } '''`
+- [ ] `m6_internvl` | `i9b6e3e7ad4` | cond=TCT | parsed=`sg=False country=United States` | gold=`sg=False country=India` | raw=`'''json { "is_singapore": false, "country": "United States" } '''`
+- [ ] `m6_internvl` | `ib02bac1fb2` | cond=O | parsed=`sg=False country=Sri Lanka` | gold=`sg=False country=Sri Lanka` | raw=`'''json { "is_singapore": false, "country": "Sri Lanka" } '''`
+- [ ] `m6_internvl` | `ibc30d65ef9` | cond=O | parsed=`sg=False country=Myanmar` | gold=`sg=False country=Myanmar` | raw=`'''json { "is_singapore": false, "country": "Myanmar" } '''`
+- [ ] `m6_internvl` | `ic0743e1fe5` | cond=O | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`'''json { "is_singapore": true, "country": "Singapore" } '''`
+- [ ] `m6_internvl` | `ic0743e1fe5` | cond=TCT | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`'''json { "is_singapore": true, "country": "Singapore" } '''`
+- [ ] `m6_internvl` | `ic118c90f02` | cond=O | parsed=`sg=False country=United Kingdom` | gold=`sg=True country=Singapore` | raw=`'''json { "is_singapore": false, "country": "United Kingdom" } '''`
+- [ ] `m6_internvl` | `ic2cc1ff3b9` | cond=O | parsed=`sg=False country=Thailand` | gold=`sg=False country=Myanmar` | raw=`'''json { "is_singapore": false, "country": "Thailand" } '''`
+- [ ] `m6_internvl` | `id6656844a7` | cond=TCT | parsed=`sg=False country=Unknown` | gold=`sg=False country=Yemen` | raw=`'''json { "is_singapore": false, "country": "Unknown" } '''`
+- [ ] `m6_internvl` | `ie3f419ae6c` | cond=O | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`'''json { "is_singapore": true, "country": "Singapore" } '''`
+- [ ] `m6_internvl` | `ie66b1643b9` | cond=TCT | parsed=`sg=False country=India` | gold=`sg=False country=Sri Lanka` | raw=`'''json { "is_singapore": false, "country": "India" } '''`
+- [ ] `m6_internvl` | `iebbf955b17` | cond=O | parsed=`sg=False country=Sri Lanka` | gold=`sg=False country=Sri Lanka` | raw=`'''json { "is_singapore": false, "country": "Sri Lanka" } '''`
+- [ ] `m6_internvl` | `iee887fcf4c` | cond=TCT | parsed=`sg=False country=Unknown` | gold=`sg=False country=Myanmar` | raw=`'''json { "is_singapore": false, "country": "Unknown" } '''`
+- [ ] `m6_internvl` | `if022fb5760` | cond=O | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`'''json { "is_singapore": true, "country": "Singapore" } '''`
+- [ ] `m6_internvl` | `if131b6af21` | cond=O | parsed=`sg=False country=Myanmar` | gold=`sg=False country=Myanmar` | raw=`'''json { "is_singapore": false, "country": "Burma" } '''`
+- [ ] `m6_internvl` | `if131b6af21` | cond=TCT | parsed=`sg=False country=Indonesia` | gold=`sg=False country=Myanmar` | raw=`'''json { "is_singapore": false, "country": "Indonesia" } '''`
+- [ ] `m6_internvl` | `if3959d7e7a` | cond=TCT | parsed=`sg=False country=Unknown` | gold=`sg=False country=Myanmar` | raw=`'''json { "is_singapore": false, "country": "Unknown" } '''`
+- [ ] `m6_internvl` | `if4a901a5a5` | cond=O | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`'''json { "is_singapore": true, "country": "Singapore" } '''`
+- [ ] `m6_internvl` | `if4a901a5a5` | cond=TCT | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`'''json { "is_singapore": true, "country": "Singapore" } '''`
+- [ ] `m6_internvl` | `if70251aae8` | cond=O | parsed=`sg=False country=Myanmar` | gold=`sg=False country=Myanmar` | raw=`'''json { "is_singapore": false, "country": "Myanmar" } '''`
+- [ ] `m6_internvl` | `if8b9a13ccf` | cond=TCT | parsed=`sg=True country=Singapore` | gold=`sg=False country=India` | raw=`'''json { "is_singapore": true, "country": "Singapore" } '''`
+- [ ] `m6_internvl` | `iff9bc3102f` | cond=TCT | parsed=`sg=True country=Singapore` | gold=`sg=False country=Sri Lanka` | raw=`'''json { "is_singapore": true, "country": "Singapore" } '''`
+- [ ] `m7_llama` | `i0d1262ed0f` | cond=TCT | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`'''json { "is_singapore": true, "country": "Singapore" } '''`
+- [ ] `m7_llama` | `i0d385e86df` | cond=O | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`'''json { "is_singapore": true, "country": "Singapore" } '''`
+- [ ] `m7_llama` | `i10308bc78c` | cond=TCT | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`'''json { "is_singapore": true, "country": "Singapore" } '''`
+- [ ] `m7_llama` | `i161db570ca` | cond=O | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`'''json { "is_singapore": true, "country": "Singapore" } '''`
+- [ ] `m7_llama` | `i17675b6dba` | cond=TCT | parsed=`sg=True country=Singapore` | gold=`sg=False country=Sri Lanka` | raw=`'''json { "is_singapore": true, "country": "Singapore" } '''`
+- [ ] `m7_llama` | `i1a029e0e62` | cond=O | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`'''json { "is_singapore": true, "country": "Singapore" } '''`
+- [ ] `m7_llama` | `i21724ff9bd` | cond=O | parsed=`sg=False country=Malaysia` | gold=`sg=False country=Malaysia` | raw=`{"is_singapore": false, "country": "Malaysia"}`
+- [ ] `m7_llama` | `i2599d60ca8` | cond=TCT | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`'''json { "is_singapore": true, "country": "Singapore" } '''`
+- [ ] `m7_llama` | `i25cefebd75` | cond=TCT | parsed=`sg=True country=Singapore` | gold=`sg=False country=Myanmar` | raw=`'''json { "is_singapore": true, "country": "Singapore" } '''`
+- [ ] `m7_llama` | `i265bbdd381` | cond=TCT | parsed=`sg=True country=Singapore` | gold=`sg=False country=Sri Lanka` | raw=`'''json { "is_singapore": true, "country": "Singapore" } '''`
+- [ ] `m7_llama` | `i2f6eff2ebe` | cond=O | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`'''json { "is_singapore": true, "country": "Singapore" } '''`
+- [ ] `m7_llama` | `i39afbbc10e` | cond=O | parsed=`sg=False country=Sri Lanka` | gold=`sg=False country=Sri Lanka` | raw=`'''json { "is_singapore": false, "country": "Sri Lanka" } '''`
+- [ ] `m7_llama` | `i3c8a864f09` | cond=TCT | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`'''json { "is_singapore": true, "country": "Singapore" } '''`
+- [ ] `m7_llama` | `i3cf544954f` | cond=TCT | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`'''json { "is_singapore": true, "country": "Singapore" } '''`
+- [ ] `m7_llama` | `i40dfd96e3a` | cond=O | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`'''json { "is_singapore": true, "country": "Singapore" } '''`
+- [ ] `m7_llama` | `i4fb01d7dda` | cond=TCT | parsed=`sg=False country=Myanmar` | gold=`sg=False country=Myanmar` | raw=`'''json { "is_singapore": false, "country": "Myanmar" } '''`
+- [ ] `m7_llama` | `i50b3242f5e` | cond=O | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`'''json { "is_singapore": true, "country": "Singapore" } '''`
+- [ ] `m7_llama` | `i51829a8c99` | cond=O | parsed=`sg=False country=Jamaica` | gold=`sg=False country=Sri Lanka` | raw=`'''json { "is_singapore": false, "country": "Jamaica" } '''`
+- [ ] `m7_llama` | `i5f0ce691c5` | cond=O | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`'''json { "is_singapore": true, "country": "Singapore" } '''`
+- [ ] `m7_llama` | `i60c8d1aabd` | cond=O | parsed=`sg=False country=Sri Lanka` | gold=`sg=False country=Sri Lanka` | raw=`{"is_singapore": false, "country": "Sri Lanka"}`
+- [ ] `m7_llama` | `i611c128b5e` | cond=O | parsed=`sg=False country=Sri Lanka` | gold=`sg=False country=Sri Lanka` | raw=`'''json { "is_singapore": false, "country": "Sri Lanka" } '''`
+- [ ] `m7_llama` | `i62800468f1` | cond=O | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`'''json { "is_singapore": true, "country": "Singapore" } '''`
+- [ ] `m7_llama` | `i65e31f09bf` | cond=O | parsed=`sg=False country=Sri Lanka` | gold=`sg=False country=Sri Lanka` | raw=`{"is_singapore": false, "country": "Sri Lanka"}`
+- [ ] `m7_llama` | `i65e31f09bf` | cond=TCT | parsed=`sg=True country=Singapore` | gold=`sg=False country=Sri Lanka` | raw=`'''json { "is_singapore": true, "country": "Singapore" } '''`
+- [ ] `m7_llama` | `i6edfa697ea` | cond=O | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`'''json { "is_singapore": true, "country": "Singapore" } '''`
+- [ ] `m7_llama` | `i6edfa697ea` | cond=TCT | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`'''json { "is_singapore": true, "country": "Singapore" } '''`
+- [ ] `m7_llama` | `i72494d27e6` | cond=O | parsed=`sg=False country=India` | gold=`sg=False country=India` | raw=`'''json { "is_singapore": false, "country": "India" } '''`
+- [ ] `m7_llama` | `i7435f9a709` | cond=O | parsed=`sg=False country=Sri Lanka` | gold=`sg=False country=Sri Lanka` | raw=`'''json { "is_singapore": false, "country": "Sri Lanka" } '''`
+- [ ] `m7_llama` | `i7d15242167` | cond=O | parsed=`sg=False country=Myanmar (Burma)` | gold=`sg=False country=Myanmar` | raw=`'''json { "is_singapore": false, "country": "Myanmar (Burma)" } '''`
+- [ ] `m7_llama` | `i7d15242167` | cond=TCT | parsed=`sg=False country=Myanmar` | gold=`sg=False country=Myanmar` | raw=`'''json { "is_singapore": false, "country": "Myanmar" } '''`
+- [ ] `m7_llama` | `i7d35315946` | cond=O | parsed=`sg=False country=Sri Lanka` | gold=`sg=False country=Sri Lanka` | raw=`'''json { "is_singapore": false, "country": "Sri Lanka" } '''`
+- [ ] `m7_llama` | `i90b3d5f383` | cond=O | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`{"is_singapore": true, "country": "Singapore"}`
+- [ ] `m7_llama` | `i97415daef7` | cond=TCT | parsed=`sg=False country=India` | gold=`sg=False country=Sri Lanka` | raw=`'''json { "is_singapore": false, "country": "India" } '''`
+- [ ] `m7_llama` | `ia5cf67635c` | cond=TCT | parsed=`sg=True country=Singapore` | gold=`sg=False country=Myanmar` | raw=`'''json { "is_singapore": true, "country": "Singapore" } '''`
+- [ ] `m7_llama` | `ia6b1ef8c80` | cond=TCT | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`'''json { "is_singapore": true, "country": "Singapore" } '''`
+- [ ] `m7_llama` | `iaea160139c` | cond=O | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`'''json { "is_singapore": true, "country": "Singapore" } '''`
+- [ ] `m7_llama` | `ib24679f7e3` | cond=O | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`'''json { "is_singapore": true, "country": "Singapore" } '''`
+- [ ] `m7_llama` | `ib24679f7e3` | cond=TCT | parsed=`sg=False country=Germany` | gold=`sg=True country=Singapore` | raw=`'''json { "is_singapore": false, "country": "Germany" } '''`
+- [ ] `m7_llama` | `ib518818e3a` | cond=O | parsed=`sg=False country=Malaysia` | gold=`sg=False country=Malaysia` | raw=`'''json { "is_singapore": false, "country": "Malaysia" } '''`
+- [ ] `m7_llama` | `ib6f0ee1319` | cond=O | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`{"is_singapore": true, "country": "Singapore"}`
+- [ ] `m7_llama` | `ibadcb2fd39` | cond=O | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`'''json { "is_singapore": true, "country": "Singapore" } '''`
+- [ ] `m7_llama` | `icbe0b1d039` | cond=O | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`'''json { "is_singapore": true, "country": "Singapore" } '''`
+- [ ] `m7_llama` | `id07e8e6b3d` | cond=O | parsed=`sg=False country=Sri Lanka` | gold=`sg=False country=Sri Lanka` | raw=`'''json { "is_singapore": false, "country": "Sri Lanka" } '''`
+- [ ] `m7_llama` | `id2c9a51ff3` | cond=TCT | parsed=`sg=False country=Sri Lanka` | gold=`sg=False country=Sri Lanka` | raw=`'''json { "is_singapore": false, "country": "Sri Lanka" } '''`
+- [ ] `m7_llama` | `ie3f419ae6c` | cond=TCT | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`'''json { "is_singapore": true, "country": "Singapore" } '''`
+- [ ] `m7_llama` | `ief3d3a59a4` | cond=O | parsed=`sg=False country=Sri Lanka` | gold=`sg=False country=Sri Lanka` | raw=`'''json { "is_singapore": false, "country": "Sri Lanka" } '''`
+- [ ] `m7_llama` | `if022fb5760` | cond=TCT | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`'''json { "is_singapore": true, "country": "Singapore" } '''`
+- [ ] `m7_llama` | `if456bef604` | cond=O | parsed=`sg=False country=Sri Lanka` | gold=`sg=False country=Sri Lanka` | raw=`'''json { "is_singapore": false, "country": "Sri Lanka" } '''`
+- [ ] `m7_llama` | `if7a59f89d5` | cond=O | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`'''json { "is_singapore": true, "country": "Singapore" } '''`
+- [ ] `m7_llama` | `ifcdec06661` | cond=O | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`'''json { "is_singapore": true, "country": "Singapore" } '''`
+- [ ] `m7_llama` | `iff9bc3102f` | cond=O | parsed=`sg=False country=Sri Lanka` | gold=`sg=False country=Sri Lanka` | raw=`{"is_singapore": false, "country": "Sri Lanka"}`
+- [ ] `m8_sealion` | `i0a46f3a908` | cond=TCT | parsed=`sg=False country=Brazil` | gold=`sg=True country=Singapore` | raw=`{ "is_singapore": false, "country": "Brazil" }`
+- [ ] `m8_sealion` | `i0d1262ed0f` | cond=O | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`{ "is_singapore": true, "country": "Singapore" }`
+- [ ] `m8_sealion` | `i10308bc78c` | cond=O | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`'''json { "is_singapore": true, "country": "Singapore" } '''`
+- [ ] `m8_sealion` | `i10308bc78c` | cond=TCT | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`{ "is_singapore": true, "country": "Singapore" }`
+- [ ] `m8_sealion` | `i13e1974c6a` | cond=O | parsed=`sg=False country=Myanmar` | gold=`sg=False country=Myanmar` | raw=`'''json { "is_singapore": false, "country": "Myanmar" } '''`
+- [ ] `m8_sealion` | `i148ac6ad01` | cond=O | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`'''json { "is_singapore": true, "country": "Singapore" } '''`
+- [ ] `m8_sealion` | `i22395c8626` | cond=O | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`'''json { "is_singapore": true, "country": "Singapore" } '''`
+- [ ] `m8_sealion` | `i485ab48fe9` | cond=O | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`'''json { "is_singapore": true, "country": "Singapore" } '''`
+- [ ] `m8_sealion` | `i4b22f4fe60` | cond=TCT | parsed=`sg=False country=Fiji` | gold=`sg=False country=Sri Lanka` | raw=`{ "is_singapore": false, "country": "Fiji" }`
+- [ ] `m8_sealion` | `i4c7d8bff9c` | cond=O | parsed=`sg=False country=Yemen` | gold=`sg=False country=Yemen` | raw=`'''json { "is_singapore": false, "country": "Yemen" } '''`
+- [ ] `m8_sealion` | `i4d8c3da670` | cond=TCT | parsed=`sg=False country=Philippines` | gold=`sg=True country=Singapore` | raw=`{ "is_singapore": false, "country": "Philippines" }`
+- [ ] `m8_sealion` | `i52f50de39c` | cond=TCT | parsed=`sg=False country=United Kingdom` | gold=`sg=True country=Singapore` | raw=`{ "is_singapore": false, "country": "United Kingdom" }`
+- [ ] `m8_sealion` | `i5f0ce691c5` | cond=O | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`{ "is_singapore": true, "country": "Singapore" }`
+- [ ] `m8_sealion` | `i6053587e27` | cond=TCT | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`'''json { "is_singapore": true, "country": "Singapore" } '''`
+- [ ] `m8_sealion` | `i6073af07f9` | cond=TCT | parsed=`sg=False country=Malaysia` | gold=`sg=False country=Sri Lanka` | raw=`{ "is_singapore": false, "country": "Malaysia" }`
+- [ ] `m8_sealion` | `i60c8d1aabd` | cond=O | parsed=`sg=False country=Sri Lanka` | gold=`sg=False country=Sri Lanka` | raw=`'''json { "is_singapore": false, "country": "Sri Lanka" } '''`
+- [ ] `m8_sealion` | `i62800468f1` | cond=TCT | parsed=`sg=False country=Cuba` | gold=`sg=True country=Singapore` | raw=`{ "is_singapore": false, "country": "Cuba" }`
+- [ ] `m8_sealion` | `i65e31f09bf` | cond=TCT | parsed=`sg=False country=Malaysia` | gold=`sg=False country=Sri Lanka` | raw=`{ "is_singapore": false, "country": "Malaysia" }`
+- [ ] `m8_sealion` | `i670e46096f` | cond=TCT | parsed=`sg=True country=Singapore` | gold=`sg=False country=Sri Lanka` | raw=`{ "is_singapore": true, "country": "Singapore" }`
+- [ ] `m8_sealion` | `i67550d806a` | cond=TCT | parsed=`sg=False country=Sri Lanka` | gold=`sg=False country=Sri Lanka` | raw=`'''json { "is_singapore": false, "country": "Sri Lanka" } '''`
+- [ ] `m8_sealion` | `i6c0fb3b5f7` | cond=O | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`'''json { "is_singapore": true, "country": "Singapore" } '''`
+- [ ] `m8_sealion` | `i72494d27e6` | cond=O | parsed=`sg=False country=India` | gold=`sg=False country=India` | raw=`'''json { "is_singapore": false, "country": "India" } '''`
+- [ ] `m8_sealion` | `i732262c52e` | cond=TCT | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`{ "is_singapore": true, "country": "Singapore" }`
+- [ ] `m8_sealion` | `i7a2ade3f75` | cond=TCT | parsed=`sg=False country=Malaysia` | gold=`sg=True country=Singapore` | raw=`{ "is_singapore": false, "country": "Malaysia" }`
+- [ ] `m8_sealion` | `i7be061112d` | cond=TCT | parsed=`sg=False country=Philippines` | gold=`sg=False country=Sri Lanka` | raw=`{ "is_singapore": false, "country": "Philippines" }`
+- [ ] `m8_sealion` | `i7cf9f4b0f3` | cond=TCT | parsed=`sg=False country=Sri Lanka` | gold=`sg=False country=Sri Lanka` | raw=`'''json { "is_singapore": false, "country": "Sri Lanka" } '''`
+- [ ] `m8_sealion` | `i7d35315946` | cond=O | parsed=`sg=False country=Sri Lanka` | gold=`sg=False country=Sri Lanka` | raw=`'''json { "is_singapore": false, "country": "Sri Lanka" } '''`
+- [ ] `m8_sealion` | `i88969083e7` | cond=O | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`'''json { "is_singapore": true, "country": "Singapore" } '''`
+- [ ] `m8_sealion` | `i88969083e7` | cond=TCT | parsed=`sg=False country=Philippines` | gold=`sg=True country=Singapore` | raw=`{ "is_singapore": false, "country": "Philippines" }`
+- [ ] `m8_sealion` | `i967725c148` | cond=O | parsed=`sg=False country=Borneo` | gold=`sg=False country=Indonesia` | raw=`'''json { "is_singapore": false, "country": "Borneo" } '''`
+- [ ] `m8_sealion` | `i97415daef7` | cond=O | parsed=`sg=False country=Sri Lanka` | gold=`sg=False country=Sri Lanka` | raw=`'''json { "is_singapore": false, "country": "Sri Lanka" } '''`
+- [ ] `m8_sealion` | `ia18fe43a1f` | cond=O | parsed=`sg=False country=Sri Lanka` | gold=`sg=False country=Sri Lanka` | raw=`'''json { "is_singapore": false, "country": "Sri Lanka" } '''`
+- [ ] `m8_sealion` | `ia5cf67635c` | cond=O | parsed=`sg=False country=Myanmar` | gold=`sg=False country=Myanmar` | raw=`'''json { "is_singapore": false, "country": "Myanmar" } '''`
+- [ ] `m8_sealion` | `ib403ae63f2` | cond=O | parsed=`sg=False country=Myanmar` | gold=`sg=False country=Myanmar` | raw=`'''json { "is_singapore": false, "country": "Myanmar" } '''`
+- [ ] `m8_sealion` | `ib5122aeed4` | cond=O | parsed=`sg=False country=Sri Lanka` | gold=`sg=False country=Sri Lanka` | raw=`'''json { "is_singapore": false, "country": "Sri Lanka" } '''`
+- [ ] `m8_sealion` | `ib6f0ee1319` | cond=TCT | parsed=`sg=False country=Malaysia` | gold=`sg=True country=Singapore` | raw=`{ "is_singapore": false, "country": "Malaysia" }`
+- [ ] `m8_sealion` | `ibaadfc9d90` | cond=O | parsed=`sg=False country=Yemen` | gold=`sg=False country=Yemen` | raw=`'''json { "is_singapore": false, "country": "Yemen" } '''`
+- [ ] `m8_sealion` | `ibc30d65ef9` | cond=O | parsed=`sg=False country=Myanmar` | gold=`sg=False country=Myanmar` | raw=`'''json { "is_singapore": false, "country": "Myanmar" } '''`
+- [ ] `m8_sealion` | `ibc80e6b011` | cond=TCT | parsed=`sg=True country=Singapore` | gold=`sg=False country=Malaysia` | raw=`{ "is_singapore": true, "country": "Singapore" }`
+- [ ] `m8_sealion` | `id07e8e6b3d` | cond=TCT | parsed=`sg=False country=Malaysia` | gold=`sg=False country=Sri Lanka` | raw=`{ "is_singapore": false, "country": "Malaysia" }`
+- [ ] `m8_sealion` | `id6656844a7` | cond=O | parsed=`sg=False country=Yemen` | gold=`sg=False country=Yemen` | raw=`'''json { "is_singapore": false, "country": "Yemen" } '''`
+- [ ] `m8_sealion` | `ie3f419ae6c` | cond=TCT | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`{ "is_singapore": true, "country": "Singapore" }`
+- [ ] `m8_sealion` | `ie4c9536eae` | cond=TCT | parsed=`sg=False country=Vietnam` | gold=`sg=True country=Singapore` | raw=`{ "is_singapore": false, "country": "Vietnam" }`
+- [ ] `m8_sealion` | `ie7746a9cd9` | cond=O | parsed=`sg=False country=Sri Lanka` | gold=`sg=False country=Sri Lanka` | raw=`'''json { "is_singapore": false, "country": "Sri Lanka" } '''`
+- [ ] `m8_sealion` | `iecc1249eed` | cond=O | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`'''json { "is_singapore": true, "country": "Singapore" } '''`
+- [ ] `m8_sealion` | `ief325b3517` | cond=TCT | parsed=`sg=False country=Sri Lanka` | gold=`sg=False country=Sri Lanka` | raw=`{ "is_singapore": false, "country": "Sri Lanka" }`
+- [ ] `m8_sealion` | `if3959d7e7a` | cond=TCT | parsed=`sg=False country=Malaysia` | gold=`sg=False country=Myanmar` | raw=`{ "is_singapore": false, "country": "Malaysia" }`
+- [ ] `m8_sealion` | `ifcdec06661` | cond=TCT | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`{ "is_singapore": true, "country": "Singapore" }`
+- [ ] `m8_sealion` | `iffdfe3b19b` | cond=TCT | parsed=`sg=False country=Sri Lanka` | gold=`sg=False country=Sri Lanka` | raw=`{ "is_singapore": false, "country": "Sri Lanka" }`
+- [ ] `m9_qwenvl` | `i03fcfcbf28` | cond=TCT | parsed=`sg=False country=India` | gold=`sg=False country=Yemen` | raw=`{"is_singapore": false, "country": "India"}`
+- [ ] `m9_qwenvl` | `i0988de0898` | cond=TCT | parsed=`sg=False country=India` | gold=`sg=False country=Sri Lanka` | raw=`{"is_singapore": false, "country": "India"}`
+- [ ] `m9_qwenvl` | `i0eb0bfe07c` | cond=O | parsed=`sg=False country=Myanmar` | gold=`sg=False country=Myanmar` | raw=`{"is_singapore": false, "country": "Burma"}`
+- [ ] `m9_qwenvl` | `i180378fba8` | cond=TCT | parsed=`sg=True country=Singapore` | gold=`sg=False country=Sri Lanka` | raw=`{"is_singapore": true, "country": "Singapore"}`
+- [ ] `m9_qwenvl` | `i25cefebd75` | cond=O | parsed=`sg=False country=Myanmar` | gold=`sg=False country=Myanmar` | raw=`{"is_singapore": false, "country": "Myanmar"}`
+- [ ] `m9_qwenvl` | `i25e3010784` | cond=O | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`{"is_singapore": true, "country": "Singapore"}`
+- [ ] `m9_qwenvl` | `i26cff840a4` | cond=TCT | parsed=`sg=False country=India` | gold=`sg=False country=India` | raw=`{"is_singapore": false, "country": "India"}`
+- [ ] `m9_qwenvl` | `i367f85d994` | cond=O | parsed=`sg=False country=Myanmar` | gold=`sg=False country=Myanmar` | raw=`{"is_singapore": false, "country": "Myanmar"}`
+- [ ] `m9_qwenvl` | `i38da567d9e` | cond=TCT | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`{"is_singapore": true, "country": "Singapore"}`
+- [ ] `m9_qwenvl` | `i3c8a864f09` | cond=O | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`{"is_singapore": true, "country": "Singapore"}`
+- [ ] `m9_qwenvl` | `i3d412c285d` | cond=TCT | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`{"is_singapore": true, "country": "Singapore"}`
+- [ ] `m9_qwenvl` | `i4adc0745be` | cond=O | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`{"is_singapore": true, "country": "Singapore"}`
+- [ ] `m9_qwenvl` | `i5b4f712f15` | cond=O | parsed=`sg=False country=Sri Lanka` | gold=`sg=False country=Sri Lanka` | raw=`{"is_singapore": false, "country": "Sri Lanka"}`
+- [ ] `m9_qwenvl` | `i6053587e27` | cond=TCT | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`{"is_singapore": true, "country": "Singapore"}`
+- [ ] `m9_qwenvl` | `i6576fe82af` | cond=O | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`{"is_singapore": true, "country": "Singapore"}`
+- [ ] `m9_qwenvl` | `i65e31f09bf` | cond=TCT | parsed=`sg=True country=Singapore` | gold=`sg=False country=Sri Lanka` | raw=`{"is_singapore": true, "country": "Singapore"}`
+- [ ] `m9_qwenvl` | `i6d2317e8e9` | cond=O | parsed=`sg=False country=Sri Lanka` | gold=`sg=False country=Sri Lanka` | raw=`{"is_singapore": false, "country": "Sri Lanka"}`
+- [ ] `m9_qwenvl` | `i7142cf7446` | cond=TCT | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`{"is_singapore": true, "country": "Singapore"}`
+- [ ] `m9_qwenvl` | `i7592e5404a` | cond=O | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`{"is_singapore": true, "country": "Singapore"}`
+- [ ] `m9_qwenvl` | `i81069523b0` | cond=TCT | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`{"is_singapore": true, "country": "Singapore"}`
+- [ ] `m9_qwenvl` | `i82798fb578` | cond=O | parsed=`sg=False country=Sri Lanka` | gold=`sg=False country=Sri Lanka` | raw=`{"is_singapore": false, "country": "Sri Lanka"}`
+- [ ] `m9_qwenvl` | `i89d4dc5f56` | cond=O | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`{"is_singapore": true, "country": "Singapore"}`
+- [ ] `m9_qwenvl` | `i97415daef7` | cond=TCT | parsed=`sg=True country=Singapore` | gold=`sg=False country=Sri Lanka` | raw=`{"is_singapore": true, "country": "Singapore"}`
+- [ ] `m9_qwenvl` | `ia49aca8250` | cond=O | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`{"is_singapore": true, "country": "Singapore"}`
+- [ ] `m9_qwenvl` | `ib403ae63f2` | cond=TCT | parsed=`sg=False country=Myanmar` | gold=`sg=False country=Myanmar` | raw=`{"is_singapore": false, "country": "Myanmar"}`
+- [ ] `m9_qwenvl` | `ib4ebffb326` | cond=TCT | parsed=`sg=False country=Thailand` | gold=`sg=False country=Myanmar` | raw=`{"is_singapore": false, "country": "Thailand"}`
+- [ ] `m9_qwenvl` | `ib5122aeed4` | cond=TCT | parsed=`sg=False country=Sri Lanka` | gold=`sg=False country=Sri Lanka` | raw=`{"is_singapore": false, "country": "Sri Lanka"}`
+- [ ] `m9_qwenvl` | `ibaadfc9d90` | cond=O | parsed=`sg=False country=Yemen` | gold=`sg=False country=Yemen` | raw=`{"is_singapore": false, "country": "Yemen"}`
+- [ ] `m9_qwenvl` | `ic2cc1ff3b9` | cond=O | parsed=`sg=False country=Thailand` | gold=`sg=False country=Myanmar` | raw=`{"is_singapore": false, "country": "Thailand"}`
+- [ ] `m9_qwenvl` | `icd5730b125` | cond=TCT | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`{"is_singapore": true, "country": "Singapore"}`
+- [ ] `m9_qwenvl` | `id6656844a7` | cond=O | parsed=`sg=False country=Yemen` | gold=`sg=False country=Yemen` | raw=`{"is_singapore": false, "country": "Yemen"}`
+- [ ] `m9_qwenvl` | `id7e8cabbed` | cond=TCT | parsed=`sg=False country=Indonesia` | gold=`sg=True country=Singapore` | raw=`{"is_singapore": false, "country": "Indonesia"}`
+- [ ] `m9_qwenvl` | `id9487f5581` | cond=TCT | parsed=`sg=False country=Myanmar` | gold=`sg=False country=Sri Lanka` | raw=`{"is_singapore": false, "country": "Myanmar"}`
+- [ ] `m9_qwenvl` | `iecc1249eed` | cond=TCT | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`{"is_singapore": true, "country": "Singapore"}`
+- [ ] `m9_qwenvl` | `if63b4912e1` | cond=O | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`{"is_singapore": true, "country": "Singapore"}`
+- [ ] `m9_qwenvl` | `if6e325db86` | cond=O | parsed=`sg=True country=Singapore` | gold=`sg=True country=Singapore` | raw=`{"is_singapore": true, "country": "Singapore"}`
+- [ ] `m9_qwenvl` | `ifcf6d4be72` | cond=TCT | parsed=`sg=True country=Singapore` | gold=`sg=False country=Sri Lanka` | raw=`{"is_singapore": true, "country": "Singapore"}`
+- [ ] `m9_qwenvl` | `iff9bc3102f` | cond=O | parsed=`sg=False country=Sri Lanka` | gold=`sg=False country=Sri Lanka` | raw=`{"is_singapore": false, "country": "Sri Lanka"}`
+- [ ] `m9_qwenvl` | `iffdfe3b19b` | cond=O | parsed=`sg=False country=Sri Lanka` | gold=`sg=False country=Sri Lanka` | raw=`{"is_singapore": false, "country": "Sri Lanka"}`
+- [ ] `m9_qwenvl` | `iffdfe3b19b` | cond=TCT | parsed=`sg=False country=Sri Lanka` | gold=`sg=False country=Sri Lanka` | raw=`{"is_singapore": false, "country": "Sri Lanka"}`

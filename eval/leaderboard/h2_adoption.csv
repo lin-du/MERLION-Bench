@@ -1,0 +1,3 @@
+test,models,n_paired_items,estimate_pp,ci95,ci_excludes_0
+prespecified_contrast_dadoption,m1_gpt - m8_sealion,348.0,-2.0,"[-9.7,5.7]",False
+heterogeneity_range_dadoption,max-min re-selected per resample over 8 panel models,,41.7,"[34.5,51.0]",True

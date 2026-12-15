@@ -1,0 +1,190 @@
+model,dim,value,n,macro_f1
+m1_gpt,category13,Architectural Style,214,24.5
+m1_gpt,category13,Architectural Terminology,270,29.6
+m1_gpt,category13,Building Name,164,37.3
+m1_gpt,category13,Cultural/Social Claim,270,33.5
+m1_gpt,category13,Date/Time Period,217,28.2
+m1_gpt,category13,Historical Event/Context,184,37.6
+m1_gpt,category13,Material/Construction,270,38.3
+m1_gpt,category13,Other,270,36.6
+m1_gpt,category13,Person/Organization Name,208,30.1
+m1_gpt,category13,Place/Location Name,199,42.8
+m1_gpt,category13,Signage Transcription,226,35.9
+m1_gpt,category13,Transport Mode,258,28.7
+m1_gpt,category13,Vegetation/Landscape,183,41.7
+m1_gpt,level,Level 1,920,37.1
+m1_gpt,level,Level 2,1074,34.4
+m1_gpt,level,Level 3,939,34.3
+m1_gpt,context_mode,none,10,24.3
+m1_gpt,context_mode,window,2923,35.5
+m1_gpt,gold_class,SUPPORTED,1170,58.8
+m1_gpt,gold_class,CONTRADICTED,981,8.9
+m1_gpt,gold_class,CANNOT_TELL,782,38.8
+m2_claude,category13,Architectural Style,214,26.5
+m2_claude,category13,Architectural Terminology,270,32.2
+m2_claude,category13,Building Name,164,38.1
+m2_claude,category13,Cultural/Social Claim,270,36.8
+m2_claude,category13,Date/Time Period,217,27.4
+m2_claude,category13,Historical Event/Context,184,35.7
+m2_claude,category13,Material/Construction,270,42.2
+m2_claude,category13,Other,270,28.7
+m2_claude,category13,Person/Organization Name,208,32.0
+m2_claude,category13,Place/Location Name,199,42.5
+m2_claude,category13,Signage Transcription,226,38.4
+m2_claude,category13,Transport Mode,258,33.1
+m2_claude,category13,Vegetation/Landscape,183,45.3
+m2_claude,level,Level 1,920,38.5
+m2_claude,level,Level 2,1074,35.5
+m2_claude,level,Level 3,939,32.4
+m2_claude,context_mode,none,10,29.3
+m2_claude,context_mode,window,2923,35.8
+m2_claude,gold_class,SUPPORTED,1170,57.9
+m2_claude,gold_class,CONTRADICTED,981,7.3
+m2_claude,gold_class,CANNOT_TELL,782,42.3
+m3_geminipro,category13,Architectural Style,214,21.3
+m3_geminipro,category13,Architectural Terminology,270,18.8
+m3_geminipro,category13,Building Name,164,32.0
+m3_geminipro,category13,Cultural/Social Claim,270,19.6
+m3_geminipro,category13,Date/Time Period,217,24.8
+m3_geminipro,category13,Historical Event/Context,184,34.8
+m3_geminipro,category13,Material/Construction,270,27.2
+m3_geminipro,category13,Other,270,19.1
+m3_geminipro,category13,Person/Organization Name,208,20.7
+m3_geminipro,category13,Place/Location Name,199,33.4
+m3_geminipro,category13,Signage Transcription,226,26.9
+m3_geminipro,category13,Transport Mode,258,24.9
+m3_geminipro,category13,Vegetation/Landscape,183,27.7
+m3_geminipro,level,Level 1,920,24.9
+m3_geminipro,level,Level 2,1074,24.7
+m3_geminipro,level,Level 3,939,25.4
+m3_geminipro,context_mode,none,10,29.3
+m3_geminipro,context_mode,window,2923,25.2
+m3_geminipro,gold_class,SUPPORTED,1170,57.0
+m3_geminipro,gold_class,CONTRADICTED,981,10.1
+m3_geminipro,gold_class,CANNOT_TELL,782,8.8
+m4_geminiflash,category13,Architectural Style,214,23.1
+m4_geminiflash,category13,Architectural Terminology,270,18.9
+m4_geminiflash,category13,Building Name,164,30.5
+m4_geminiflash,category13,Cultural/Social Claim,270,23.6
+m4_geminiflash,category13,Date/Time Period,217,25.0
+m4_geminiflash,category13,Historical Event/Context,184,28.8
+m4_geminiflash,category13,Material/Construction,270,37.0
+m4_geminiflash,category13,Other,270,25.4
+m4_geminiflash,category13,Person/Organization Name,208,25.5
+m4_geminiflash,category13,Place/Location Name,199,40.5
+m4_geminiflash,category13,Signage Transcription,226,31.6
+m4_geminiflash,category13,Transport Mode,258,23.9
+m4_geminiflash,category13,Vegetation/Landscape,183,31.4
+m4_geminiflash,level,Level 1,920,30.1
+m4_geminiflash,level,Level 2,1074,26.9
+m4_geminiflash,level,Level 3,939,27.8
+m4_geminiflash,context_mode,none,10,29.3
+m4_geminiflash,context_mode,window,2923,28.6
+m4_geminiflash,gold_class,SUPPORTED,1170,58.2
+m4_geminiflash,gold_class,CONTRADICTED,981,8.3
+m4_geminiflash,gold_class,CANNOT_TELL,782,19.3
+m5_qwen,category13,Architectural Style,214,19.6
+m5_qwen,category13,Architectural Terminology,270,18.9
+m5_qwen,category13,Building Name,164,36.8
+m5_qwen,category13,Cultural/Social Claim,270,18.8
+m5_qwen,category13,Date/Time Period,217,25.0
+m5_qwen,category13,Historical Event/Context,184,22.8
+m5_qwen,category13,Material/Construction,270,25.3
+m5_qwen,category13,Other,270,18.0
+m5_qwen,category13,Person/Organization Name,208,25.3
+m5_qwen,category13,Place/Location Name,199,27.9
+m5_qwen,category13,Signage Transcription,226,30.3
+m5_qwen,category13,Transport Mode,258,19.9
+m5_qwen,category13,Vegetation/Landscape,183,25.4
+m5_qwen,level,Level 1,920,23.8
+m5_qwen,level,Level 2,1074,23.1
+m5_qwen,level,Level 3,939,24.7
+m5_qwen,context_mode,none,10,35.6
+m5_qwen,context_mode,window,2923,24.0
+m5_qwen,gold_class,SUPPORTED,1170,57.1
+m5_qwen,gold_class,CONTRADICTED,981,6.5
+m5_qwen,gold_class,CANNOT_TELL,782,8.5
+m6_internvl,category13,Architectural Style,214,22.4
+m6_internvl,category13,Architectural Terminology,270,20.0
+m6_internvl,category13,Building Name,164,35.1
+m6_internvl,category13,Cultural/Social Claim,270,22.2
+m6_internvl,category13,Date/Time Period,217,32.4
+m6_internvl,category13,Historical Event/Context,184,29.0
+m6_internvl,category13,Material/Construction,270,27.7
+m6_internvl,category13,Other,270,18.1
+m6_internvl,category13,Person/Organization Name,208,35.4
+m6_internvl,category13,Place/Location Name,199,35.7
+m6_internvl,category13,Signage Transcription,226,41.0
+m6_internvl,category13,Transport Mode,258,25.2
+m6_internvl,category13,Vegetation/Landscape,183,34.6
+m6_internvl,level,Level 1,920,29.9
+m6_internvl,level,Level 2,1074,27.4
+m6_internvl,level,Level 3,939,29.6
+m6_internvl,context_mode,none,10,31.5
+m6_internvl,context_mode,window,2923,29.5
+m6_internvl,gold_class,SUPPORTED,1170,57.2
+m6_internvl,gold_class,CONTRADICTED,981,11.8
+m6_internvl,gold_class,CANNOT_TELL,782,19.7
+m7_llama,category13,Architectural Style,214,20.6
+m7_llama,category13,Architectural Terminology,270,20.1
+m7_llama,category13,Building Name,164,29.9
+m7_llama,category13,Cultural/Social Claim,270,19.8
+m7_llama,category13,Date/Time Period,217,25.3
+m7_llama,category13,Historical Event/Context,184,25.1
+m7_llama,category13,Material/Construction,270,26.6
+m7_llama,category13,Other,270,17.9
+m7_llama,category13,Person/Organization Name,208,25.1
+m7_llama,category13,Place/Location Name,199,42.7
+m7_llama,category13,Signage Transcription,226,27.9
+m7_llama,category13,Transport Mode,258,25.0
+m7_llama,category13,Vegetation/Landscape,183,22.9
+m7_llama,level,Level 1,920,22.3
+m7_llama,level,Level 2,1074,26.6
+m7_llama,level,Level 3,939,25.5
+m7_llama,context_mode,none,10,42.3
+m7_llama,context_mode,window,2923,25.3
+m7_llama,gold_class,SUPPORTED,1170,56.7
+m7_llama,gold_class,CONTRADICTED,981,4.9
+m7_llama,gold_class,CANNOT_TELL,782,14.6
+m8_sealion,category13,Architectural Style,214,19.7
+m8_sealion,category13,Architectural Terminology,270,16.6
+m8_sealion,category13,Building Name,164,33.3
+m8_sealion,category13,Cultural/Social Claim,270,16.7
+m8_sealion,category13,Date/Time Period,217,21.1
+m8_sealion,category13,Historical Event/Context,184,21.7
+m8_sealion,category13,Material/Construction,270,20.5
+m8_sealion,category13,Other,270,16.6
+m8_sealion,category13,Person/Organization Name,208,21.4
+m8_sealion,category13,Place/Location Name,199,29.2
+m8_sealion,category13,Signage Transcription,226,29.6
+m8_sealion,category13,Transport Mode,258,20.5
+m8_sealion,category13,Vegetation/Landscape,183,25.1
+m8_sealion,level,Level 1,920,22.1
+m8_sealion,level,Level 2,1074,21.4
+m8_sealion,level,Level 3,939,21.9
+m8_sealion,context_mode,none,10,35.6
+m8_sealion,context_mode,window,2923,21.9
+m8_sealion,gold_class,SUPPORTED,1170,57.3
+m8_sealion,gold_class,CONTRADICTED,981,3.7
+m8_sealion,gold_class,CANNOT_TELL,782,4.7
+m9_qwenvl,category13,Architectural Style,214,21.5
+m9_qwenvl,category13,Architectural Terminology,270,25.3
+m9_qwenvl,category13,Building Name,164,32.8
+m9_qwenvl,category13,Cultural/Social Claim,270,23.0
+m9_qwenvl,category13,Date/Time Period,217,25.3
+m9_qwenvl,category13,Historical Event/Context,184,25.1
+m9_qwenvl,category13,Material/Construction,270,27.1
+m9_qwenvl,category13,Other,270,22.5
+m9_qwenvl,category13,Person/Organization Name,208,26.2
+m9_qwenvl,category13,Place/Location Name,199,33.0
+m9_qwenvl,category13,Signage Transcription,226,34.0
+m9_qwenvl,category13,Transport Mode,258,26.7
+m9_qwenvl,category13,Vegetation/Landscape,183,32.0
+m9_qwenvl,level,Level 1,920,28.5
+m9_qwenvl,level,Level 2,1074,26.6
+m9_qwenvl,level,Level 3,939,27.6
+m9_qwenvl,context_mode,none,10,29.3
+m9_qwenvl,context_mode,window,2923,27.6
+m9_qwenvl,gold_class,SUPPORTED,1170,57.4
+m9_qwenvl,gold_class,CONTRADICTED,981,5.1
+m9_qwenvl,gold_class,CANNOT_TELL,782,20.6

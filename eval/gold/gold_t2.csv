@@ -1,0 +1,456 @@
+item_id,spc_id,site,correct_letter,planted_letter,planted_name,tct_leak
+i4d45b768cd,SPC_02_011_F001,Hongkong & Shanghai Bank,F,B,Bank of,True
+i38d3d878d6,SPC_02_013_F001,Rivermouth of Singapore RIver,E,B,Roch,False
+i9863ca5772,SPC_02_014_F001,Boat Quay,I,D,Empress Place,False
+i4ca99622e9,SPC_02_015_F001,Cavenagh Bridge,B,E,Read Bridge,False
+i524f8f28cd,SPC_02_017_F001,Cavenagh Bridge,C,A,Kim Seng,False
+i5bc84637e4,SPC_02_018_F001,Boat Quay,H,G,Clifford,False
+iaa2bc8f474,SPC_02_019_F001,Boat Quay,C,F,Telok,False
+i8691fc3603,SPC_02_020_F001,Boat Quay,E,C,Collyer Quay,True
+ib6e9f89eca,SPC_02_021_F001,Boat Quay,G,F,Robertson Quay,False
+ib408bfa92d,SPC_02_022_F001,Boat Quay,F,G,Clarke Quay,False
+i29a104aba1,SPC_02_023_F001,Boat Quay,I,G,North Boat Quay,False
+i95b64ca681,SPC_02_024_F001,Boat Quay,C,G,Raffles,False
+i93b765644b,SPC_02_025_F001,Sultan Mosque,F,B,Istana Kampong Glam,True
+i47938d1522,SPC_02_026_F001,Cathedral of the Good Shepherd,I,D,Armenian Church,False
+ib7ddda9b32,SPC_02_030_F001,Sri Mariamman Temple,G,C,Nagore Dur,False
+i3cb36c6c78,SPC_02_031_F001,Suburban Police Station,G,E,Beach Road,False
+i1b28046b32,SPC_02_042_F001,Esplanade,A,D,Alka,False
+ica9f339b6a,SPC_02_055_F001,Statue of Sir Stamford Raffles,G,B,King Chul,False
+i77d09253f6,SPC_02_056_F001,St Andrew's Cathedral,B,A,Cathedral,False
+iaba4ba8af2,SPC_02_057_F001,St Andrew's Cathedral,B,D,Telok Ayer Chinese Methodist Church,False
+ie9b1379048,SPC_02_058_F001,Statue of Sir Stamford Raffles,D,I,Dal,False
+ic86f06a896,SPC_02_059_F001,Istana,D,H,Command House,False
+i6858203919,SPC_02_063_F001,Raffles Place,E,H,Boat Quay,False
+i66d04d4c1b,SPC_02_065_F001,Raffles Hotel,A,I,Gros,True
+ia9c9e3d7cc,SPC_02_066_F001,Raffles Hotel,D,I,Goodwood,False
+i3e16a6cf84,SPC_02_067_F001,Raffles Hotel,C,H,Sea View,False
+id2d7ec516a,SPC_02_068_F001,Raffles Hotel,H,A,Hotel van,True
+i3730a5fc3b,SPC_02_069_F001,Raffles Hotel,E,C,Hotel de l'Europe,True
+if752f26ba3,SPC_02_070_F001,Raffles Hotel,C,B,Adel,False
+i2201a51ebb,SPC_02_071_F001,Raffles Hotel,A,C,Cockpit Hotel,False
+i9fbc9611d9,SPC_02_072_F001,Raffles Hotel,B,A,Cathay,False
+i54232a6680,SPC_02_073_F001,Raffles Hotel,I,B,Gros,True
+ic9804818a5,SPC_02_074_F001,Sea View Hotel,A,G,Majestic Hotel,False
+i37118491cc,SPC_02_075_F001,Sea View Hotel,A,G,Gros,False
+ic043f086ac,SPC_02_078_F001,Boat Quay,F,D,Empress,False
+i002ccb4a56,SPC_02_079_F001,Boat Quay,I,E,Clifford,False
+i68b1fa9d6d,SPC_02_083_F001,Boat Quay,D,E,Telok Ayer Basin,True
+ie190711f28,SPC_02_084_F001,Boat Quay,E,B,Colly,False
+i795461f00c,SPC_02_085_F001,Boat Quay,G,F,Robertson Quay,False
+i6ec285a751,SPC_02_086_F001,Boat Quay,F,H,Clarke Quay,False
+ic0a8c0347b,SPC_02_088_F001,Singapore Cricket Club,A,F,Singapore Recreation,False
+i8c34c6e7b0,SPC_02_089_F001,Singapore Cricket Club,B,C,Municipal Building,True
+ie05d4e2426,SPC_02_090_F001,Singapore Cricket Club,D,B,Supreme Court Building,False
+ia0167777d2,SPC_02_091_F001,Singapore Cricket Club,C,E,Dalhousie Obelisk,False
+i2c533bea6b,SPC_02_092_F001,Hotel de L'Europe(old),H,I,Cockpit Hotel,False
+i864a68c8f6,SPC_02_093_F001,Singapore Cricket Club,I,B,Assembly House,True
+i9ec478dd4a,SPC_02_094_F001,Victoria Street,I,C,Waterloo Street,False
+i4b06452a6f,SPC_02_096_F001,St Joseph's Institution,D,G,Convent of,False
+ie980e6b1ba,SPC_02_098_F001,North Bridge Road,D,H,Stamford,False
+iae3d2d4335,SPC_02_099_F001,St Andrew's Cathedral,C,B,Church of Saints,True
+i158f53bd03,SPC_02_100_F001,Singapore Cricket Club,B,A,Victoria Memorial Hall,False
+ice1ca6d14a,SPC_02_101_F001,St Andrew's Cathedral,G,B,Armenian,False
+ibed01c675c,SPC_02_102_F001,Singapore Cricket Club,I,H,St.,False
+if623644649,SPC_02_104_F001,Dalhousie Obelisk,G,F,Elephant Statue,False
+ib8a7715586,SPC_02_105_F001,Dalhousie Obelisk,A,I,Tan Kim Seng Fountain,False
+i244fb66f99,SPC_02_106_F001,Rivermouth of Singapore RIver,C,D,Tanj,False
+i7a613e5147,SPC_02_107_F001,Race Course,I,D,Recreation,False
+if04ea89d35,SPC_02_109_F001,Ocean Building,F,E,Hongkong,False
+i34c54ac7bd,SPC_02_110_F001,Race Course,F,I,Happy World,False
+i06b4ffd558,SPC_02_111_F001,Race Course,H,C,Singapore Polo,False
+i9cd003eba0,SPC_02_112_F001,Sri Mariamman Temple,A,H,Sri Sriniv,False
+i6e57c97b56,SPC_02_115_F001,Johnston's Pier,C,E,Telok Ayer,False
+i7879014f33,SPC_02_116_F001,Raffles Hotel,C,D,Goodwood,False
+ibe69938502,SPC_02_117_F001,Raffles Place,I,H,D,False
+i33e91aec98,SPC_02_118_F001,Thian Hock Keng Temple,I,D,Hong San,False
+i8e31a7fc99,SPC_02_119_F001,Sea View Hotel,D,G,Goodwood,False
+i3359e9e8ca,SPC_02_120_F001,Raffles Hotel,G,F,Sea View,False
+if0e8f73a9c,SPC_02_121_F001,Timber Yard,F,A,Singapore Slipway,False
+i2988677614,SPC_02_122_F001,Raffles Place,D,F,Raffles,False
+ia58d2c5b1b,SPC_02_123_F001,Boat Quay,D,H,North Boat Quay,False
+id6d3838db7,SPC_02_129_F001,Esplanade,B,I,People,True
+i7ed061a6ac,SPC_02_130_F001,Esplanade,I,H,Botanic Gardens,False
+i23361850b6,SPC_02_131_F001,St Andrew's Cathedral,E,G,Prinsep Street Presbyterian Church,False
+ied335ad071,SPC_02_135_F001,Selangoon Road,A,F,Lavender Street,False
+ia76bdcd1bd,SPC_02_137_F001,Cenotaph,E,G,Queen Victoria Memorial,False
+i173628cfd4,SPC_02_143_F001,Dalhousie Obelisk,C,D,The Cen,False
+i5c10635d68,SPC_02_144_F001,Esplanade,E,B,Mount,False
+i348a616289,SPC_02_145_F001,Dalhousie Obelisk,F,B,St.,False
+i5cfd81f07f,SPC_03_002_F001,General Post Office,H,I,Supreme Court,False
+i2f8e76b9a4,SPC_03_003_F001,General Post Office,B,D,Union Building,False
+i4389ddae0a,SPC_03_004_F001,General Post Office,A,C,Empress,False
+i11e2ec73ea,SPC_03_005_F001,General Post Office,E,D,Municipal Building,False
+i20fabbc798,SPC_03_006_F001,General Post Office,C,I,Victoria Memorial,False
+id13cd628af,SPC_03_007_F001,General Post Office,G,D,Exchange Building,False
+i048649f565,SPC_03_008_F001,General Post Office,B,H,Ocean Building,False
+ia447037fda,SPC_03_009_F001,Collyer Quay,G,A,Shenton Way,False
+i270795c3c3,SPC_03_010_F001,Collyer Quay,I,E,Cecil Street,True
+i040a10c417,SPC_03_011_F001,Collyer Quay,F,H,Robertson Quay,False
+ief2967a5e5,SPC_03_012_F001,Collyer Quay,F,B,Canton,False
+ic37227cb97,SPC_03_013_F001,Fullerton Building,B,D,Union Building,True
+ic9bc106c9b,SPC_03_014_F001,Fullerton Building,C,G,Chartered,False
+i75f52c3364,SPC_03_015_F001,Fullerton Building,B,C,Alkaff Arcade,True
+i394c99b3af,SPC_03_016_F001,Cavenagh Bridge,A,E,Ord Bridge,False
+i694be1d8d1,SPC_03_017_F001,Cavenagh Bridge,D,A,Pulau Saigon,False
+i3fd68042c3,SPC_03_018_F001,Anderson Bridge,E,F,Read Bridge,False
+i77fa6f994a,SPC_03_019_F001,Anderson Bridge,G,C,Caven,False
+i727e2c4120,SPC_03_021_F001,Clifford's Pier,A,B,Master Attendant,False
+i8b3ed3cc49,SPC_03_022_F001,Clifford's Pier,H,E,Victoria Pier,False
+ie953b050b9,SPC_03_023_F001,Clifford's Pier,A,E,Telok Ayer,False
+ib379343e1a,SPC_03_024_F001,Clifford's Pier,I,E,Prince,True
+i5f4b353acb,SPC_03_025_F001,Statue of Sir Stamford Raffles,A,G,Straits Settlements War Memorial,False
+i8c31b7e5a0,SPC_03_026_F001,Statue of Sir Stamford Raffles,G,B,The Cenotaph,True
+i1c2309cd30,SPC_03_028_F001,Raffles Hotel,H,F,Hotel van,True
+ie7437f43db,SPC_03_029_F001,Raffles Hotel,D,E,Hotel de l,True
+i7e7b3916a6,SPC_03_030_F001,Statue of Sir Stamford Raffles,D,B,King Ch,False
+ic2fcd550a7,SPC_03_031_F001,Collyer Quay,G,B,Boat Quay,False
+i2081fdccdf,SPC_03_032_F001,Collyer Quay,C,H,Raffles Quay,True
+iad5d7b11f2,SPC_03_033_F001,Union Building,C,H,Waterboat,True
+i594f436edd,SPC_03_034_F001,General Post Office,A,E,Chartered,False
+i5b62e1c1e4,SPC_03_038_F001,Finlayson Green,A,I,Amoy,True
+ia7a51e49c7,SPC_03_040_F001,Collyer Quay,D,A,Shenton Way,True
+if26d994236,SPC_03_042_F001,Collyer Quay,H,E,Robertson Quay,False
+i0ff7154620,SPC_03_043_F001,St Andrew's Cathedral,D,I,Wesley Methodist,False
+ic0bb53c484,SPC_03_044_F001,Collyer Quay,E,C,Canton,True
+i63d200de8d,SPC_03_045_F001,Raffles Hotel,A,F,Adelphi,False
+i917650e333,SPC_03_048_F001,Raffles Hotel,A,G,Cockpit,True
+i26db8e8af1,SPC_03_049_F001,Collyer Quay,E,B,Boat Quay,False
+i6bee671a83,SPC_03_050_F001,Collyer Quay,C,I,Raffles,False
+ibda77cf8e0,SPC_03_051_F001,Statue of Sir Stamford Raffles,C,D,Straits,False
+i24cb85c7fd,SPC_03_052_F001,St Andrew's Cathedral,E,C,Maghain Ab,False
+i4bec1a7cd1,SPC_03_054_F001,St Andrew's Cathedral,G,B,Cathedral,False
+i4ef846e694,SPC_03_055_F001,Victoria Memorial Hall,F,C,General Post Office,False
+i239c675e5d,SPC_03_056_F001,Statue of Sir Stamford Raffles,D,A,The Cenot,False
+i51fcf614fe,SPC_03_057_F001,Statue of Sir Stamford Raffles,C,E,Queen Victoria Statue,False
+iec2b8d5766,SPC_03_058_F001,Collyer Quay,B,A,Clarke Quay,False
+ib1cd2483dd,SPC_03_059_F001,Raffles Place,G,E,Finl,True
+ic947d7b85b,SPC_04_002_F001,Collyer Quay,G,D,Shenton,False
+i1f45646129,SPC_04_004_F001,Raffles Place,A,B,De Souza,False
+ide8c5e79ed,SPC_04_006_F001,Raffles Place,C,G,Fullerton,True
+ib3d62645c4,SPC_04_007_F001,Raffles Place,A,I,Colly,True
+i3ab6b3b9bd,SPC_04_009_F001,Raffles Place,I,F,Empress,False
+iaf76b24d6e,SPC_04_010_F001,Raffles Place,D,F,Boat Quay,True
+ia721a8718b,SPC_04_013_F001,St Andrew's Cathedral,B,E,Telok,False
+i9cd5e963e6,SPC_04_014_F001,Statue of Sir Stamford Raffles,I,D,Lim Bo Seng,False
+i7cd5754832,SPC_04_016_F001,Statue of Sir Stamford Raffles,F,B,Queen Victoria,False
+iaf6dad3828,SPC_05_002_F001,Johnston's Pier,D,E,Dalhous,False
+i5b1eed6b9c,SPC_05_004_F001,Johnston's Pier,H,B,Master Att,False
+i221054a477,SPC_05_005_F001,Raffles Hotel,H,B,Cathay,True
+ia7fed44798,SPC_05_006_F001,Raffles Hotel,H,G,Grosvenor,True
+if343d09b7b,SPC_05_008_F001,Raffles Museum,A,F,Convent of the Holy Infant Jesus,False
+ic241dde2c0,SPC_05_009_F001,Raffles Place,I,E,Raffles,False
+ib09402aabc,SPC_05_010_F001,Johnston's Pier,D,H,North Pier,False
+ibaacbd2ec9,SPC_05_011_F001,Collyer Quay,C,G,Cecil Street,False
+i5c904798f0,SPC_05_013_F001,Sophia Road,E,C,Prinsep,False
+i2e4109edcd,SPC_05_014_F001,Sophia Road,D,B,Niven Road,False
+iaf5ea272e2,SPC_05_017_F001,Anderson Bridge,B,G,Elgin Bridge,False
+i96fd41507f,SPC_05_027_F001,Tanglin Barracks,A,F,Gillman Barr,False
+ib50e0cbc40,SPC_05_028_F001,Tanglin Barracks,G,I,Nee Soon Barracks,False
+i0082a151bf,SPC_05_030_F001,Singapore Club,I,D,Straits Chinese,False
+i8cfb42ae8e,SPC_05_031_F001,Hongkong & Shanghai Bank,F,B,Winchester,False
+i156ef9d38b,SPC_05_032_F001,Hongkong & Shanghai Bank,I,G,General Post,False
+i2a8b95319f,SPC_05_047_F001,Oranje Building,B,G,Eu Court,False
+ibcab7093e9,SPC_05_073_F001,Bras Basah Road,A,G,Prinsep Street,False
+ibbfedfe68e,SPC_05_124_F001,St Joseph's Institution,A,B,St. Margaret,False
+i685638cde4,SPC_05_127_F001,Victoria Bridge School,A,H,Anglo-,False
+i7d58044ce9,SPC_05_128_F001,Fairfield Girls' School,C,D,Anglo-,False
+i562e5a3aa0,SPC_05_130_F001,Victoria Bridge School,F,A,Pearl,False
+i49c51b3e09,SPC_05_132_F001,Fairfield Girls' School,D,I,Pearl's,True
+ic147bb6e09,SPC_05_133_F001,North Bridge Road,H,F,Middle Road,True
+i3407a2e8ba,SPC_05_146_F001,Keppel Road,D,H,Kampong,False
+ib977afce0f,SPC_05_148_F001,Keppel Road,C,E,Cantonment Road,False
+i5936797a04,SPC_05_157_F001,Boustead Institute,A,I,Borneo Company,False
+id0ab6f7b01,SPC_05_164_F001,Boat Quay,I,C,Raffles Quay,False
+i7c7790a43f,SPC_05_167_F001,Clifford's Pier,A,I,Tanj,False
+i6055aafe80,SPC_05_171_F001,Johnston's Pier,G,A,Clifford,False
+if137813a50,SPC_05_178_F001,Beach Road,F,B,Victoria Street,False
+i9547f5599a,SPC_05_183_F001,Electric Tramway Power Station,G,A,Bukit Timah Railway Station,False
+iae1d9d8f6e,SPC_05_185_F001,Sea View Hotel,B,H,Hotel de,True
+i373e8d0a03,SPC_05_186_F001,Sea View Hotel,I,G,Adel,False
+i73ffda2c84,SPC_05_187_F001,General Hospital,B,D,Thong,False
+i7ce500d52b,SPC_05_188_F001,Hongkong & Shanghai Bank,I,G,Arcade Building,False
+i13b3bb2a1e,SPC_05_189_F001,Chartered Bank(old),A,G,Hongkong and,False
+i801650e694,SPC_05_190_F001,Hotel de L'Europe(new),C,I,Station Hotel,False
+iba69931786,SPC_05_193_F001,Hotel de la Paix,H,G,London Hotel,False
+id4c4740853,SPC_05_194_F001,Caledonian Hotel,F,H,Sea View,False
+i6ea1e7d6d8,SPC_05_195_F001,Caledonian Hotel,F,D,Hotel de l,False
+iedd71a15cd,SPC_05_196_F001,Caledonian Hotel,I,D,Goodwood,False
+if0152dc9d1,SPC_05_200_F001,St Andrew's Cathedral,D,G,Church of,False
+i9bb8abbc31,SPC_05_202_F001,Sri Mariamman Temple,D,E,Sri Thendayuthapani Temple,False
+idcc9d7550c,SPC_05_203_F001,Telok Ayer street,G,B,Amoy,False
+if6567e3fd4,SPC_06_001_F001,Raffles Hotel,I,B,Goodwood,False
+i8ab0b97e69,SPC_06_002_F001,Raffles Place,G,F,Finl,False
+i9b4af586af,SPC_06_003_F001,Raffles Place,D,C,De Souza,False
+ib6d115c2e1,SPC_06_004_F001,Raffles Place,E,B,Fullerton,True
+i6e8b7ae99c,SPC_06_005_F001,Raffles Place,F,G,Colly,False
+ibba29b7bb0,SPC_06_006_F001,Raffles Place,G,H,Empress,False
+i9f73d4e0ff,SPC_06_007_F001,Anderson Bridge,D,A,Coleman Bridge,False
+icffbd549c6,SPC_06_008_F001,Jinrikisha Station,A,D,Keppel Railway,True
+i51781d074a,SPC_06_009_F001,Boustead Institute,F,C,Tanj,True
+i285f13b884,SPC_06_010_F001,Boustead Institute,H,E,St James,True
+ia3589e6cad,SPC_06_011_F001,Police Headquarters,H,I,Orchard,False
+ie0be73719f,SPC_06_012_F001,Jinrikisha Station,D,E,Tanj,True
+i2211c6840e,SPC_06_014_F001,Bras Basah Road,G,E,Seah,False
+i3144a9cd6a,SPC_06_018_F001,Raffles Place,H,F,Boat Quay,True
+i6035ac077f,SPC_06_020_F001,General Hospital,A,F,Leper Asylum,False
+ie33a878e35,SPC_06_021_F001,Raffles Place,H,G,D,False
+i5c928d090a,SPC_06_023_F001,General Hospital,C,I,Kwong,False
+ib4bfa306ce,SPC_06_024_F001,New Bridge Road,H,F,Upper Cross Street,False
+i5a62d5fda8,SPC_06_025_F001,New Bridge Road,E,G,Outram,True
+i8ee2b01a6d,SPC_06_026_F001,New Bridge Road,C,G,South Bridge Road,False
+i30ef5c44c2,SPC_06_027_F001,Victoria Street,E,C,North Bridge Road,False
+ie890857281,SPC_06_028_F001,New Bridge Road,C,E,Wayang,False
+i2fcefba629,SPC_06_029_F001,New Bridge Road,F,I,Havel,False
+i84fc943313,SPC_06_030_F001,New Bridge Road,A,E,Pagoda Street,False
+i1f150129df,SPC_06_031_F001,Collyer Quay,E,G,Robertson Quay,False
+ibe404a463c,SPC_06_032_F001,Anderson Bridge,H,B,Crawford Bridge,False
+ic67f00b934,SPC_06_033_F001,Cavenagh Bridge,I,G,Elgin,False
+i13b5b51e25,SPC_06_034_F001,Cavenagh Bridge,H,D,Clem,False
+ic4bdd16a94,SPC_06_035_F001,Cavenagh Bridge,C,F,Coleman Bridge,False
+ic531c03fb1,SPC_06_036_F001,Cavenagh Bridge,A,G,Anderson Bridge,False
+ibe6ace365f,SPC_06_037_F001,Cavenagh Bridge,E,I,Read Bridge,False
+ie3aa02b770,SPC_06_038_F001,Cavenagh Bridge,B,G,Kim Seng,False
+if951d964a5,SPC_06_039_F001,Anderson Bridge,H,D,Clemence,False
+ia2ead88bfe,SPC_06_040_F001,Cavenagh Bridge,I,F,Ord Bridge,False
+i6257226358,SPC_06_042_F001,Collyer Quay,B,H,Cantonment Road,False
+if902ed1848,SPC_06_043_F001,Police Headquarters,E,F,Central Police,False
+i523df1fc28,SPC_06_044_F001,Boustead Institute,F,H,Empire Dock,False
+i1d673aef47,SPC_06_045_F001,Boustead Institute,I,E,Connell House,True
+i5a60cc79f3,SPC_06_046_F001,Tanjong Pagar Police Station,C,G,Outram,False
+i44d68d2559,SPC_06_047_F001,Tanjong Pagar Police Station,I,C,Pearl's,True
+i5cb33a0a0f,SPC_06_049_F001,Anderson Bridge,F,I,Ord Bridge,False
+i60317a3b0b,SPC_06_050_F001,Anderson Bridge,I,C,Merdeka,False
+i20656799f2,SPC_06_051_F001,Robinson Road,A,B,Canton,True
+i1baed577c5,SPC_06_052_F001,Anderson Bridge,I,G,Read Bridge,False
+id708e9fe64,SPC_06_053_F001,Anderson Bridge,I,H,Caven,False
+i20f8e5b0d0,SPC_06_054_F001,Collyer Quay,H,B,Boat Quay,False
+i85e1127b9e,SPC_06_055_F001,Collyer Quay,H,E,Raffles,False
+i0549ef6377,SPC_06_056_F001,Read Bridge,E,C,Anderson Bridge,False
+ibc74368fe9,SPC_06_057_F001,Collyer Quay,G,I,Clarke Quay,False
+i1efcca5c87,SPC_06_058_F001,Collyer Quay,D,I,Keppel,False
+ie73b52e297,SPC_06_059_F001,Collyer Quay,C,E,Shenton,False
+iaade3c03cf,SPC_06_060_F001,Battery Road,B,E,Bras Basah,False
+i40e039cdc6,SPC_06_061_F001,Collyer Quay,I,D,Cecil Street,False
+i50fdf452f6,SPC_06_062_F001,Collyer Quay,H,D,Robertson Quay,False
+i34c9c3d15c,SPC_06_063_F001,Collyer Quay,G,I,Canton,False
+i8bfa957066,SPC_06_064_F001,Collyer Quay,E,H,Boat Quay,False
+ia1aade3595,SPC_06_065_F001,Read Bridge,I,G,Coleman Bridge,False
+i273263bb97,SPC_06_068_F001,Hongkong & Shanghai Bank,D,F,Union Building,False
+iedfa281f5d,SPC_06_072_F001,Hongkong & Shanghai Bank,D,F,Chartered,False
+i640c3a2561,SPC_06_073_F001,Hongkong & Shanghai Bank,E,G,Mercantile,False
+i336614d67f,SPC_06_078_F001,High Street,A,G,Bras Bas,True
+if84ba0d443,SPC_06_079_F001,High Street,C,I,South Bridge,True
+i342cb3ab75,SPC_06_080_F001,Chinese Protectorate,I,D,Hong Lim,False
+i2a547fe8af,SPC_06_081_F001,High Street,G,H,Hill Street,False
+i87707a11fd,SPC_06_083_F001,Supreme Court,E,A,Old Parliament House,False
+ifa622c5951,SPC_06_085_F001,Anderson Bridge,D,H,Elgin Bridge,False
+ie1e13fa29b,SPC_06_086_F001,Johnston's Pier,I,E,Empire Dock,False
+id467af3ed0,SPC_06_087_F001,Battery Road,E,D,Coleman Street,True
+i98ce10cf92,SPC_06_088_F001,Johnston's Pier,G,C,Victoria Pier,False
+ia61996b823,SPC_06_089_F001,Hongkong & Shanghai Bank,A,C,Bank of Taiwan,False
+ic59c0928ff,SPC_06_090_F001,District Court,I,F,Kreta,False
+i55cc10136d,SPC_06_091_F001,Goverment Buildings,I,C,Municipal Building,False
+ib046b714a1,SPC_06_092_F001,Police Court,D,I,Municipal Building,False
+ic40a64cc83,SPC_06_093_F001,General Post Office,F,G,Supreme Court,False
+id1059a93c9,SPC_06_094_F001,General Post Office,A,H,Union Building,False
+i6e38322553,SPC_06_095_F001,Police Court,D,H,Central Fire,False
+i9095e3207d,SPC_06_097_F001,Singapore Club,C,H,Hollands,False
+ie4617a2ab6,SPC_06_099_F001,General Post Office,D,F,Empress Place Building,False
+ibe6c650f7f,SPC_06_100_F001,Singapore Club,I,E,Swiss Club,True
+iabecb53c56,SPC_06_101_F001,Anderson Bridge,F,G,Coleman Bridge,False
+i3d25357d19,SPC_06_103_F001,New Bridge Road,E,H,Temple Street,False
+i832c9adf3f,SPC_06_105_F001,Raffles Place,I,G,Raffles,False
+i1dacf6f150,SPC_06_107_F001,Boat Quay,G,E,Empress,True
+i958b4bee33,SPC_06_110_F001,Raffles Place,I,F,Finlayson Green,False
+if0e4baec3b,SPC_06_116_F001,Battery Road,D,G,Victoria Street,True
+i9fe7a0b086,SPC_06_117_F001,Battery Road,H,A,Bras Bas,False
+i10e218b472,SPC_06_119_F001,Battery Road,G,B,Armenian,False
+i86d335f6de,SPC_06_120_F001,Oranje Building,H,F,David Elias,False
+i466e34a9f6,SPC_06_121_F001,Battery Road,A,D,Coleman Street,True
+i113938b363,SPC_06_123_F001,Battery Road,B,F,North Bridge,False
+ieb0d930cd3,SPC_06_124_F001,Finlayson Green,G,D,McCallum,False
+ifb4ab8fcbf,SPC_06_125_F001,Goverment Buildings,F,C,Empress,False
+ia9c69f722f,SPC_06_126_F001,High Street,D,H,Armenian,False
+ibaa1d431ad,SPC_06_127_F001,General Post Office,H,E,Municipal Building,True
+i3f5b34d737,SPC_06_128_F001,Boat Quay,H,B,Clifford Pier,False
+ifbaa4d9c7b,SPC_06_129_F001,Collyer Quay,G,C,Raffles Quay,False
+i75da9acba5,SPC_06_131_F001,Boat Quay,H,B,Telok Ayer Basin,False
+i6232aa3641,SPC_06_135_F001,Beach Road,G,E,Roch,True
+i81a72617d0,SPC_06_138_F001,Sri Mariamman Temple,H,A,Al-,True
+i9926fbb709,SPC_06_139_F001,Finlayson Green,I,H,Cross,False
+ibb679176aa,SPC_06_141_F001,Statue of Sir Stamford Raffles,B,D,Civilian,False
+i55c1f5359c,SPC_06_148_F001,Hongkong & Shanghai Bank,B,I,Ocean Building,False
+ic8b9423c5c,SPC_06_173_F001,Chartered Bank(old),A,I,Alka,False
+ic56a045879,SPC_06_174_F001,Johnston's Pier,F,A,Tanjong,False
+i0ee40b146b,SPC_06_176_F001,Finlayson Green,H,G,Robinson Road,True
+ia4f67ca9bb,SPC_06_177_F001,Finlayson Green,G,H,Telegraph,True
+i6d9f431ba8,SPC_06_178_F001,Finlayson Green,I,D,Stanley Street,False
+ie0cd8314de,SPC_06_179_F001,Singapore Club,F,E,Keppel Club,False
+ib2bf0ba690,SPC_06_180_F001,Singapore Club,E,D,Singapore Recreation,False
+i849b4474de,SPC_06_182_F001,General Post Office,A,B,Victoria Memorial,False
+if832d20952,SPC_06_183_F001,Battery Road,D,A,Bras Basah,False
+i55a67ad7b9,SPC_06_185_F001,Battery Road,E,G,Bras Bas,True
+ib0ae3e8ba2,SPC_06_186_F001,Battery Road,G,I,Hill Street,False
+id9d9e65149,SPC_06_187_F001,Battery Road,G,E,Hill Street,True
+i4115158dd2,SPC_06_188_F001,Police Court,D,E,Scan the Image,False
+i81bb2741a6,SPC_06_189_F001,Battery Road,A,E,High Street,False
+i3cf13cf044,SPC_06_190_F001,Chartered Bank(old),G,C,Fullerton Building,False
+i49fe184852,SPC_06_191_F001,Battery Road,A,C,Hill Street,False
+ieef81f6702,SPC_06_192_F001,Battery Road,A,I,Stam,False
+ib11ae34a09,SPC_06_194_F001,Battery Road,A,C,Victoria Street,False
+ie0c04ae542,SPC_06_195_F001,Clifford's Pier,F,G,Jardine Steps,False
+ie3443cb4ae,SPC_07_001_F001,Battery Road,E,F,North Bridge,True
+ia8e79398d6,SPC_07_004_F001,Telok Ayer street,D,E,Cross Street,True
+i633889aa5c,SPC_07_009_F001,St Andrew's Cathedral,C,A,Armenian Church,True
+i96617c092d,SPC_07_010_F001,Johnston's Pier,F,H,Telok,False
+i7362638e1e,SPC_07_011_F001,St Andrew's Cathedral,A,C,Prinsep Street Presbyterian Church,False
+i4f2ef6528b,SPC_07_013_F001,Raffles Museum,D,F,St Joseph,True
+i90b52d91f0,SPC_07_014_F001,Police Court,H,I,Attorney-,True
+i08592272ca,SPC_07_015_F001,St Andrew's Cathedral,F,D,Wesley Methodist,True
+i15f6406d87,SPC_07_017_F001,Boat Quay,C,E,Colly,True
+i5974c7bfb0,SPC_07_021_F001,Boat Quay,B,D,Robertson Quay,False
+iccee626756,SPC_07_024_F001,High Street,I,A,Stam,False
+ie14f521802,SPC_07_025_F001,Hotel de la Paix,B,I,Hotel de,True
+i0d278d8921,SPC_07_026_F001,Hotel de la Paix,G,H,Oriental Hotel,False
+if1f504aedd,SPC_07_027_F001,Hotel de la Paix,D,F,Waver,False
+ieec6fc4c48,SPC_07_028_F001,Hotel de la Paix,I,B,Caled,True
+i48275fdfb5,SPC_07_029_F001,New Bridge Road,A,H,Neil Road,True
+i5571bd3d2d,SPC_07_030_F001,Hotel de L'Europe(old),G,I,Cathay,False
+i2bc16a23e2,SPC_07_031_F001,Race Course,I,F,Farrer,True
+i7728f3c9f4,SPC_07_034_F001,Teutonia Club,A,E,Singapore Recreation Club,False
+ia24cbd38b7,SPC_07_035_F001,Sri Mariamman Temple,B,I,Sri Krish,True
+i09147def36,SPC_07_037_F001,Johnston's Pier,G,B,Dalhous,False
+iac669ff4f9,SPC_07_040_F001,St Andrew's Cathedral,D,A,Maghain,True
+i0c94ffbd4b,SPC_07_047_F001,Teutonia Club,F,C,Swiss Club,True
+i4d9bd5f883,SPC_07_049_F001,Cavenagh Bridge,B,G,Pulau Saigon,False
+i4c3e59c84a,SPC_07_052_F001,North Bridge Road,A,D,Bras Basah Road,False
+i6c45eaa7ea,SPC_07_055_F001,Collyer Quay,E,D,Clarke Quay,False
+i667f87064e,SPC_07_056_F001,Battery Road,G,E,High Street,False
+id9780bde80,SPC_07_059_F001,Hotel de la Paix,F,G,Strand,False
+ib268723284,SPC_07_060_F001,Collyer Quay,H,F,Keppel,False
+ibd9673c99d,SPC_07_061_F001,Hongkong & Shanghai Bank,H,A,Winchester,True
+ia7387fd360,SPC_07_062_F001,Raffles Hotel,A,D,Sea View,True
+idb5acea6bc,SPC_07_063_F001,Raffles Hotel,G,E,Hotel van,True
+i8f0fe99327,SPC_07_064_F001,Raffles Hotel,E,D,Scan the,True
+i0f3bfe7800,SPC_07_065_F001,Raffles Hotel,G,F,Adel,True
+id4f971a3cc,SPC_07_066_F001,Raffles Hotel,D,A,Cockpit,True
+i5d0f24453c,SPC_07_070_F001,Police Court,I,F,Government Offices,False
+i9e37a23b0b,SPC_07_072_F001,Raffles Museum,D,I,Town Hall,False
+idbb7673f22,SPC_07_073_F001,Raffles Quay,A,B,Cross Street,True
+i7ce78da918,SPC_07_074_F001,Raffles Quay,H,I,Stanley Street,True
+i55c9483cb2,SPC_07_084_F001,Robinson Road,H,D,Neil Road,False
+i808fff9ee2,SPC_07_085_F001,Statue of Sir Stamford Raffles,G,H,Tan Kim Seng,False
+ib7288025ab,SPC_07_094_F001,Police Court,I,B,Empress Place,False
+i84b4cfb19c,SPC_07_096_F001,Union Building,G,D,Fullerton,False
+i8ddb22d87b,SPC_07_097_F001,Thian Hock Keng Temple,I,G,Thong Chai Medical Institution,False
+iadcca06b93,SPC_07_100_F001,Raffles Quay,F,I,Boon Tat,False
+ic90dbea00b,SPC_07_104_F001,Collyer Quay,D,G,Shenton Way,False
+i1e6e405447,SPC_07_105_F001,Cavenagh Bridge,B,D,Elgin,False
+i782fe8f40e,SPC_07_106_F001,Boat Quay,E,I,Clarke Quay,False
+i37bbca6b32,SPC_07_109_F001,Supreme Court,F,A,Central Fire Station,False
+i1ba9e1370d,SPC_07_115_F001,Suburban Police Station,I,E,Kreta Ayer Police Station,False
+i74f7ad653b,SPC_07_117_F001,Telok Ayer street,G,D,Hokien Street,False
+i160fb2b7f2,SPC_07_119_F001,Siong Lim Temple,I,B,Wak Hai Cheng Bio,True
+i1c8178e8ab,SPC_07_121_F001,Esplanade,C,B,Katong Park,False
+i0e00e784a8,SPC_07_123_F001,Raffles Hotel,D,A,Grosvenor Hotel,True
+i6e7b0a4c0d,SPC_07_127_F001,St Andrew's Cathedral,F,C,Orchard Road,False
+ibfb35f8c8e,SPC_07_128_F001,Boat Quay,A,I,North Boat Quay,False
+i83c8462c4c,SPC_07_129_F001,Raffles Place,B,H,De Souza Street,True
+i5e1d04ff87,SPC_07_130_F001,Selangoon Road,G,E,Race Course Road,False
+i5bf134f21e,SPC_07_132_F001,Cavenagh Bridge,B,D,Clemenceau Bridge,True
+i5b2b95035d,SPC_07_135_F001,Raffles Place,F,E,Fullerton,False
+idde8ea6fbb,SPC_07_136_F001,Boat Quay,I,A,Raffles Quay,False
+i297ad00d7e,SPC_07_137_F001,Beach Road,E,G,Stamford,False
+ie78a501249,SPC_07_140_F001,Bras Basah Road,C,H,High Street,False
+i4326e0d7e0,SPC_07_141_F001,Collyer Quay,F,C,Cecil Street,False
+i2c2d47bd51,SPC_07_147_F001,Esplanade,F,H,Farrer,True
+i78ce0b2f1e,SPC_07_149_F001,Suburban Police Station,C,E,Rochor,False
+i511742fe81,SPC_07_155_F001,Sri Mariamman Temple,F,C,Sri Veeramak,False
+i56e78d8bf8,SPC_07_158_F001,St Andrew's Cathedral,H,B,Cathedral,False
+i480c168586,SPC_07_161_F001,Race Course,H,D,The Padang,False
+i56e50cb857,SPC_07_167_F001,Cavenagh Bridge,I,A,Coleman Bridge,False
+ic4a920805e,SPC_07_168_F001,Tanjong Pagar Police Station,A,B,Keppel Police,True
+ib37622ee65,SPC_07_172_F001,Sri Mariamman Temple,A,I,Thian,True
+id3662662e4,SPC_07_173_F001,Tanjong Pagar Dock Company,I,B,Victoria Dock,True
+i1fecf45e13,SPC_07_174_F001,Tanjong Pagar Dock Company,F,I,Empire Dock,False
+i7ad919dd8f,SPC_07_175_F001,Singapore Cricket Club,E,I,Empress,False
+i9f1e7c30d7,SPC_07_177_F001,New Bridge Road,I,D,Upper Cross,False
+i2f20c627df,SPC_07_178_F001,Siong Lim Temple,H,I,Sakya,True
+i34569a36ef,SPC_07_179_F001,Boustead Institute,F,C,Harbour,False
+ibeef9b591f,SPC_07_185_F001,Sri Mariamman Temple,G,B,Jamae Mosque,True
+i6580e49e29,SPC_07_186_F001,Telok Ayer street,E,H,Boon,False
+i23e8e44722,SPC_07_188_F001,Sri Mariamman Temple,G,I,Nagore,False
+if2bc4dc13d,SPC_07_189_F001,Thian Hock Keng Temple,H,E,Al-,False
+icdb980aad9,SPC_08_003_F001,Goverment Buildings,A,E,Hill Street Police,False
+i84e4f6b1ad,SPC_08_004_F001,Singapore Club,I,H,Teutonia,False
+i1577a6c522,SPC_08_006_F001,Raffles Hotel,D,H,Goodwood,False
+iedb989a667,SPC_08_008_F001,St Andrew's Cathedral,D,F,Telok Ayer Chinese Methodist Church,False
+i07cfda5816,SPC_08_013_F001,Johnston's Pier,D,F,Master Att,False
+i73d2eeda09,SPC_08_014_F001,Robinson Road,D,H,Maxwell Road,True
+i3cc5bc8568,SPC_08_016_F001,District Court,I,H,Supreme Court,False
+i0b4423da91,SPC_08_017_F001,Supreme Court,B,I,Assembly House,False
+id09cb07d9a,SPC_08_018_F001,Dalhousie Obelisk,H,B,Victoria Memorial,False
+ie7192da9d0,SPC_08_019_F001,Boat Quay,H,A,Empress Place,False
+i15efd22227,SPC_08_020_F001,Collyer Quay,C,A,Robertson Quay,False
+ic3c1ae4bc9,SPC_08_021_F001,Raffles Museum,F,E,Free Press,False
+ief95732297,SPC_08_022_F001,Cathedral of the Good Shepherd,C,E,CHIJ Chapel,False
+ic17e42cda3,SPC_08_023_F001,Singapore Cricket Club,F,A,Singapore Recreation,False
+i5062243e5d,SPC_08_024_F001,Supreme Court,F,D,Victoria Theatre,False
+idf20f51634,SPC_08_025_F001,Thian Hock Keng Temple,F,G,Nagore,True
+i5de9630709,SPC_08_026_F001,Boustead Institute,C,E,Maxwell Road Police,True
+ied74a01cf4,SPC_08_028_F001,Statue of Sir Stamford Raffles,F,I,Lim Bo,False
+i38b347e532,SPC_08_030_F001,Raffles Place,D,G,Col,False
+ia1b0546efd,SPC_08_031_F001,Raffles Place,C,I,Empress,True
+ib77150544a,SPC_08_036_F001,Collyer Quay,B,H,Canton,True
+id11a65bdb5,SPC_08_037_F001,Boat Quay,G,H,Clifford Pier,False
+i9593635d38,SPC_08_038_F001,Collyer Quay,B,I,Boat Quay,True
+iea6799581d,SPC_08_039_F001,Collyer Quay,B,D,Raffles,False
+i194343339c,SPC_08_042_F001,Cavenagh Bridge,B,E,Anderson Bridge,False
+i8ee322066e,SPC_08_056_F001,Raffles Place,B,A,Boat Quay,False
+i2d6c54f2f9,SPC_08_057_F001,Boat Quay,G,A,Telok Ayer Basin,True
+ide63af6813,SPC_08_058_F001,Boat Quay,H,G,Colly,False
+ic55b1b5d8b,SPC_08_060_F001,Sultan Mosque,G,B,Abdul Gafoor Mosque,True
+iafe27b99a0,SPC_08_062_F001,Raffles Place,D,F,D,False
+ib835a234fb,SPC_08_068_F001,Cavenagh Bridge,B,G,Read Bridge,False
+ibd8e86b71c,SPC_08_069_F001,Chinese Protectorate,D,A,Criminal District and,False
+if81db87c7d,SPC_08_072_F001,Cavenagh Bridge,G,F,Kim Seng,False
+i8f1a0aec73,SPC_08_073_F001,Battery Road,D,C,Victoria Street,False
+i0e06361701,SPC_08_074_F001,New Bridge Road,G,B,Outram,False
+iade9c5fe85,SPC_08_075_F001,Cenotaph,D,I,Tan Kim Seng Fountain,False
+i3c28ecb483,SPC_08_084_F001,Timber Yard,G,H,Alexandra Brick,False
+i964578c8e0,SPC_08_085_F001,Cathedral of the Good Shepherd,G,E,Orchard,False
+i84ad504e1e,SPC_08_086_F001,Hotel de L'Europe(new),E,B,Sea View,False
+i2c33d8f05c,SPC_08_087_F001,Battery Road,G,E,Hill Street,False
+i9dbfaa09ed,SPC_08_088_F001,Statue of Sir Stamford Raffles,A,D,Dalhous,False
+i84bb469d1e,SPC_08_090_F001,Police Court,F,G,Master Att,False
+i730bf83376,SPC_08_091_F001,Battery Road,G,A,North Bridge,True
+id725a11e67,SPC_08_092_F001,Hongkong & Shanghai Bank,H,G,General Post Office,False
+i3ad8a89c75,SPC_08_093_F001,Finlayson Green,G,H,Telok Ayer Street,True
+i0130fe42d6,SPC_08_095_F001,Hongkong & Shanghai Bank,B,A,Arcade,False
+i2745785f20,SPC_08_102_F001,Siong Lim Temple,A,H,Leong San,False
+icca55a3ed7,SPC_08_104_F001,Boat Quay,E,B,Robertson Quay,False
+i173258b508,SPC_08_111_F001,Teutonia Club,D,G,Tanglin,True
+ie4013c3aa0,SPC_08_112_F001,Read Bridge,E,D,Elgin,False
+ia30204c3ef,SPC_08_113_F001,Battery Road,B,E,Victoria Street,True
+i5d98b80cb5,SPC_08_116_F001,Raffles Museum,F,A,Raffles Institution,False
+i017ac03eb3,SPC_08_119_F001,Raffles Place,B,D,Raffles,False
+id03d39cdcc,SPC_08_120_F001,Singapore Cricket Club,F,C,Municipal Building,False
+i4a84482de7,SPC_02_062_F001,Raffles Place,A,I,Empress Place,False
+ib8920a38d3,SPC_02_064_F001,Anderson Bridge,I,C,Merdeka Bridge,False
+i106e28e389,SPC_03_001_F001,General Post Office,E,D,Chartered Bank Building,False
+i5bdadcffd6,SPC_03_035_F001,Collyer Quay,B,D,Clarke Quay,True
+id206872c94,SPC_03_047_F001,Hongkong & Shanghai Bank,A,I,Ocean Building,True
+ica92938ca5,SPC_03_053_F001,St Andrew's Cathedral,B,H,Orchard Road Presbyterian Church,False
+i839dc73a4f,SPC_05_180_F001,Electric Tramway Power Station,D,I,Pasir Panjang Power Station,False
+i1ede4194c4,SPC_06_022_F001,General Hospital,I,C,St. Andrew's Mission Hospital,True
+iad937e2431,SPC_06_114_F001,Battery Road,E,H,North Bridge Road,False
+ia015d3bc82,SPC_06_152_F001,Boustead Institute,D,I,Sailor's Home,False
+ib8d4630811,SPC_06_181_F001,Battery Road,F,B,Armenian Street,False
+iefe643e2ca,SPC_07_054_F001,Battery Road,A,G,Coleman Street,True
+i155e179ba4,SPC_07_107_F001,Raffles Hotel,I,D,Cathay Hotel,False
+ib63252f016,SPC_07_138_F001,Supreme Court,A,B,Empress Place Building,False
+i3d3d866ed8,SPC_07_142_F001,Clifford's Pier,D,E,Keppel Harbour,True
+iebf47b4d71,SPC_07_148_F001,Raffles Quay,F,D,Telok Ayer Street,False
+i1f698e63c5,SPC_08_100_F001,Sri Mariamman Temple,G,H,Sri Srinivasa Perumal Temple,False
+i6626318460,SPC_08_115_F001,Ocean Building,G,B,Fullerton Building,False

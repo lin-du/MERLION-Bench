@@ -1,0 +1,165 @@
+spc_id,n_tct_aa_signage,sample_quote,subset
+SPC_02_011_F001,3,...Erected by the Municipal Commis...,03SamePlace
+SPC_02_020_F001,1,51611,03SamePlace
+SPC_02_025_F001,4,BUS STOP,03SamePlace
+SPC_02_029_F001,2,Siglap,04Landscape
+SPC_02_061_F001,2,CHANGE ALLEY,02Streetview
+SPC_02_065_F001,1,RAFFLES HOTEL,03SamePlace
+SPC_02_068_F001,1,RAFFLES HOTEL,03SamePlace
+SPC_02_069_F001,2,"""OUT""",03SamePlace
+SPC_02_073_F001,3,"Telegrams, RAFFLES SINGAPORE",03SamePlace
+SPC_02_083_F001,2,-37,03SamePlace
+SPC_02_089_F001,1,TELEGRAPH,03SamePlace
+SPC_02_093_F001,4,GRAND HOTEL DE L'E...,03SamePlace
+SPC_02_099_F001,6,HOTEL DE L'EUROPE,03SamePlace
+SPC_02_103_F001,4,"""P"" (Parking)",01Architecture
+SPC_02_129_F001,4,SAILORS HOM[E],03SamePlace
+SPC_03_010_F001,1,...CO LTD,03SamePlace
+SPC_03_013_F001,2,FULLERTON (uncertain) / [illegible],03SamePlace
+SPC_03_015_F001,1,13 / 3 / 5,03SamePlace
+SPC_03_024_F001,1,"""S"" prefix",03SamePlace
+SPC_03_026_F001,1,S,03SamePlace
+SPC_03_028_F001,4,EL,03SamePlace
+SPC_03_029_F001,2,RAFF,03SamePlace
+SPC_03_032_F001,1,KH,03SamePlace
+SPC_03_033_F001,7,UNION BUILDING,03SamePlace
+SPC_03_035_F001,1,... HALL,03SamePlace
+SPC_03_038_F001,6,... & FOREIGN BIBLE SOCIETY,03SamePlace
+SPC_03_039_F001,3,...Kim Seng's donation towards the cost of the...,03SamePlace
+SPC_03_040_F001,3,THE P. & O. BANKING CORPORATION LTD.,03SamePlace
+SPC_03_044_F001,7,SETIA,03SamePlace
+SPC_03_047_F001,5,LLOYD'S REGISTER,03SamePlace
+SPC_03_048_F001,2,RAFFLES HOTEL,03SamePlace
+SPC_03_059_F001,2,"Singapore, Raffles Place.",03SamePlace
+SPC_04_006_F001,2,N.Y.K.,03SamePlace
+SPC_04_007_F001,11,ROBINSON & C...,03SamePlace
+SPC_04_010_F001,2,THE MERCANTILE BANK...,03SamePlace
+SPC_04_023_F001,2,66,06NotSingapore
+SPC_04_030_F001,1,NOTICE / [illegible] ARE PROHIBITED TO / [illegible] THIS PATH / [illegible] GAT,06NotSingapore
+SPC_04_054_F001,2,Rangoon,06NotSingapore
+SPC_04_063_F001,4,"""Ceylon, Colombo.""",06NotSingapore
+SPC_04_065_F001,2,CEYLON.,06NotSingapore
+SPC_04_066_F001,3,"W. L. H. Skeen & Co., Colombo & Kandy.",06NotSingapore
+SPC_04_067_F001,4,Colombo Breakwater.,06NotSingapore
+SPC_04_069_F001,4,QUEEN'S HOTEL,06NotSingapore
+SPC_04_071_F001,4,A. W. A. Plâté & Co.,06NotSingapore
+SPC_04_072_F001,8,A. W. A. Plâté & Co.,06NotSingapore
+SPC_04_073_F001,4,Galle,06NotSingapore
+SPC_04_074_F001,6,Bon souvenir / sincères salutations / J. [illegible],06NotSingapore
+SPC_04_075_F001,3,Nautch Girls,06NotSingapore
+SPC_04_076_F001,2,De Colombo,06NotSingapore
+SPC_04_077_F001,4,Greetings from Ceylon,06NotSingapore
+SPC_04_078_F001,10,...très humble...,06NotSingapore
+SPC_04_079_F001,3,Copyright :- The Colombo,06NotSingapore
+SPC_04_081_F001,3,Colombo,06NotSingapore
+SPC_04_105_F001,2,BOOKS AND STATIONERY,06NotSingapore
+SPC_04_113_F001,4,(A.W.A. PLATE & Co),06NotSingapore
+SPC_04_125_F001,2,...apura,06NotSingapore
+SPC_04_132_F001,2,"hand-drawn ""X""",06NotSingapore
+SPC_04_142_F001,5,RECOLLECTIONS,06NotSingapore
+SPC_05_003_F001,2,PRINTERS LTD,03SamePlace
+SPC_05_005_F001,2,RAFFLES HOTEL,03SamePlace
+SPC_05_006_F001,3,RAFFLES,03SamePlace
+SPC_05_044_F001,3,1910 - 1935,02Streetview
+SPC_05_045_F001,8,BUS STOP,02Streetview
+SPC_05_091_F001,1,"""5411""",01Architecture
+SPC_05_108_F001,7,HAPPY WORLD STADIUM,01Architecture
+SPC_05_109_F001,3,... NEW WORLD,01Architecture
+SPC_05_110_F001,2,"Bukit Timah Church, Singapore.",01Architecture
+SPC_05_117_F001,2,Singapore,01Architecture
+SPC_05_132_F001,3,EMPIRE,03SamePlace
+SPC_05_133_F001,8,repair of gramophones and watches,03SamePlace
+SPC_05_143_F001,1,Chinese Burial ground.,04Landscape
+SPC_05_181_F001,3,(...) ALI BABA / AND THE 40 ROBBERS,01Architecture
+SPC_05_185_F001,2,"SEA VIEW HOTEL-TANJONG KATONG, SINGAPORE.",03SamePlace
+SPC_06_004_F001,3,THE MERCANTILE BANK OF INDIA LTD,03SamePlace
+SPC_06_008_F001,1,1903,03SamePlace
+SPC_06_009_F001,1,... INSTITUT...,03SamePlace
+SPC_06_010_F001,1,625,03SamePlace
+SPC_06_012_F001,2,1903,03SamePlace
+SPC_06_013_F001,4,MELLIN'S FOOD,02Streetview
+SPC_06_018_F001,10,ROBINSON & CO,03SamePlace
+SPC_06_022_F001,1,General Hospital,03SamePlace
+SPC_06_025_F001,1,New Bridge Road,03SamePlace
+SPC_06_045_F001,5,"""福""",03SamePlace
+SPC_06_047_F001,2,...OLICE ST...,03SamePlace
+SPC_06_051_F001,2,...& CO.,03SamePlace
+SPC_06_069_F001,2,"""A"" and ""B""",01Architecture
+SPC_06_078_F001,6,LEONG CHEONG & CO / TAILORS,03SamePlace
+SPC_06_079_F001,1,THE BEST,03SamePlace
+SPC_06_087_F001,2,...FOUNTAIN IS ERECTED BY THE MUNICIPAL...,03SamePlace
+SPC_06_100_F001,4,Oilette,03SamePlace
+SPC_06_107_F001,5,"Boat Quay and Bullocks, Singapore",03SamePlace
+SPC_06_116_F001,2,THIS FOUNTAIN IS ERECTED BY THE MUNICIPAL...,03SamePlace
+SPC_06_121_F001,4,THE BANK OF TAIWAN LIMITED,03SamePlace
+SPC_06_127_F001,3,BATTERY ROAD,03SamePlace
+SPC_06_132_F001,2,[...& CO LTD],02Streetview
+SPC_06_135_F001,2,たかや...,03SamePlace
+SPC_06_138_F001,4,...NGHAI...,03SamePlace
+SPC_06_176_F001,4,...NETHERLANDS INDIA COMMERCIAL BANK...,03SamePlace
+SPC_06_177_F001,4,NETH. INDIA COMM. BANK,03SamePlace
+SPC_06_185_F001,4,G. LAMBERT,03SamePlace
+SPC_06_187_F001,4,...G. R. LAMBERT & Co. PHOTOGRAPHERS,03SamePlace
+SPC_07_001_F001,3,Bank...,03SamePlace
+SPC_07_002_F001,5,...großes ein...,04Landscape
+SPC_07_004_F001,2,Greetings from Singapore !,03SamePlace
+SPC_07_005_F001,2,Greetings from Singapore,04Landscape
+SPC_07_009_F001,2,ADELPHI HOTEL,03SamePlace
+SPC_07_013_F001,5,& REVENUE,03SamePlace
+SPC_07_014_F001,5,C. A. Ribeiro & Co.,03SamePlace
+SPC_07_015_F001,2,Greetings from Singapore.,03SamePlace
+SPC_07_017_F001,1,70,03SamePlace
+SPC_07_022_F001,6,...ee Plantation.,04Landscape
+SPC_07_025_F001,3,"3/21-1904 / Friend Charlie, / I'm here on / my way to Java / to spend my / summe",03SamePlace
+SPC_07_028_F001,4,HOTEL,03SamePlace
+SPC_07_029_F001,3,Cavenagh Bridge,03SamePlace
+SPC_07_031_F001,1,Greetings from Singapore.,03SamePlace
+SPC_07_032_F001,4,Dry Dock Tanjong Pagar.,07Waterfront
+SPC_07_033_F001,3,Tanjong Pagar Wharf.,04Landscape
+SPC_07_035_F001,6,Mohamedan Mosque.,03SamePlace
+SPC_07_036_F001,5,Chinese Hut & Vegetable Seller.,04Landscape
+SPC_07_040_F001,2,MEDICAL,03SamePlace
+SPC_07_047_F001,1,62,03SamePlace
+SPC_07_054_F001,3,...PHOTO STUDIO,03SamePlace
+SPC_07_058_F001,4,Chinese Hut & Vegetable Seller.,04Landscape
+SPC_07_061_F001,3,Greetings from...,03SamePlace
+SPC_07_062_F001,7,BAR & BILLIARD ROOM,03SamePlace
+SPC_07_063_F001,3,BAR & BILLIARD ROOM,03SamePlace
+SPC_07_064_F001,1,59070,03SamePlace
+SPC_07_065_F001,1,59063,03SamePlace
+SPC_07_066_F001,5,BAR & BILLIARD ROOM,03SamePlace
+SPC_07_067_F001,3,Gree...,02Streetview
+SPC_07_073_F001,2,theatre Malais,03SamePlace
+SPC_07_074_F001,3,Greetings from Singapore,03SamePlace
+SPC_07_090_F001,2,STRAITS TIMES,02Streetview
+SPC_07_119_F001,2,1c,03SamePlace
+SPC_07_123_F001,2,...ES HO...,03SamePlace
+SPC_07_129_F001,3,"prefix ""S""",03SamePlace
+SPC_07_132_F001,5,WHITEA...,03SamePlace
+SPC_07_142_F001,1,NO,03SamePlace
+SPC_07_147_F001,3,C A 34,03SamePlace
+SPC_07_157_F001,2,RAFFLES PLACE,02Streetview
+SPC_07_160_F001,1,SE...,01Architecture
+SPC_07_168_F001,2,POLICE S...,03SamePlace
+SPC_07_172_F001,2,...ge Road,03SamePlace
+SPC_07_173_F001,2,"""Singapore""",03SamePlace
+SPC_07_178_F001,1,半...風...,03SamePlace
+SPC_07_185_F001,1,Chinese characters,03SamePlace
+SPC_07_190_F001,4,TOWN,06NotSingapore
+SPC_08_012_F001,7,...LEET-FOOT,01Architecture
+SPC_08_014_F001,5,...HANDELS BANK,03SamePlace
+SPC_08_025_F001,8,Singapore,03SamePlace
+SPC_08_026_F001,2,...INSTITUTE...,03SamePlace
+SPC_08_027_F001,1,SC,02Streetview
+SPC_08_031_F001,2,...apore,03SamePlace
+SPC_08_036_F001,6,THE [...] COMPANY,03SamePlace
+SPC_08_038_F001,3,WHITEAWAY,03SamePlace
+SPC_08_057_F001,12,GUTHRIE & CO. LTD,03SamePlace
+SPC_08_059_F001,1,Chinese characters,02Streetview
+SPC_08_060_F001,2,S2532,03SamePlace
+SPC_08_063_F001,2,RE V...,01Architecture
+SPC_08_091_F001,7,"""PHOTOGRAPHERS""",03SamePlace
+SPC_08_093_F001,5,NED IND. HANDELS BANK,03SamePlace
+SPC_08_111_F001,3,1900,03SamePlace
+SPC_08_113_F001,9,G.R. LAMBERT & Co. PHOTOGRAPHERS,03SamePlace
+SPC_08_118_F001,1,98,04Landscape

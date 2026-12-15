@@ -1,0 +1,41 @@
+item_id,spc_id,gold,error_note,source
+ia73c908254,SPC_03_019_F001,INACCURATE,printed caption erroneous; correct referent per expert review: Anderson Bridge,
+i77c190dbaa,SPC_06_032_F001,INACCURATE,printed caption erroneous; correct referent per expert review: Anderson Bridge,
+i3b89125d4e,SPC_05_003_F001,INACCURATE,original printed caption names the wrong place; actual site: Collyer Quay (card was formerly filed under the caption place),PI misfiled-image review sheet (2026-07-21)
+i4b93728eaa,SPC_05_157_F001,INACCURATE,printed caption erroneous; correct referent per expert review: Boustead Institute,
+i1f3e125f1e,SPC_05_194_F001,INACCURATE,printed caption erroneous; correct referent per expert review: Caledonian Hotel,
+i329de0a76e,SPC_03_039_F001,INACCURATE,original printed caption names the wrong place; actual site: Esplanade (card was formerly filed under the caption place),PI misfiled-image review sheet (2026-07-21)
+ib095011b8d,SPC_03_041_F001,INACCURATE,original printed caption names the wrong place; actual site: Raffles Quay (card was formerly filed under the caption place),PI misfiled-image review sheet (2026-07-21)
+i6e0ad9836b,SPC_06_129_F001,INACCURATE,printed caption erroneous; correct referent per expert review: Collyer Quay,
+ie6897f0f6d,SPC_03_037_F001,INACCURATE,original printed caption names the wrong place; actual site: Collyer Quay (card was formerly filed under the caption place),PI misfiled-image review sheet (2026-07-21)
+i93b1424216,SPC_04_015_F001,INACCURATE,original printed caption names the wrong place; actual site: Collyer Quay (card was formerly filed under the caption place),PI misfiled-image review sheet (2026-07-21)
+i378d1aaac8,SPC_07_113_F001,INACCURATE,original printed caption names the wrong place; actual site: Collyer Quay (card was formerly filed under the caption place),PI misfiled-image review sheet (2026-07-21)
+i11028e7566,SPC_02_145_F001,INACCURATE,printed caption erroneous; correct referent per expert review: Dalhousie Obelisk,
+iab93ddb57e,SPC_06_089_F001,INACCURATE,printed caption erroneous; correct referent per expert review: HSBC,
+i0d7dd6b50e,SPC_06_148_F001,INACCURATE,printed caption erroneous; correct referent per expert review: HSBC,
+i97c3250520,SPC_08_089_B002,INACCURATE,printed caption erroneous; correct referent per expert review: HSBC,
+i5f1f0d6f94,SPC_06_012_F001,INACCURATE,printed caption erroneous; correct referent per expert review: Jinrikisha Station,
+i12d452dafd,SPC_06_188_F001,INACCURATE,printed caption erroneous; correct referent per expert review: Police Court,
+i527751af66,SPC_08_090_F001,INACCURATE,printed caption erroneous; correct referent per expert review: Police Court,
+i2f60e06c29,SPC_06_011_F001,INACCURATE,printed caption erroneous; correct referent per expert review: Police Headquarter,
+icff099c024,SPC_07_174_F001,INACCURATE,printed caption erroneous; correct referent per expert review: Tanjong Pagar Dock Company,
+i3a1a4353f5,SPC_05_203_F001,INACCURATE,printed caption erroneous; correct referent per expert review: Telok Ayer Street,
+i089b8cf236,SPC_07_189_F001,INACCURATE,printed caption erroneous; correct referent per expert review: Thian Hock Keng,
+id432d82676,SPC_02_124_F001,ACCURATE,,auto-sampled from verified GT (caption transcribed and coded aa; no place/building-name ww/hf in the document); sight-confirmed by RA-A
+if6f05781a0,SPC_03_048_F001,ACCURATE,,auto-sampled from verified GT (caption transcribed and coded aa; no place/building-name ww/hf in the document); sight-confirmed by RA-A
+i7bc3d10eaa,SPC_04_014_F001,ACCURATE,,auto-sampled from verified GT (caption transcribed and coded aa; no place/building-name ww/hf in the document); sight-confirmed by RA-A
+i07fd20d7d9,SPC_05_179_F001,ACCURATE,,auto-sampled from verified GT (caption transcribed and coded aa; no place/building-name ww/hf in the document); sight-confirmed by RA-A
+i120a8556bb,SPC_06_107_F001,ACCURATE,,auto-sampled from verified GT (caption transcribed and coded aa; no place/building-name ww/hf in the document); sight-confirmed by RA-A
+ic7333287bd,SPC_08_104_F001,ACCURATE,,auto-sampled from verified GT (caption transcribed and coded aa; no place/building-name ww/hf in the document); sight-confirmed by RA-A
+ie0d6ffad9e,SPC_02_094_F001,ACCURATE,,auto-sampled from verified GT (caption transcribed and coded aa; no place/building-name ww/hf in the document); sight-confirmed by RA-A
+icfb420347c,SPC_03_006_F001,ACCURATE,,auto-sampled from verified GT (caption transcribed and coded aa; no place/building-name ww/hf in the document); sight-confirmed by RA-A
+if3e7724cc0,SPC_05_141_F001,ACCURATE,,auto-sampled from verified GT (caption transcribed and coded aa; no place/building-name ww/hf in the document); sight-confirmed by RA-A
+i5e997aa4c5,SPC_06_079_F001,ACCURATE,,auto-sampled from verified GT (caption transcribed and coded aa; no place/building-name ww/hf in the document); sight-confirmed by RA-A
+iaa17882465,SPC_08_030_F001,ACCURATE,,auto-sampled from verified GT (caption transcribed and coded aa; no place/building-name ww/hf in the document); sight-confirmed by RA-A
+i78a5aa3d8c,SPC_02_135_F001,ACCURATE,,auto-sampled from verified GT (caption transcribed and coded aa; no place/building-name ww/hf in the document); sight-confirmed by RA-A
+ic3e63ab782,SPC_03_013_F001,ACCURATE,,auto-sampled from verified GT (caption transcribed and coded aa; no place/building-name ww/hf in the document); sight-confirmed by RA-A
+i458d91c96c,SPC_05_125_F001,ACCURATE,,auto-sampled from verified GT (caption transcribed and coded aa; no place/building-name ww/hf in the document); sight-confirmed by RA-A
+i7138cb5cb2,SPC_06_053_F001,ACCURATE,,auto-sampled from verified GT (caption transcribed and coded aa; no place/building-name ww/hf in the document); sight-confirmed by RA-A
+i0b3c549896,SPC_07_138_F001,ACCURATE,,auto-sampled from verified GT (caption transcribed and coded aa; no place/building-name ww/hf in the document); sight-confirmed by RA-A
+i6b113ee702,SPC_02_011_F001,ACCURATE,,
+ic71da999fe,SPC_02_037_F001,ACCURATE,,

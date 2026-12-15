@@ -1,0 +1,5 @@
+# never commit key material
+.keys.env
+*.key
+keys*.env
+__pycache__/

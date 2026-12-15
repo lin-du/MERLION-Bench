@@ -1,0 +1,41 @@
+spc_id,printed_caption,is_error,error_note,corrected_fact,source
+SPC_03_019_F001,Connough Bidge,True,printed caption erroneous; correct referent per expert review: Anderson Bridge,Anderson Bridge,
+SPC_06_032_F001,"Cavenagh Bridg, Singapore.",True,printed caption erroneous; correct referent per expert review: Anderson Bridge,Anderson Bridge,
+SPC_05_003_F001,SINGAPOUR. - Raffles Square,True,original printed caption names the wrong place; actual site: Collyer Quay (card was formerly filed under the caption place),Actual site: Collyer Quay,PI misfiled-image review sheet (2026-07-21)
+SPC_05_157_F001,SINGAPOUR - Maison de Banque,True,printed caption erroneous; correct referent per expert review: Boustead Institute,Boustead Institute,
+SPC_05_194_F001,"Stamford House. Bras Basah Road, Singapore / Conveniently u. centrally situated / Telegraphic Adress: ""Attention"" Singapore",True,printed caption erroneous; correct referent per expert review: Caledonian Hotel,Caledonian Hotel,
+SPC_03_039_F001,"Collyer Quay, Singapore.",True,original printed caption names the wrong place; actual site: Esplanade (card was formerly filed under the caption place),Actual site: Esplanade,PI misfiled-image review sheet (2026-07-21)
+SPC_03_041_F001,Singapore Harbour and Collyer Quay.,True,original printed caption names the wrong place; actual site: Raffles Quay (card was formerly filed under the caption place),Actual site: Raffles Quay,PI misfiled-image review sheet (2026-07-21)
+SPC_06_129_F001,H. No. 371  Traveller Palm Singapore,True,printed caption erroneous; correct referent per expert review: Collyer Quay,Collyer Quay,
+SPC_03_037_F001,Singapore - Commercial Square. Soldiers returning from an officiel reception Johnson Pier,True,original printed caption names the wrong place; actual site: Collyer Quay (card was formerly filed under the caption place),Actual site: Collyer Quay,PI misfiled-image review sheet (2026-07-21)
+SPC_04_015_F001,"Commercial Square, Singapore",True,original printed caption names the wrong place; actual site: Collyer Quay (card was formerly filed under the caption place),Actual site: Collyer Quay,PI misfiled-image review sheet (2026-07-21)
+SPC_07_113_F001,Singapore - Commercial Square. Soldiers returning from an officiel reception Johnson Pier,True,original printed caption names the wrong place; actual site: Collyer Quay (card was formerly filed under the caption place),Actual site: Collyer Quay,PI misfiled-image review sheet (2026-07-21)
+SPC_02_145_F001,"Memorial Hall & Obelisk, Singapore.",True,printed caption erroneous; correct referent per expert review: Dalhousie Obelisk,Dalhousie Obelisk,
+SPC_06_089_F001,"Singapore Club, Singapore",True,printed caption erroneous; correct referent per expert review: HSBC,Hongkong & Shanghai Bank,
+SPC_06_148_F001,SINGAPOUR. - Palais du Gouverneur,True,printed caption erroneous; correct referent per expert review: HSBC,Hongkong & Shanghai Bank,
+SPC_08_089_B002,"Singapore Club, Singapore",True,printed caption erroneous; correct referent per expert review: HSBC,Hongkong & Shanghai Bank,
+SPC_06_012_F001,Singapore. Rall Road.,True,printed caption erroneous; correct referent per expert review: Jinrikisha Station,Jinrikisha Station,
+SPC_06_188_F001,Singapore Court House,True,printed caption erroneous; correct referent per expert review: Police Court,Police Court,
+SPC_08_090_F001,Singapore. Court House.,True,printed caption erroneous; correct referent per expert review: Police Court,Police Court,
+SPC_06_011_F001,"Police Court, Singapore.",True,printed caption erroneous; correct referent per expert review: Police Headquarter,Police Headquarters,
+SPC_07_174_F001,Singapore Main Road,True,printed caption erroneous; correct referent per expert review: Tanjong Pagar Dock Company,Tanjong Pagar Dock Company,
+SPC_05_203_F001,Mohamedan and Chinese Temples - Singapore,True,printed caption erroneous; correct referent per expert review: Telok Ayer Street,Telok Ayer Street,
+SPC_07_189_F001,Singapore. South Bridge Road.,True,printed caption erroneous; correct referent per expert review: Thian Hock Keng,Thian Hock Keng Temple,
+SPC_02_124_F001,"Chinese Ship-Building Yard, Singapore.",False,,,auto-sampled from verified GT (caption transcribed and coded aa; no place/building-name ww/hf in the document); sight-confirmed by RA-A
+SPC_03_048_F001,"The Raffles Hotel, Singapore.",False,,,auto-sampled from verified GT (caption transcribed and coded aa; no place/building-name ww/hf in the document); sight-confirmed by RA-A
+SPC_04_014_F001,"Statue of Sir Stamford Raffles, the founder of this town, Singapore.",False,,,auto-sampled from verified GT (caption transcribed and coded aa; no place/building-name ww/hf in the document); sight-confirmed by RA-A
+SPC_05_179_F001,"Nind Home, Singapore.",False,,,auto-sampled from verified GT (caption transcribed and coded aa; no place/building-name ww/hf in the document); sight-confirmed by RA-A
+SPC_06_107_F001,"Boat Quay and Bullocks, Singapore.",False,,,auto-sampled from verified GT (caption transcribed and coded aa; no place/building-name ww/hf in the document); sight-confirmed by RA-A
+SPC_08_104_F001,"The Singapore River, Singapore.",False,,,auto-sampled from verified GT (caption transcribed and coded aa; no place/building-name ww/hf in the document); sight-confirmed by RA-A
+SPC_02_094_F001,"Victoria Street, Singapore",False,,,auto-sampled from verified GT (caption transcribed and coded aa; no place/building-name ww/hf in the document); sight-confirmed by RA-A
+SPC_03_006_F001,"General Post-Office, Singapore.",False,,,auto-sampled from verified GT (caption transcribed and coded aa; no place/building-name ww/hf in the document); sight-confirmed by RA-A
+SPC_05_141_F001,"Kim Keat Road, Chinese Monument, Singapore.",False,,,auto-sampled from verified GT (caption transcribed and coded aa; no place/building-name ww/hf in the document); sight-confirmed by RA-A
+SPC_06_079_F001,"Junction of High Street & North Bridge Road, Singapore.",False,,,auto-sampled from verified GT (caption transcribed and coded aa; no place/building-name ww/hf in the document); sight-confirmed by RA-A
+SPC_08_030_F001,"Raffles Square, Singapore.",False,,,auto-sampled from verified GT (caption transcribed and coded aa; no place/building-name ww/hf in the document); sight-confirmed by RA-A
+SPC_02_135_F001,"Selangoon Road, Singapore.",False,,,auto-sampled from verified GT (caption transcribed and coded aa; no place/building-name ww/hf in the document); sight-confirmed by RA-A
+SPC_03_013_F001,"Fullerton Building, Singapore.",False,,,auto-sampled from verified GT (caption transcribed and coded aa; no place/building-name ww/hf in the document); sight-confirmed by RA-A
+SPC_05_125_F001,"Methodist Girls' School, Singapore.",False,,,auto-sampled from verified GT (caption transcribed and coded aa; no place/building-name ww/hf in the document); sight-confirmed by RA-A
+SPC_06_053_F001,"Anderson Bridge, Singapore",False,,,auto-sampled from verified GT (caption transcribed and coded aa; no place/building-name ww/hf in the document); sight-confirmed by RA-A
+SPC_07_138_F001,"Supreme Court, Singapore",False,,,auto-sampled from verified GT (caption transcribed and coded aa; no place/building-name ww/hf in the document); sight-confirmed by RA-A
+SPC_02_011_F001,"HONGKONG & SHANGHAI BANK, SINGAPORE.",False,,,
+SPC_02_037_F001,"Botanical Garden, Singapore.",False,,,

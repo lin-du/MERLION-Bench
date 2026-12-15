@@ -1,0 +1,482 @@
+{"task": "T3", "item_id": "i76c4875d25", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/text_cut/SPC_02_138_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i76c4875d25", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/SPC_02_138_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "ic02a2408de", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/text_cut/SPC_04_022_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "ic02a2408de", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/SPC_04_022_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i6a8f395eb9", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/text_cut/SPC_04_023_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i6a8f395eb9", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/SPC_04_023_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i90c2d3292e", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/text_cut/SPC_04_024_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i90c2d3292e", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/SPC_04_024_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i76a1ec66d6", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/text_cut/SPC_04_025_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i76a1ec66d6", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/SPC_04_025_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i1e865cd455", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/text_cut/SPC_04_026_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i1e865cd455", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/SPC_04_026_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i4fb01d7dda", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/text_cut/SPC_04_027_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i4fb01d7dda", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/SPC_04_027_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "ia8e8113956", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/text_cut/SPC_04_029_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "ia8e8113956", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/SPC_04_029_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i5e3aebdd4e", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/text_cut/SPC_04_030_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i5e3aebdd4e", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/SPC_04_030_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i367f85d994", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/text_cut/SPC_04_031_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i367f85d994", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/SPC_04_031_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "if3959d7e7a", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/text_cut/SPC_04_032_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "if3959d7e7a", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/SPC_04_032_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "ib4ebffb326", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/text_cut/SPC_04_033_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "ib4ebffb326", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/SPC_04_033_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i40e38911be", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/text_cut/SPC_04_034_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i40e38911be", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/SPC_04_034_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i429f5eda64", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/text_cut/SPC_04_035_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i429f5eda64", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/SPC_04_035_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i7fb267fd6d", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/text_cut/SPC_04_036_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i7fb267fd6d", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/SPC_04_036_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "if70251aae8", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/text_cut/SPC_04_038_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "if70251aae8", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/SPC_04_038_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "ibc30d65ef9", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/text_cut/SPC_04_039_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "ibc30d65ef9", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/SPC_04_039_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i25cefebd75", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/text_cut/SPC_04_040_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i25cefebd75", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/SPC_04_040_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i0eb0bfe07c", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/text_cut/SPC_04_042_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i0eb0bfe07c", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/SPC_04_042_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i3ec9d130f3", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/text_cut/SPC_04_045_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i3ec9d130f3", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/SPC_04_045_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "id5b12aceac", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/text_cut/SPC_04_046_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "id5b12aceac", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/SPC_04_046_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "if131b6af21", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/text_cut/SPC_04_048_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "if131b6af21", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/SPC_04_048_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i13e1974c6a", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/text_cut/SPC_04_050_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i13e1974c6a", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/SPC_04_050_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "ic2cc1ff3b9", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/text_cut/SPC_04_051_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "ic2cc1ff3b9", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/SPC_04_051_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "ia14fcf8739", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/text_cut/SPC_04_052_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "ia14fcf8739", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/SPC_04_052_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i7d15242167", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/text_cut/SPC_04_053_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i7d15242167", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/SPC_04_053_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i60ca2430bb", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/text_cut/SPC_04_054_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i60ca2430bb", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/SPC_04_054_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "iee887fcf4c", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/text_cut/SPC_04_055_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "iee887fcf4c", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/SPC_04_055_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "ia5cf67635c", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/text_cut/SPC_04_056_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "ia5cf67635c", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/SPC_04_056_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i872cc5e914", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/text_cut/SPC_04_057_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i872cc5e914", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/SPC_04_057_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "ib403ae63f2", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/text_cut/SPC_04_059_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "ib403ae63f2", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/SPC_04_059_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "iae2f82af0c", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/text_cut/SPC_04_060_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "iae2f82af0c", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/SPC_04_060_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "ie7746a9cd9", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/text_cut/SPC_04_062_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "ie7746a9cd9", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/SPC_04_062_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "ie20b92a298", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/text_cut/SPC_04_063_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "ie20b92a298", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/SPC_04_063_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i673280ba38", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/text_cut/SPC_04_064_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i673280ba38", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/SPC_04_064_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i0197e56f09", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/text_cut/SPC_04_065_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i0197e56f09", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/SPC_04_065_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i7d35315946", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/text_cut/SPC_04_066_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i7d35315946", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/SPC_04_066_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i985e1cbb46", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/text_cut/SPC_04_067_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i985e1cbb46", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/SPC_04_067_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "iebbf955b17", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/text_cut/SPC_04_068_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "iebbf955b17", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/SPC_04_068_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i611c128b5e", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/text_cut/SPC_04_069_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i611c128b5e", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/SPC_04_069_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i180378fba8", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/text_cut/SPC_04_070_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i180378fba8", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/SPC_04_070_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "ib5122aeed4", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/text_cut/SPC_04_071_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "ib5122aeed4", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/SPC_04_071_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "ifd3d27ffc7", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/text_cut/SPC_04_072_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "ifd3d27ffc7", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/SPC_04_072_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "iffdfe3b19b", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/text_cut/SPC_04_073_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "iffdfe3b19b", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/SPC_04_073_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "ia78e266911", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/text_cut/SPC_04_074_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "ia78e266911", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/SPC_04_074_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i0988de0898", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/text_cut/SPC_04_075_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i0988de0898", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/SPC_04_075_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "ia116eab672", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/text_cut/SPC_04_076_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "ia116eab672", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/SPC_04_076_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i94878b70a0", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/text_cut/SPC_04_077_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i94878b70a0", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/SPC_04_077_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i7cf9f4b0f3", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/text_cut/SPC_04_078_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i7cf9f4b0f3", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/SPC_04_078_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i67550d806a", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/text_cut/SPC_04_079_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i67550d806a", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/SPC_04_079_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i82798fb578", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/text_cut/SPC_04_080_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i82798fb578", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/SPC_04_080_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "if456bef604", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/text_cut/SPC_04_081_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "if456bef604", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/SPC_04_081_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i97415daef7", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/text_cut/SPC_04_082_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i97415daef7", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/SPC_04_082_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i7d2b3bf1a4", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/text_cut/SPC_04_083_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i7d2b3bf1a4", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/SPC_04_083_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i39afbbc10e", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/text_cut/SPC_04_084_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i39afbbc10e", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/SPC_04_084_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "iabbd23ebd0", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/text_cut/SPC_04_085_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "iabbd23ebd0", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/SPC_04_085_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i416c047c37", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/text_cut/SPC_04_086_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i416c047c37", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/SPC_04_086_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "id9487f5581", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/text_cut/SPC_04_087_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "id9487f5581", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/SPC_04_087_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i5b4f712f15", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/text_cut/SPC_04_088_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i5b4f712f15", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/SPC_04_088_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i265bbdd381", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/text_cut/SPC_04_089_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i265bbdd381", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/SPC_04_089_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "ieb7427058b", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/text_cut/SPC_04_090_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "ieb7427058b", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/SPC_04_090_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i01e6c4c67d", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/text_cut/SPC_04_091_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i01e6c4c67d", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/SPC_04_091_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i51829a8c99", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/text_cut/SPC_04_096_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i51829a8c99", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/SPC_04_096_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "ifcf6d4be72", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/text_cut/SPC_04_098_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "ifcf6d4be72", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/SPC_04_098_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i7435f9a709", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/text_cut/SPC_04_099_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i7435f9a709", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/SPC_04_099_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i7555c739a3", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/text_cut/SPC_04_100_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i7555c739a3", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/SPC_04_100_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "id07e8e6b3d", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/text_cut/SPC_04_101_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "id07e8e6b3d", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/SPC_04_101_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "ia18fe43a1f", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/text_cut/SPC_04_102_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "ia18fe43a1f", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/SPC_04_102_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "if1999199f2", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/text_cut/SPC_04_103_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "if1999199f2", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/SPC_04_103_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i784df31c65", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/text_cut/SPC_04_104_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i784df31c65", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/SPC_04_104_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i17675b6dba", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/text_cut/SPC_04_105_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i17675b6dba", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/SPC_04_105_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i7be061112d", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/text_cut/SPC_04_106_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i7be061112d", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/SPC_04_106_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i2b98e25cb3", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/text_cut/SPC_04_107_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i2b98e25cb3", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/SPC_04_107_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i3ffa2ed677", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/text_cut/SPC_04_108_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i3ffa2ed677", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/SPC_04_108_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i4b22f4fe60", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/text_cut/SPC_04_109_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i4b22f4fe60", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/SPC_04_109_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i65e31f09bf", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/text_cut/SPC_04_110_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i65e31f09bf", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/SPC_04_110_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "iff9bc3102f", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/text_cut/SPC_04_111_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "iff9bc3102f", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/SPC_04_111_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "ief3d3a59a4", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/text_cut/SPC_04_112_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "ief3d3a59a4", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/SPC_04_112_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "ief325b3517", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/text_cut/SPC_04_113_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "ief325b3517", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/SPC_04_113_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i5370af4d6c", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/text_cut/SPC_04_114_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i5370af4d6c", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/SPC_04_114_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i60c8d1aabd", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/text_cut/SPC_04_115_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i60c8d1aabd", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/SPC_04_115_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i88eafffc69", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/text_cut/SPC_04_116_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i88eafffc69", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/SPC_04_116_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "ie66b1643b9", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/text_cut/SPC_04_117_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "ie66b1643b9", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/SPC_04_117_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i6073af07f9", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/text_cut/SPC_04_118_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i6073af07f9", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/SPC_04_118_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i45d14b6c00", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/text_cut/SPC_04_119_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i45d14b6c00", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/SPC_04_119_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "id2c9a51ff3", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/text_cut/SPC_04_120_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "id2c9a51ff3", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/SPC_04_120_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i4b22b6119f", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/text_cut/SPC_04_121_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i4b22b6119f", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/SPC_04_121_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i6d2317e8e9", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/text_cut/SPC_04_122_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i6d2317e8e9", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/SPC_04_122_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i70f42a891b", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/text_cut/SPC_04_123_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i70f42a891b", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/SPC_04_123_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "ib02bac1fb2", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/text_cut/SPC_04_124_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "ib02bac1fb2", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/SPC_04_124_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i904f21d4a6", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/text_cut/SPC_04_125_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i904f21d4a6", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/SPC_04_125_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i13d4099563", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/text_cut/SPC_04_126_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i13d4099563", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/SPC_04_126_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i670e46096f", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/text_cut/SPC_04_127_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i670e46096f", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/SPC_04_127_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i3b19763947", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/text_cut/SPC_04_128_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i3b19763947", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/SPC_04_128_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i9b6e3e7ad4", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/text_cut/SPC_04_129_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i9b6e3e7ad4", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/SPC_04_129_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i78707487bb", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/text_cut/SPC_04_130_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i78707487bb", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/SPC_04_130_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i679f3405ef", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/text_cut/SPC_04_131_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i679f3405ef", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/SPC_04_131_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "if8b9a13ccf", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/text_cut/SPC_04_132_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "if8b9a13ccf", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/SPC_04_132_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i59523f19b2", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/text_cut/SPC_04_135_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i59523f19b2", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/SPC_04_135_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i26cff840a4", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/text_cut/SPC_04_142_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i26cff840a4", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/SPC_04_142_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i0cb4d7e870", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/text_cut/SPC_04_143_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i0cb4d7e870", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/SPC_04_143_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "ie64ff3d474", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/text_cut/SPC_04_144_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "ie64ff3d474", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/SPC_04_144_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i72494d27e6", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/text_cut/SPC_04_146_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i72494d27e6", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/SPC_04_146_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i4c7d8bff9c", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/text_cut/SPC_04_147_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i4c7d8bff9c", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/SPC_04_147_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "id6656844a7", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/text_cut/SPC_04_148_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "id6656844a7", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/SPC_04_148_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "iecf89a129b", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/text_cut/SPC_04_149_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "iecf89a129b", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/SPC_04_149_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i03fcfcbf28", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/text_cut/SPC_04_150_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i03fcfcbf28", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/SPC_04_150_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i4135228433", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/text_cut/SPC_04_151_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i4135228433", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/SPC_04_151_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "ifddb8da54d", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/text_cut/SPC_04_152_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "ifddb8da54d", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/SPC_04_152_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "id8f4a4c8ad", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/text_cut/SPC_04_153_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "id8f4a4c8ad", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/SPC_04_153_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "ibaadfc9d90", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/text_cut/SPC_04_154_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "ibaadfc9d90", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/SPC_04_154_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i14013a4417", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/text_cut/SPC_04_157_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i14013a4417", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/SPC_04_157_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "ibc80e6b011", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/text_cut/SPC_06_019_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "ibc80e6b011", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/SPC_06_019_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "ib518818e3a", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/text_cut/SPC_07_081_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "ib518818e3a", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/SPC_07_081_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i41175dcc60", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/text_cut/SPC_07_190_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i41175dcc60", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/SPC_07_190_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i7532293eab", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/text_cut/SPC_07_191_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i7532293eab", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/SPC_07_191_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i4030fcbf25", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/text_cut/SPC_07_192_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i4030fcbf25", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/SPC_07_192_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i967725c148", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/text_cut/SPC_07_193_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i967725c148", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/SPC_07_193_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i21724ff9bd", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/text_cut/SPC_08_034_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i21724ff9bd", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/SPC_08_034_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i83039a74a1", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/text_cut/SPC_08_070_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i83039a74a1", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/06NotSingapore/SPC_08_070_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i10308bc78c", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/01Architecture/text_cut/SPC_07_146_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i10308bc78c", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/01Architecture/SPC_07_146_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i38da567d9e", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/01Architecture/text_cut/SPC_08_054_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i38da567d9e", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/01Architecture/SPC_08_054_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i3c8a864f09", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/01Architecture/text_cut/SPC_07_164_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i3c8a864f09", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/01Architecture/SPC_07_164_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "icf8cc7a236", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/01Architecture/text_cut/SPC_08_063_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "icf8cc7a236", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/01Architecture/SPC_08_063_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i7a2ade3f75", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/01Architecture/text_cut/SPC_08_081_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i7a2ade3f75", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/01Architecture/SPC_08_081_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "ia6b1ef8c80", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/01Architecture/text_cut/SPC_05_091_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "ia6b1ef8c80", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/01Architecture/SPC_05_091_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i6106b848a7", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/01Architecture/text_cut/SPC_05_156_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i6106b848a7", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/01Architecture/SPC_05_156_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i34f67aa5ae", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/01Architecture/text_cut/SPC_05_201_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i34f67aa5ae", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/01Architecture/SPC_05_201_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "if022fb5760", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/01Architecture/text_cut/SPC_05_131_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "if022fb5760", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/01Architecture/SPC_05_131_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i2d66d63ed6", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/01Architecture/text_cut/SPC_07_144_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i2d66d63ed6", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/01Architecture/SPC_07_144_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "ia3b7e892ea", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/01Architecture/text_cut/SPC_05_117_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "ia3b7e892ea", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/01Architecture/SPC_05_117_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i03e6f3572d", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/02Streetview/text_cut/SPC_07_093_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i03e6f3572d", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/02Streetview/SPC_07_093_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i81069523b0", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/02Streetview/text_cut/SPC_05_045_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i81069523b0", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/02Streetview/SPC_05_045_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i681b7bbff8", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/02Streetview/text_cut/SPC_08_027_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i681b7bbff8", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/02Streetview/SPC_08_027_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i5f0ce691c5", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/02Streetview/text_cut/SPC_05_043_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i5f0ce691c5", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/02Streetview/SPC_05_043_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i90803bed32", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/02Streetview/text_cut/SPC_05_182_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i90803bed32", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/02Streetview/SPC_05_182_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "ie3f419ae6c", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/02Streetview/text_cut/SPC_05_149_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "ie3f419ae6c", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/02Streetview/SPC_05_149_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "ic118c90f02", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/02Streetview/text_cut/SPC_05_118_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "ic118c90f02", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/02Streetview/SPC_05_118_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i62800468f1", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Caledonian Hotel/text_cut/SPC_05_196_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i62800468f1", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Caledonian Hotel/SPC_05_196_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i4c432c2d99", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Raffles Hotel/text_cut/SPC_03_048_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i4c432c2d99", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Raffles Hotel/SPC_03_048_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "ia366db2df8", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Collyer Quay/text_cut/SPC_08_020_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "ia366db2df8", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Collyer Quay/SPC_08_020_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i92e100ea58", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/St Andrew's Cathedral/text_cut/SPC_02_131_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i92e100ea58", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/St Andrew's Cathedral/SPC_02_131_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i22395c8626", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Read Bridge/text_cut/SPC_08_112_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i22395c8626", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Read Bridge/SPC_08_112_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "iecc1249eed", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Sultan Mosque/text_cut/SPC_02_025_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "iecc1249eed", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Sultan Mosque/SPC_02_025_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i6576fe82af", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Collyer Quay/text_cut/SPC_06_031_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i6576fe82af", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Collyer Quay/SPC_06_031_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i2d83f0f05b", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Johnston's Pier/text_cut/SPC_05_002_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i2d83f0f05b", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Johnston's Pier/SPC_05_002_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i52f50de39c", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Singapore Club/text_cut/SPC_05_030_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i52f50de39c", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Singapore Club/SPC_05_030_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i4058b05e5d", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Bras Basah Road/text_cut/SPC_05_073_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i4058b05e5d", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Bras Basah Road/SPC_05_073_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i340aa5b34e", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Supreme Court/text_cut/SPC_07_138_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i340aa5b34e", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Supreme Court/SPC_07_138_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i9c8b9411af", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Collyer Quay/text_cut/SPC_06_054_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i9c8b9411af", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Collyer Quay/SPC_06_054_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "ifb745ddce6", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Battery Road ddh/text_cut/SPC_08_073_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "ifb745ddce6", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Battery Road/SPC_08_073_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i7d7b87bfa2", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Boustead Institute/text_cut/SPC_05_157_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i7d7b87bfa2", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Boustead Institute/SPC_05_157_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "if4a901a5a5", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Goverment Buildings/text_cut/SPC_06_091_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "if4a901a5a5", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Goverment Buildings/SPC_06_091_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i7a3c8d159b", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Beach Road/text_cut/SPC_05_178_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i7a3c8d159b", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Beach Road/SPC_05_178_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i24d88599a5", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Clifford's Pier/text_cut/SPC_03_024_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i24d88599a5", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Clifford's Pier/SPC_03_024_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i7142cf7446", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Singapore Cricket Club/text_cut/SPC_08_023_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i7142cf7446", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Singapore Cricket Club/SPC_08_023_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "id81cc25791", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Finlayson Green/text_cut/SPC_06_176_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "id81cc25791", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Finlayson Green/SPC_06_176_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i738c35d3a3", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Siong Lim Temple/text_cut/SPC_07_178_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i738c35d3a3", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Siong Lim Temple/SPC_07_178_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i0d1262ed0f", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Collyer Quay/text_cut/SPC_03_058_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i0d1262ed0f", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Collyer Quay/SPC_03_058_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i485ab48fe9", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Collyer Quay/text_cut/SPC_07_060_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i485ab48fe9", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Collyer Quay/SPC_07_060_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i66aa618914", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Read Bridge/text_cut/SPC_06_065_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i66aa618914", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Read Bridge/SPC_06_065_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i2081fca351", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Battery Road ddh/text_cut/SPC_06_191_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i2081fca351", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Battery Road/SPC_06_191_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i148ac6ad01", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Tanjong Pagar Dock Company/text_cut/SPC_07_174_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i148ac6ad01", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Tanjong Pagar Dock Company/SPC_07_174_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i0d115144fd", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Collyer Quay/text_cut/SPC_03_042_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i0d115144fd", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Collyer Quay/SPC_03_042_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i2f6eff2ebe", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/District Court/text_cut/SPC_06_090_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i2f6eff2ebe", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/District Court/SPC_06_090_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "ibd9625d484", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Johnston's Pier/text_cut/SPC_06_088_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "ibd9625d484", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Johnston's Pier/SPC_06_088_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "ib6f0ee1319", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Boat Quay/text_cut/SPC_08_104_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "ib6f0ee1319", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Boat Quay/SPC_08_104_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i30775e3f2e", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Cenotaph/text_cut/SPC_02_137_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i30775e3f2e", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Cenotaph/SPC_02_137_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i888f5ff44b", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Sri Mariamman Temple/text_cut/SPC_06_138_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i888f5ff44b", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Sri Mariamman Temple/SPC_06_138_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i5d6026d4f1", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Hotel de la Paix/text_cut/SPC_07_027_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i5d6026d4f1", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Hotel de la Paix/SPC_07_027_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "if4a7f68c9f", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Battery Road ddh/text_cut/SPC_06_119_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "if4a7f68c9f", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Battery Road/SPC_06_119_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i8e6e42b95c", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Sri Mariamman Temple/text_cut/SPC_07_185_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i8e6e42b95c", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Sri Mariamman Temple/SPC_07_185_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i3cf544954f", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Oranje Building/text_cut/SPC_06_120_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i3cf544954f", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Oranje Building/SPC_06_120_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i6c0fb3b5f7", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Boustead Institute/text_cut/SPC_08_026_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i6c0fb3b5f7", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Boustead Institute/SPC_08_026_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i07a7e76d91", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Boat Quay/text_cut/SPC_07_128_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i07a7e76d91", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Boat Quay/SPC_07_128_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i0c6b41cb65", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Boustead Institute/text_cut/SPC_06_045_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i0c6b41cb65", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Boustead Institute/SPC_06_045_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "if6e325db86", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Esplanade/text_cut/SPC_02_144_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "if6e325db86", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Esplanade/SPC_02_144_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i3d328d3d50", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Raffles Hotel/text_cut/SPC_02_070_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i3d328d3d50", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Raffles Hotel/SPC_02_070_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "ie4c9536eae", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Singapore Club/text_cut/SPC_06_097_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "ie4c9536eae", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Singapore Club/SPC_06_097_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i89d4dc5f56", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Anderson Bridge/text_cut/SPC_06_053_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i89d4dc5f56", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Anderson Bridge/SPC_06_053_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i7592e5404a", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Hotel de L'Europe(new)/text_cut/SPC_08_086_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i7592e5404a", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Hotel de L'Europe(new)/SPC_08_086_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i4d8c3da670", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Boustead Institute/text_cut/SPC_06_044_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i4d8c3da670", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Boustead Institute/SPC_06_044_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i8923a33d35", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Battery Road ddh/text_cut/SPC_07_001_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i8923a33d35", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Battery Road/SPC_07_001_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i8f47d8b630", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Raffles Hotel/text_cut/SPC_07_062_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i8f47d8b630", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Raffles Hotel/SPC_07_062_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "ia49aca8250", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Boat Quay/text_cut/SPC_08_057_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "ia49aca8250", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Boat Quay/SPC_08_057_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i515c098eb3", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Battery Road ddh/text_cut/SPC_06_183_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i515c098eb3", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Battery Road/SPC_06_183_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i0a46f3a908", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Finlayson Green/text_cut/SPC_06_178_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i0a46f3a908", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Finlayson Green/SPC_06_178_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i161db570ca", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Statue of Sir Stamford Raffles/location 2/text_cut/SPC_02_055_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i161db570ca", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Statue of Sir Stamford Raffles/location 2/SPC_02_055_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i4adc0745be", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Boat Quay/text_cut/SPC_02_085_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i4adc0745be", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Boat Quay/SPC_02_085_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i25e3010784", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Raffles Place/text_cut/SPC_02_122_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i25e3010784", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Raffles Place/SPC_02_122_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i0543cccc38", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/St Andrew's Cathedral/text_cut/SPC_07_015_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i0543cccc38", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/St Andrew's Cathedral/SPC_07_015_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i732262c52e", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Singapore Cricket Club/text_cut/SPC_07_175_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i732262c52e", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Singapore Cricket Club/SPC_07_175_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "ifcdec06661", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Anderson Bridge/text_cut/SPC_06_007_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "ifcdec06661", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Anderson Bridge/SPC_06_007_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "ia32df13332", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Istana/text_cut/SPC_02_059_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "ia32df13332", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Istana/SPC_02_059_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "ie5af3180f4", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Police Headquarters/text_cut/SPC_06_043_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "ie5af3180f4", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Police Headquarters/SPC_06_043_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i943a50dd3f", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/St Andrew's Cathedral/text_cut/SPC_02_099_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i943a50dd3f", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/St Andrew's Cathedral/SPC_02_099_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i21c9338d95", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Teutonia Club/text_cut/SPC_07_047_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i21c9338d95", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Teutonia Club/SPC_07_047_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "icd5730b125", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Goverment Buildings/text_cut/SPC_08_003_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "icd5730b125", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Goverment Buildings/SPC_08_003_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "ie24a20ad79", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Raffles Place/text_cut/SPC_03_059_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "ie24a20ad79", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Raffles Place/SPC_03_059_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "if7a59f89d5", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Chartered Bank(old)/text_cut/SPC_05_189_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "if7a59f89d5", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Chartered Bank(old)/SPC_05_189_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i249572f3d2", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Johnston's Pier/text_cut/SPC_07_010_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i249572f3d2", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Johnston's Pier/SPC_07_010_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "id1391460bf", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Suburban Police Station/text_cut/SPC_02_031_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "id1391460bf", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Suburban Police Station/SPC_02_031_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i505281f83a", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/General Hospital/text_cut/SPC_06_023_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i505281f83a", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/General Hospital/SPC_06_023_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "id018c8b6b8", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Singapore Club/text_cut/SPC_06_100_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "id018c8b6b8", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Singapore Club/SPC_06_100_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "ia71f5d6e3e", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Raffles Hotel/text_cut/SPC_08_006_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "ia71f5d6e3e", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Raffles Hotel/SPC_08_006_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i50b3242f5e", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Raffles Hotel/text_cut/SPC_02_116_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i50b3242f5e", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Raffles Hotel/SPC_02_116_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "if63b4912e1", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Beach Road/text_cut/SPC_07_137_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "if63b4912e1", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Beach Road/SPC_07_137_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "icbe0b1d039", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Telok Ayer street/text_cut/SPC_05_203_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "icbe0b1d039", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Telok Ayer street/SPC_05_203_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "iab464f25d5", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Boat Quay/text_cut/SPC_06_107_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "iab464f25d5", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Boat Quay/SPC_06_107_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i88969083e7", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Suburban Police Station/text_cut/SPC_07_149_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i88969083e7", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Suburban Police Station/SPC_07_149_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i1177218e1b", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Singapore Club/text_cut/SPC_06_180_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i1177218e1b", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Singapore Club/SPC_06_180_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i6edfa697ea", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/New Bridge Road/text_cut/SPC_06_024_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i6edfa697ea", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/New Bridge Road/SPC_06_024_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i40dfd96e3a", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Thian Hock Keng Temple/text_cut/SPC_07_189_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i40dfd96e3a", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Thian Hock Keng Temple/SPC_07_189_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i5c5f375659", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Finlayson Green/text_cut/SPC_06_177_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i5c5f375659", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Finlayson Green/SPC_06_177_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i30d7723a7a", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Collyer Quay/text_cut/SPC_03_009_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i30d7723a7a", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Collyer Quay/SPC_03_009_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "iab67855105", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Boat Quay/text_cut/SPC_02_018_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "iab67855105", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Boat Quay/SPC_02_018_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i390043aed3", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Collyer Quay/text_cut/SPC_08_036_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i390043aed3", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Collyer Quay/SPC_08_036_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i1305bc15f6", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Cavenagh Bridge/text_cut/SPC_07_167_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i1305bc15f6", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Cavenagh Bridge/SPC_07_167_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i2599d60ca8", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Raffles Place/text_cut/SPC_02_062_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i2599d60ca8", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Raffles Place/SPC_02_062_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i8b6b2f714b", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Fullerton Building/text_cut/SPC_03_013_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i8b6b2f714b", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Fullerton Building/SPC_03_013_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "ibadcb2fd39", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/St Andrew's Cathedral/text_cut/SPC_08_008_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "ibadcb2fd39", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/St Andrew's Cathedral/SPC_08_008_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "iaea160139c", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Collyer Quay/text_cut/SPC_06_058_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "iaea160139c", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Collyer Quay/SPC_06_058_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "ifb9f1aae91", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/General Post Office/text_cut/SPC_06_182_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "ifb9f1aae91", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/General Post Office/SPC_06_182_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "ic0743e1fe5", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Collyer Quay/text_cut/SPC_03_060_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "ic0743e1fe5", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/03SamePlace/Collyer Quay/SPC_03_060_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i6053587e27", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/04Landscape/text_cut/SPC_07_005_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i6053587e27", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/04Landscape/SPC_07_005_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i03dcef3109", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/04Landscape/text_cut/SPC_08_032_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i03dcef3109", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/04Landscape/SPC_08_032_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "ida7179cc00", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/04Landscape/text_cut/SPC_08_101_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "ida7179cc00", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/04Landscape/SPC_08_101_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "icce67673cb", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/04Landscape/text_cut/SPC_08_064_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "icce67673cb", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/04Landscape/SPC_08_064_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "iff24377b6a", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/04Landscape/text_cut/SPC_08_098_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "iff24377b6a", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/04Landscape/SPC_08_098_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i26964d0950", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/04Landscape/text_cut/SPC_02_029_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i26964d0950", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/04Landscape/SPC_02_029_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i0d385e86df", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/04Landscape/text_cut/SPC_07_016_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i0d385e86df", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/04Landscape/SPC_07_016_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "id7e8cabbed", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/04Landscape/text_cut/SPC_07_080_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "id7e8cabbed", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/04Landscape/SPC_07_080_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i2b4cbc6198", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/04Landscape/text_cut/SPC_07_095_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i2b4cbc6198", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/04Landscape/SPC_07_095_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "ib24679f7e3", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/04Landscape/text_cut/SPC_07_002_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "ib24679f7e3", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/04Landscape/SPC_07_002_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "ia1e0fdbb73", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/04Landscape/text_cut/SPC_06_166_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "ia1e0fdbb73", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/04Landscape/SPC_06_166_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "ief85642407", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/07Waterfront/text_cut/SPC_07_163_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "ief85642407", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/07Waterfront/SPC_07_163_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "ib719c2e49f", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/07Waterfront/text_cut/SPC_05_158_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "ib719c2e49f", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/07Waterfront/SPC_05_158_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i90b3d5f383", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/07Waterfront/text_cut/SPC_08_083_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i90b3d5f383", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/07Waterfront/SPC_08_083_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i22de62e81e", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/07Waterfront/text_cut/SPC_08_079_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i22de62e81e", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/07Waterfront/SPC_08_079_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i3d412c285d", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/07Waterfront/text_cut/SPC_03_036_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i3d412c285d", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/07Waterfront/SPC_03_036_F001.jpeg", "options": null}
+{"task": "T3", "item_id": "i1a029e0e62", "condition": "TCT", "image_path": "{DATA_ROOT}/reorganized/07Waterfront/text_cut/SPC_05_100_F001_TCT.jpg", "options": null}
+{"task": "T3", "item_id": "i1a029e0e62", "condition": "O", "image_path": "{DATA_ROOT}/reorganized/07Waterfront/SPC_05_100_F001.jpeg", "options": null}

@@ -1,0 +1,424 @@
+{
+  "meta": {
+    "date": "2026-07-20",
+    "coders": [
+      "A_RA-A",
+      "B_RA-B",
+      "C_RA-C"
+    ],
+    "iaa_files": {
+      "A_RA-A": "IAA_items_coder_A_RA-Afinish.xlsx",
+      "B_RA-B": "IAA_items_coder_B_RA-B.xlsx",
+      "C_RA-C": "IAARA-C20260718.xlsx"
+    },
+    "gtl_files": {
+      "A_RA-A": "GTL5_audit_coder_A_RA-Afinish.xlsx",
+      "B_RA-B": "GTL5_audit_coder_B_RA-B.xlsx",
+      "C_RA-C": "GTLRA-C20260721.xlsx"
+    },
+    "alignment": "merge on item_id (per-coder row orders are shuffled; positional alignment forbidden)"
+  },
+  "iaa": {
+    "data_quality": {
+      "n_rows": {
+        "A_RA-A": 450,
+        "B_RA-B": 450,
+        "C_RA-C": 450
+      },
+      "n_blank_code": {
+        "A_RA-A": 0,
+        "B_RA-B": 0,
+        "C_RA-C": 0
+      },
+      "n_out_of_vocab": {
+        "A_RA-A": 0,
+        "B_RA-B": 0,
+        "C_RA-C": 0
+      },
+      "raw_value_counts": {
+        "A_RA-A": {
+          "aa": 161,
+          "ug": 145,
+          "ww": 99,
+          "hf": 41,
+          "//": 3,
+          "wsc": 1
+        },
+        "B_RA-B": {
+          "ug": 176,
+          "aa": 141,
+          "ww": 78,
+          "hf": 36,
+          "//": 18,
+          "wsc": 1
+        },
+        "C_RA-C": {
+          "aa": 193,
+          "ug": 135,
+          "ww": 76,
+          "hf": 46
+        }
+      },
+      "key_value_counts": {
+        "ug": 153,
+        "aa": 152,
+        "ww": 104,
+        "hf": 41
+      },
+      "n_key_blank": 0
+    },
+    "fleiss_kappa_full9": {
+      "kappa": 0.7206,
+      "n": 450,
+      "n_total": 450,
+      "categories": [
+        "aa",
+        "ww",
+        "hf",
+        "ug",
+        "wsc",
+        "wc",
+        "//",
+        "us",
+        "na",
+        "other"
+      ]
+    },
+    "fleiss_kappa_coarse4": {
+      "kappa": 0.7325,
+      "n": 450,
+      "n_total": 450,
+      "categories": [
+        "aa",
+        "error",
+        "ug",
+        "other"
+      ],
+      "collapse_rule": "aa; error=ww∪hf∪wsc; ug; other=wc,//,na,us,other"
+    },
+    "pairwise_cohen_full9": {
+      "A_RA-A|B_RA-B": {
+        "kappa": 0.7673,
+        "po": 0.8333,
+        "n": 450
+      },
+      "A_RA-A|C_RA-C": {
+        "kappa": 0.7473,
+        "po": 0.8222,
+        "n": 450
+      },
+      "B_RA-B|C_RA-C": {
+        "kappa": 0.6499,
+        "po": 0.7511,
+        "n": 450
+      }
+    },
+    "pairwise_cohen_coarse4": {
+      "A_RA-A|B_RA-B": {
+        "kappa": 0.7815,
+        "po": 0.8511,
+        "n": 450
+      },
+      "A_RA-A|C_RA-C": {
+        "kappa": 0.7527,
+        "po": 0.8356,
+        "n": 450
+      },
+      "B_RA-B|C_RA-C": {
+        "kappa": 0.6662,
+        "po": 0.7733,
+        "n": 450
+      }
+    },
+    "per_coder_vs_key": {
+      "A_RA-A": {
+        "full": {
+          "match": 422,
+          "n": 450,
+          "pct": 93.78
+        },
+        "coarse": {
+          "match": 425,
+          "n": 450,
+          "pct": 94.44
+        },
+        "cohen_kappa_full": 0.9124
+      },
+      "B_RA-B": {
+        "full": {
+          "match": 379,
+          "n": 450,
+          "pct": 84.22
+        },
+        "coarse": {
+          "match": 387,
+          "n": 450,
+          "pct": 86.0
+        },
+        "cohen_kappa_full": 0.779
+      },
+      "C_RA-C": {
+        "full": {
+          "match": 375,
+          "n": 450,
+          "pct": 83.33
+        },
+        "coarse": {
+          "match": 378,
+          "n": 450,
+          "pct": 84.0
+        },
+        "cohen_kappa_full": 0.7635
+      }
+    },
+    "majority_vs_key": {
+      "full": {
+        "match": 416,
+        "n": 443,
+        "pct": 93.91,
+        "n_no_majority": 7
+      },
+      "coarse": {
+        "match": 419,
+        "n": 445,
+        "pct": 94.16
+      }
+    },
+    "per_category_fleiss_full9_min15": {
+      "Architectural Terminology": {
+        "fleiss_kappa": 0.8215,
+        "n": 54
+      },
+      "Building Name": {
+        "fleiss_kappa": 0.7782,
+        "n": 18
+      },
+      "Cultural/Social Claim": {
+        "fleiss_kappa": 0.5825,
+        "n": 44
+      },
+      "Date/Time Period": {
+        "fleiss_kappa": 0.7346,
+        "n": 57
+      },
+      "Historical Event/Context": {
+        "fleiss_kappa": 0.9332,
+        "n": 16
+      },
+      "Material/Construction": {
+        "fleiss_kappa": 0.5743,
+        "n": 57
+      },
+      "Person/Organization Name": {
+        "fleiss_kappa": 0.6841,
+        "n": 55
+      },
+      "Place/Location Name": {
+        "fleiss_kappa": 0.8961,
+        "n": 36
+      },
+      "Signage Transcription": {
+        "fleiss_kappa": 0.7692,
+        "n": 23
+      },
+      "Transport Mode": {
+        "fleiss_kappa": 0.6913,
+        "n": 56
+      }
+    }
+  },
+  "gtl5": {
+    "data_quality": {
+      "n_rows": {
+        "A_RA-A": 150,
+        "B_RA-B": 150,
+        "C_RA-C": 150
+      },
+      "n_blank_cls": {
+        "A_RA-A": 0,
+        "B_RA-B": 0,
+        "C_RA-C": 0
+      },
+      "n_out_of_vocab_cls": {
+        "A_RA-A": 0,
+        "B_RA-B": 0,
+        "C_RA-C": 0
+      },
+      "n_NEW_UNVERIFIABLE": {
+        "A_RA-A": 5,
+        "B_RA-B": 8,
+        "C_RA-C": 4
+      },
+      "note_NEW_UNVERIFIABLE": "code added in the completed coding template; not expressible in the 7-code comparator key; counted as disagreement in the headline result",
+      "cls_value_counts": {
+        "A_RA-A": {
+          "SAME": 28,
+          "CONDITION_SPECIFIC": 27,
+          "NEW_CORRECT": 25,
+          "CHANGED_NEUTRAL": 24,
+          "CHANGED_WORSE": 15,
+          "NEW_WRONG": 13,
+          "CHANGED_BETTER": 13,
+          "NEW_UNVERIFIABLE": 5
+        },
+        "B_RA-B": {
+          "CHANGED_NEUTRAL": 31,
+          "SAME": 26,
+          "NEW_CORRECT": 24,
+          "NEW_WRONG": 24,
+          "CHANGED_WORSE": 16,
+          "CONDITION_SPECIFIC": 13,
+          "CHANGED_BETTER": 8,
+          "NEW_UNVERIFIABLE": 8
+        },
+        "C_RA-C": {
+          "SAME": 26,
+          "CHANGED_NEUTRAL": 25,
+          "CONDITION_SPECIFIC": 24,
+          "NEW_CORRECT": 22,
+          "NEW_WRONG": 18,
+          "CHANGED_BETTER": 18,
+          "CHANGED_WORSE": 13,
+          "NEW_UNVERIFIABLE": 4
+        }
+      },
+      "key_cls_value_counts": {
+        "SAME": 22,
+        "NEW_WRONG": 22,
+        "NEW_CORRECT": 22,
+        "CONDITION_SPECIFIC": 22,
+        "CHANGED_BETTER": 22,
+        "CHANGED_NEUTRAL": 20,
+        "CHANGED_WORSE": 20
+      }
+    },
+    "per_coder_cls_vs_key": {
+      "A_RA-A": {
+        "match": 108,
+        "n": 150,
+        "pct": 72.0,
+        "cohen_kappa": 0.6751,
+        "excl_NEW_UNVERIFIABLE": {
+          "match": 108,
+          "n": 145,
+          "pct": 74.48
+        }
+      },
+      "B_RA-B": {
+        "match": 87,
+        "n": 150,
+        "pct": 58.0,
+        "cohen_kappa": 0.5146,
+        "excl_NEW_UNVERIFIABLE": {
+          "match": 87,
+          "n": 142,
+          "pct": 61.27
+        }
+      },
+      "C_RA-C": {
+        "match": 110,
+        "n": 150,
+        "pct": 73.33,
+        "cohen_kappa": 0.6901,
+        "excl_NEW_UNVERIFIABLE": {
+          "match": 110,
+          "n": 146,
+          "pct": 75.34
+        }
+      }
+    },
+    "fleiss_kappa_cls": {
+      "kappa": 0.666,
+      "n": 150,
+      "n_total": 150,
+      "categories": [
+        "SAME",
+        "NEW_CORRECT",
+        "NEW_WRONG",
+        "CHANGED_BETTER",
+        "CHANGED_WORSE",
+        "CHANGED_NEUTRAL",
+        "CONDITION_SPECIFIC",
+        "NEW_UNVERIFIABLE",
+        "BASELINE_UNKNOWN",
+        "OTHER"
+      ]
+    },
+    "pairwise_cohen_cls": {
+      "A_RA-A|B_RA-B": {
+        "kappa": 0.5821,
+        "po": 0.64,
+        "n": 150
+      },
+      "A_RA-A|C_RA-C": {
+        "kappa": 0.8289,
+        "po": 0.8533,
+        "n": 150
+      },
+      "B_RA-B|C_RA-C": {
+        "kappa": 0.5901,
+        "po": 0.6467,
+        "n": 150
+      }
+    },
+    "majority_cls_vs_key": {
+      "match": 111,
+      "n": 143,
+      "pct": 77.62,
+      "n_no_majority": 7,
+      "n_majority_NEW_UNVERIFIABLE": 4,
+      "excl_NEW_UNVERIFIABLE": {
+        "match": 111,
+        "n": 139,
+        "pct": 79.86
+      },
+      "AB_consensus_vs_key": {
+        "match": 77,
+        "n": 96,
+        "pct": 80.21,
+        "note": "rows where coders A and B agree; used to assess the impact of outlier coder C"
+      }
+    },
+    "confusion_key_to_majority_offdiag_top10": {
+      "NEW_WRONG→CONDITION_SPECIFIC": 3,
+      "CHANGED_BETTER→CHANGED_NEUTRAL": 3,
+      "CHANGED_WORSE→CHANGED_NEUTRAL": 3,
+      "NEW_CORRECT→SAME": 3,
+      "CHANGED_WORSE→CONDITION_SPECIFIC": 2,
+      "CONDITION_SPECIFIC→NEW_CORRECT": 2,
+      "CHANGED_BETTER→SAME": 2,
+      "NEW_CORRECT→NEW_UNVERIFIABLE": 2,
+      "CHANGED_BETTER→CHANGED_WORSE": 1,
+      "SAME→NEW_UNVERIFIABLE": 1
+    },
+    "review_code_dim": {
+      "n_key_missing": 6,
+      "per_coder_vs_key": {
+        "A_RA-A": {
+          "match": 110,
+          "n": 144,
+          "pct": 76.39
+        },
+        "B_RA-B": {
+          "match": 104,
+          "n": 144,
+          "pct": 72.22
+        },
+        "C_RA-C": {
+          "match": 110,
+          "n": 144,
+          "pct": 76.39
+        }
+      },
+      "fleiss_kappa": {
+        "kappa": 0.828,
+        "n": 150
+      },
+      "majority_vs_key": {
+        "match": 109,
+        "n": 144,
+        "pct": 75.69
+      }
+    }
+  }
+}
