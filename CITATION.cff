@@ -46,6 +46,7 @@ authors:
     affiliation: Diduhui Studio
   - family-names: Kong
     given-names: Deqian
+    orcid: "https://orcid.org/0009-0000-4079-0674"
     affiliation: University of California, Los Angeles
   - family-names: Song
     given-names: Zhuangzhuang
@@ -106,6 +107,7 @@ preferred-citation:
       affiliation: Diduhui Studio
     - family-names: Kong
       given-names: Deqian
+      orcid: "https://orcid.org/0009-0000-4079-0674"
       affiliation: University of California, Los Angeles
     - family-names: Song
       given-names: Zhuangzhuang
