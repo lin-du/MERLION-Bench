@@ -38,6 +38,7 @@ abstract: >-
 authors:
   - family-names: Du
     given-names: Lin
+    orcid: "https://orcid.org/0000-0002-3174-7110"
     affiliation: The Hong Kong Polytechnic University
     email: lin.du@polyu.edu.hk
   - family-names: Li
@@ -90,6 +91,7 @@ preferred-citation:
   authors:
     - family-names: Du
       given-names: Lin
+      orcid: "https://orcid.org/0000-0002-3174-7110"
       affiliation: The Hong Kong Polytechnic University
       email: lin.du@polyu.edu.hk
     - family-names: Li

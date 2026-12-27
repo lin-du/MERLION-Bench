@@ -5,7 +5,8 @@
   "creators": [
     {
       "name": "Du, Lin",
-      "affiliation": "The Hong Kong Polytechnic University"
+      "affiliation": "The Hong Kong Polytechnic University",
+      "orcid": "0000-0002-3174-7110"
     },
     {
       "name": "Li, Haolin",
@@ -43,9 +44,15 @@
   "notes": "Funding: Heritage Research Grant HRG-072, National Heritage Board, Singapore (\"AI Interpretation of Singapore's Visual Heritage: Benchmarking and Archival AI Platform\"). Dual licensing: data and evaluation materials CC BY-NC 4.0 (recorded license); code under code/ and analysis/ MIT License (see LICENSE). Image files of the NUS Libraries collection are not distributed. Ground-truth snapshot 2026-07-20; release built 2026-12-15.",
   "related_identifiers": [
     {
-      "identifier": "https://arxiv.org/abs/2612.33987",
+      "identifier": "10.48550/arXiv.2612.33987",
       "relation": "isSupplementTo",
       "resource_type": "publication-conferencepaper",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://github.com/lin-du/MERLION-Bench/tree/v1.0.0",
+      "relation": "isSupplementTo",
+      "resource_type": "dataset",
       "scheme": "url"
     },
     {

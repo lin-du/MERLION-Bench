@@ -79,7 +79,7 @@ How the data were made, in five steps (details in Sections 3 and 5 of the paper 
 | `code/eval/`, `code/iaa/` | Item builder, model runners (one per panel model), aggregator, and the agreement script. API keys are placeholders (`code/SECRETS.md`). |
 | `analysis/stamp_style_pilot/` | Stimulus generator, runner, results, and summary of the stamp-style pilot (Appendix K). |
 | `images/catalogue_manifest.csv` | The `spc_id` of every corpus image with its subset (identifiers without the `_F001` file suffix used in the claim tables). |
-| `LICENSE`, `CITATION.cff`, `VERSION.json`, `MANIFEST.sha256` | License terms, citation metadata, the release snapshot record (data snapshot 2026-07-20, built 2026-12-15), and SHA-256 hashes of the released files. |
+| `LICENSE`, `CITATION.cff`, `CITATION.bib`, `VERSION.json`, `MANIFEST.sha256` | License terms, citation metadata, the release snapshot record (data snapshot 2026-07-20, built 2026-12-15), and SHA-256 hashes of the released files. |
 
 ## Tasks
 
@@ -232,7 +232,7 @@ Maintainer of record: the corresponding author, Lin Du (The Hong Kong Polytechni
 
 ## Citation
 
-`CITATION.cff` at the repository root carries this metadata, so GitHub's "Cite this repository" button produces the reference directly.
+`CITATION.cff` at the repository root carries this metadata, so GitHub's "Cite this repository" button produces the reference directly. `CITATION.bib` holds the same entry, the arXiv preprint entry and a dataset entry, ready to import into a reference manager.
 
 ```bibtex
 @inproceedings{du2027merlion,
