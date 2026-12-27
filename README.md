@@ -41,6 +41,7 @@ Galleries, libraries, archives and museums (the GLAM sector) are beginning to de
 - AAAI-27 Special Track on AI for Social Impact: <https://aaai.org/conference/aaai/aaai-27/aisi-call/>
 - Hugging Face Datasets mirror (every table as Parquet with one configuration each, loadable with `datasets`): <https://huggingface.co/datasets/lin-du/MERLION-Bench>
 - Archived snapshot with DOI (Zenodo): <https://doi.org/10.5281/zenodo.25684119> (concept DOI, always resolves to the latest version; v1.0.0 is <https://doi.org/10.5281/zenodo.25684120>)
+- Wikidata items: dataset <https://www.wikidata.org/wiki/Q143154862> (Q143154862), paper <https://www.wikidata.org/wiki/Q143154875> (Q143154875)
 
 ## Corpus at a glance
 
