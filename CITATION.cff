@@ -81,6 +81,13 @@ identifiers:
   - type: url
     value: "https://huggingface.co/datasets/lin-du/MERLION-Bench"
     description: Hugging Face Datasets mirror of the released tables (Parquet)
+  - type: doi
+    value: 10.5281/zenodo.25684119
+    description: Zenodo concept DOI of the dataset archive (resolves to the latest version)
+  - type: doi
+    value: 10.5281/zenodo.25684120
+    description: Zenodo DOI of the v1.0.0 snapshot
+doi: 10.5281/zenodo.25684119
 date-released: 2026-12-15
 version: 1.0.0
 preferred-citation:

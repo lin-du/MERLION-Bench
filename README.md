@@ -3,6 +3,7 @@
 **Seeing the Past or Reading the Label? Claim-Level Measurement of Text Reliance and Error Propagation in VLM Descriptions of Historical Photographs**
 
 [![arXiv](https://img.shields.io/badge/arXiv-2612.33987-b31b1b)](https://arxiv.org/abs/2612.33987)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25684119.svg)](https://doi.org/10.5281/zenodo.25684119)
 [![Hugging Face Dataset](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Dataset-yellow)](https://huggingface.co/datasets/lin-du/MERLION-Bench)
 [![AAAI-27 AISI](https://img.shields.io/badge/AAAI--27-AISI%20track-1f6feb)](https://aaai.org/conference/aaai/aaai-27/aisi-call/)
 [![Project page](https://img.shields.io/badge/Project%20page-lin--du.github.io-0a7ea4)](https://lin-du.github.io/MERLION-Bench/)
@@ -39,6 +40,7 @@ Galleries, libraries, archives and museums (the GLAM sector) are beginning to de
 - Codebook of verdict and change codes: [codebook.md](codebook.md)
 - AAAI-27 Special Track on AI for Social Impact: <https://aaai.org/conference/aaai/aaai-27/aisi-call/>
 - Hugging Face Datasets mirror (every table as Parquet with one configuration each, loadable with `datasets`): <https://huggingface.co/datasets/lin-du/MERLION-Bench>
+- Archived snapshot with DOI (Zenodo): <https://doi.org/10.5281/zenodo.25684119> (concept DOI, always resolves to the latest version; v1.0.0 is <https://doi.org/10.5281/zenodo.25684120>)
 
 ## Corpus at a glance
 
@@ -228,11 +230,13 @@ Data and evaluation materials (`data/`, `eval/`, `datasheet.md`, `codebook.md`, 
 
 ## Maintenance and contact
 
-Maintainer of record: the corresponding author, Lin Du (The Hong Kong Polytechnic University, lin.du@polyu.edu.hk). Corrections and questions are accepted through the issue tracker of this repository (datasheet, C.7). Each released snapshot is versioned: `VERSION.json` records the data snapshot (2026-07-20) and build date (2026-12-15), and `MANIFEST.sha256` lists the hash of every released file. This is release 1.0.0. The claim tables, task files and model outputs are mirrored on the Hugging Face Hub at <https://huggingface.co/datasets/lin-du/MERLION-Bench>; a DOI-carrying archival mirror is forthcoming.
+Maintainer of record: the corresponding author, Lin Du (The Hong Kong Polytechnic University, lin.du@polyu.edu.hk). Corrections and questions are accepted through the issue tracker of this repository (datasheet, C.7). Each released snapshot is versioned: `VERSION.json` records the data snapshot (2026-07-20) and build date (2026-12-15), and `MANIFEST.sha256` lists the hash of every released file. This is release 1.0.0. The claim tables, task files and model outputs are mirrored on the Hugging Face Hub at <https://huggingface.co/datasets/lin-du/MERLION-Bench>. Every GitHub release is archived on Zenodo with its own DOI under the concept DOI [10.5281/zenodo.25684119](https://doi.org/10.5281/zenodo.25684119) (v1.0.0: [10.5281/zenodo.25684120](https://doi.org/10.5281/zenodo.25684120)).
 
 ## Citation
 
 `CITATION.cff` at the repository root carries this metadata, so GitHub's "Cite this repository" button produces the reference directly. `CITATION.bib` holds the same entry, the arXiv preprint entry and a dataset entry, ready to import into a reference manager.
+
+Dataset archive: <https://doi.org/10.5281/zenodo.25684119> (concept DOI, resolves to the latest snapshot); v1.0.0: <https://doi.org/10.5281/zenodo.25684120>. When you use the released data or evaluation suite, cite the dataset record (`merlionbench2026data` in `CITATION.bib`) in addition to the paper.
 
 ```bibtex
 @inproceedings{du2027merlion,

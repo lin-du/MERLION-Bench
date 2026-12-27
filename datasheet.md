@@ -52,10 +52,10 @@ Annotation generation (Appendix A.1), claim decomposition with a significance fi
 
 ### C.6 Distribution
 
-**How and when will the dataset be distributed?** Two steps: at submission, an anonymous supplementary archive (datasheet, codebook, 100 sample claims in JSONL, the evaluation suite, and the pipeline notebooks); after acceptance, a public dataset repository with a DOI-carrying archival mirror and a code repository. The unconditional and conditional parts of the release are listed in Appendix I.1.
+**How and when will the dataset be distributed?** Two steps: at submission, an anonymous supplementary archive (datasheet, codebook, 100 sample claims in JSONL, the evaluation suite, and the pipeline notebooks); after acceptance, a public dataset repository with a DOI-carrying archival mirror and a code repository. The archival mirror is Zenodo (concept DOI 10.5281/zenodo.25684119, resolving to the latest snapshot; the v1.0.0 snapshot is 10.5281/zenodo.25684120), the code repository is https://github.com/lin-du/MERLION-Bench, and the tables are also mirrored on the Hugging Face Hub at https://huggingface.co/datasets/lin-du/MERLION-Bench. The unconditional and conditional parts of the release are listed in Appendix I.1.
 
 **Under what license?** Annotations and claims under CC BY-NC 4.0; code under MIT; images under terms designated by NUS Libraries (Appendix I.3).
 
 ### C.7 Maintenance
 
-Maintainer of record: the corresponding author (Lin Du). Corrections are accepted through the public code repository's issue tracker; each released snapshot is versioned, and frozen snapshots are guaranteed by the DOI-carrying archival mirror.
+Maintainer of record: the corresponding author (Lin Du). Corrections are accepted through the public code repository's issue tracker; each released snapshot is versioned, and frozen snapshots are guaranteed by the DOI-carrying archival mirror (Zenodo, concept DOI 10.5281/zenodo.25684119; each GitHub release receives its own version DOI).

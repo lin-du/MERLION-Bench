@@ -179,8 +179,8 @@
       "alternateName": "MERLION-Bench: claim-level factuality corpus and caption-perturbation benchmark for VLM descriptions of historical photographs",
       "description": "MERLION-Bench measures whether vision-language models describe historical photographs from the pixels or from the caption printed on them. It contains (1) a claim-level factuality corpus of 59,394 atomic claims in 13 categories, extracted from VLM-written three-level descriptions of 748 annotated Singapore postcards and photographs (782 images, c. 1880 to 1970, from the digitized collection of NUS Libraries), each claim carrying a nine-code verdict, a severity, an evidence link, and an adjudication tier (14,228 claims carry explicit expert rulings; the rest are AI-reviewer verdicts endorsed by exception under expert oversight); (2) a caption-perturbation layer of 95,754 claims from 1,231 re-annotations of the same images with all embedded text masked (Text-Cut, TCT) or a real but wrong place name stamped on (Renamed, RNM), classified against the baseline with change codes, plus the human-verified planted-name manifest; and (3) an evaluation suite of six automatically scorable tasks (claim verification, landmark identification, Singapore-or-not attribution, text inventory, counterfactual pairs, period-caption audit) with items exactly as served, gold labels, frozen response caches of eight evaluated VLMs and an off-panel control, and every leaderboard table behind the paper. Image files are not distributed; every table joins on the collection identifier spc_id, and the masking and stamping notebooks together with the human-verified planted-name manifest rebuild the perturbed images from the originals.",
       "url": "https://github.com/lin-du/MERLION-Bench",
-      "sameAs": ["https://lin-du.github.io/MERLION-Bench/", "https://huggingface.co/datasets/lin-du/MERLION-Bench"],
-      "identifier": "https://github.com/lin-du/MERLION-Bench",
+      "sameAs": ["https://lin-du.github.io/MERLION-Bench/", "https://huggingface.co/datasets/lin-du/MERLION-Bench", "https://doi.org/10.5281/zenodo.25684119", "https://zenodo.org/records/25684120"],
+      "identifier": [{"@type": "PropertyValue", "propertyID": "DOI", "value": "10.5281/zenodo.25684119"}, "https://github.com/lin-du/MERLION-Bench"],
       "creator": [
         {"@type": "Person", "@id": "https://lin-du.github.io/MERLION-Bench/#lin-du", "name": "Lin Du", "affiliation": {"@type": "Organization", "name": "The Hong Kong Polytechnic University"}},
         {"@type": "Person", "@id": "https://lin-du.github.io/MERLION-Bench/#haolin-li", "name": "Haolin Li", "affiliation": {"@type": "Organization", "name": "Diduhui Studio"}},
@@ -228,6 +228,12 @@
           "name": "MERLION-Bench on the Hugging Face Hub (Parquet twin of every table, one configuration each, loadable with the datasets library)",
           "contentUrl": "https://huggingface.co/datasets/lin-du/MERLION-Bench",
           "encodingFormat": ["application/vnd.apache.parquet", "text/csv", "application/jsonl"]
+        },
+        {
+          "@type": "DataDownload",
+          "name": "MERLION-Bench v1.0.0 archived on Zenodo (zip archive of the tagged release, DOI 10.5281/zenodo.25684120)",
+          "contentUrl": "https://zenodo.org/records/25684120",
+          "encodingFormat": "application/zip"
         }
       ],
       "temporalCoverage": "1880/1970",
@@ -349,6 +355,7 @@ footer.site p{margin:0 0 .6rem}
       <li><a class="btn" href="https://arxiv.org/pdf/2612.33987">PDF</a></li>
       <li><a class="btn" href="https://github.com/lin-du/MERLION-Bench">Code &amp; Data on GitHub</a></li>
       <li><a class="btn" href="https://huggingface.co/datasets/lin-du/MERLION-Bench">Dataset on Hugging Face</a></li>
+      <li><a class="btn" href="https://doi.org/10.5281/zenodo.25684119">DOI (Zenodo)</a></li>
       <li><a class="btn" href="https://github.com/lin-du/MERLION-Bench/blob/main/paper/MERLION-Bench_technical_appendix.pdf">Technical appendix</a></li>
       <li><a class="btn" href="#citation">BibTeX</a></li>
     </ul>
@@ -513,7 +520,7 @@ footer.site p{margin:0 0 .6rem}
 
     <section id="download" aria-labelledby="download-h">
       <h2 id="download-h">Download and license</h2>
-      <p>Everything is in the public repository <a href="https://github.com/lin-du/MERLION-Bench">github.com/lin-du/MERLION-Bench</a> (snapshot of 20 July 2026, release built 15 December 2026, version 1.0.0; a <a href="https://github.com/lin-du/MERLION-Bench/blob/main/MANIFEST.sha256">SHA-256 manifest</a> covers every file). The same tables are mirrored on the Hugging Face Hub at <a href="https://huggingface.co/datasets/lin-du/MERLION-Bench">huggingface.co/datasets/lin-du/MERLION-Bench</a>, with a Parquet twin of every table and one configuration each, so that <code>load_dataset("lin-du/MERLION-Bench", "claims_baseline")</code> returns the baseline claims directly.</p>
+      <p>Everything is in the public repository <a href="https://github.com/lin-du/MERLION-Bench">github.com/lin-du/MERLION-Bench</a> (snapshot of 20 July 2026, release built 15 December 2026, version 1.0.0; a <a href="https://github.com/lin-du/MERLION-Bench/blob/main/MANIFEST.sha256">SHA-256 manifest</a> covers every file). The same tables are mirrored on the Hugging Face Hub at <a href="https://huggingface.co/datasets/lin-du/MERLION-Bench">huggingface.co/datasets/lin-du/MERLION-Bench</a>, with a Parquet twin of every table and one configuration each, so that <code>load_dataset("lin-du/MERLION-Bench", "claims_baseline")</code> returns the baseline claims directly. Every release is archived on Zenodo: the concept DOI <a href="https://doi.org/10.5281/zenodo.25684119">10.5281/zenodo.25684119</a> always resolves to the latest version, and v1.0.0 is <a href="https://doi.org/10.5281/zenodo.25684120">10.5281/zenodo.25684120</a>.</p>
       <ul>
         <li><a href="https://github.com/lin-du/MERLION-Bench/tree/main/data/claims">data/claims/</a>: the 59,394 baseline claims and 95,754 perturbed claims as CSV, one file per subset, with verdicts, confidence, evidence links, adjudication tier and change codes; <a href="https://github.com/lin-du/MERLION-Bench/tree/main/data/seed_files">data/seed_files/</a>: the frozen seed files (country gold, caption-error gold, misfile and leak exclusions); <a href="https://github.com/lin-du/MERLION-Bench/blob/main/data/stats_20260720.json">stats_20260720.json</a>, <a href="https://github.com/lin-du/MERLION-Bench/blob/main/data/bootstrap_cis.json">bootstrap_cis.json</a> and <a href="https://github.com/lin-du/MERLION-Bench/blob/main/data/iaa_results.json">iaa_results.json</a>: frozen corpus statistics, bootstrap intervals and agreement studies.</li>
         <li><a href="https://github.com/lin-du/MERLION-Bench/tree/main/eval/items">eval/items/</a> and <a href="https://github.com/lin-du/MERLION-Bench/tree/main/eval/gold">eval/gold/</a>: task items for T1, T2, T3, T6, T7 and T8 exactly as served (JSONL), gold labels, the human-verified <a href="https://github.com/lin-du/MERLION-Bench/blob/main/eval/gold/planted_name_manifest_v3.csv">planted-name manifest</a> and the T7 audit table.</li>
@@ -541,6 +548,7 @@ footer.site p{margin:0 0 .6rem}
   primaryClass  = {cs.CV},
   url       = {https://arxiv.org/abs/2612.33987}
 }</code></pre>
+      <p>Dataset archive: <a href="https://doi.org/10.5281/zenodo.25684119">doi:10.5281/zenodo.25684119</a> (concept DOI, latest version); v1.0.0: <a href="https://doi.org/10.5281/zenodo.25684120">doi:10.5281/zenodo.25684120</a>. Cite it in addition to the paper when you use the data or the evaluation suite.</p>
       <p class="note" id="copy-status" aria-live="polite"></p>
     </section>
 
