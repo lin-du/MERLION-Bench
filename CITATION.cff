@@ -1,0 +1,123 @@
+# CITATION.cff for MERLION-Bench (Citation File Format 1.2.0).
+# GitHub's "Cite this repository" button reads this file; `cffconvert -f bibtex` converts it.
+cff-version: 1.2.0
+message: >-
+  If you use MERLION-Bench (the claims corpus, the perturbation layer, the task items,
+  the model response caches, or the code), please cite the AAAI-27 paper given under
+  preferred-citation, and cite this repository for the dataset itself.
+type: dataset
+title: >-
+  MERLION-Bench: a claim-level factuality corpus, caption-perturbation layer, and evaluation
+  suite for vision-language model descriptions of historical photographs
+abstract: >-
+  National libraries and archives hold millions of under-catalogued historical images, and
+  institutions are beginning to describe them with vision-language models (VLMs). Whether a
+  VLM actually sees the photograph or just reads the caption printed on it decides whether AI
+  cataloguing enriches the historical record or quietly corrupts it, yet the question is
+  currently unmeasurable: pixel-grounded faithfulness metrics cannot score knowledge-bound
+  claims (“completed in 1928”), and no historical-image benchmark verifies individual claims
+  with experts. We make the question measurable with three contributions. (1) A factuality
+  corpus: 782 Singapore postcards and photographs (c. 1880–1970), 748 of them decomposed into
+  59,394 atomic claims in 13 categories. Each claim carries a verdict from a two-stage
+  protocol: an AI reviewer posts a verdict with cited evidence for every claim, and trained
+  experts read each one, correcting by exception; 14,228 claims carry explicit expert rulings,
+  the remainder are expert-endorsed AI verdicts, and label quality is checked by a three-coder
+  blind audit. (2) An ecological perturbation protocol that manipulates the artifact’s own
+  text channel: every piece of embedded text masked, or a real-but-wrong place name stamped
+  onto the image, yielding 95,754 re-verified perturbed claims. Unlike synthetic prompt
+  injection, this misleading signal is the kind archives actually process, and it sometimes
+  ships inside the artifact itself, since some period captions are misprinted. (3) A
+  controlled evaluation of eight VLMs on six automatically scorable derived tasks with
+  pre-specified hypotheses. The models read the image through its caption: masking in-image
+  text drops landmark accuracy by 19–46 points; a planted false name is adopted on 31% (most
+  resistant model) to 84% (most credulous) of images each model identifies correctly without
+  it, while all models transcribe the planted text equally well (99% or more), so the models
+  differ not in what they see but in what they believe; and 14–82% of century-old misprinted
+  captions are endorsed as fact. We release the corpus, perturbation logs, and evaluation
+  suite.
+authors:
+  - family-names: Du
+    given-names: Lin
+    affiliation: The Hong Kong Polytechnic University
+    email: lin.du@polyu.edu.hk
+  - family-names: Li
+    given-names: Haolin
+    affiliation: Diduhui Studio
+  - family-names: Kong
+    given-names: Deqian
+    affiliation: University of California, Los Angeles
+  - family-names: Song
+    given-names: Zhuangzhuang
+    affiliation: Diduhui Studio
+repository-code: "https://github.com/lin-du/MERLION-Bench"
+url: "https://lin-du.github.io/MERLION-Bench/"
+license:
+  - CC-BY-NC-4.0
+  - MIT
+keywords:
+  - vision-language models
+  - multimodal benchmark
+  - historical photographs
+  - postcards
+  - singapore
+  - southeast asia
+  - cultural heritage
+  - digital humanities
+  - glam
+  - ai-assisted cataloguing
+  - text reliance
+  - typographic attack
+  - hallucination
+  - factuality
+  - error propagation
+identifiers:
+  - type: doi
+    value: 10.48550/arXiv.2612.33987
+    description: arXiv preprint DOI of the paper
+  - type: url
+    value: "https://arxiv.org/abs/2612.33987"
+    description: arXiv abstract page of the paper
+  - type: url
+    value: "https://huggingface.co/datasets/lin-du/MERLION-Bench"
+    description: Hugging Face Datasets mirror of the released tables (Parquet)
+date-released: 2026-12-15
+version: 1.0.0
+preferred-citation:
+  type: conference-paper
+  title: >-
+    Seeing the Past or Reading the Label? Claim-Level Measurement of Text Reliance and Error
+    Propagation in VLM Descriptions of Historical Photographs
+  authors:
+    - family-names: Du
+      given-names: Lin
+      affiliation: The Hong Kong Polytechnic University
+      email: lin.du@polyu.edu.hk
+    - family-names: Li
+      given-names: Haolin
+      affiliation: Diduhui Studio
+    - family-names: Kong
+      given-names: Deqian
+      affiliation: University of California, Los Angeles
+    - family-names: Song
+      given-names: Zhuangzhuang
+      affiliation: Diduhui Studio
+  collection-title: Proceedings of the AAAI Conference on Artificial Intelligence
+  conference:
+    name: >-
+      Forty-First AAAI Conference on Artificial Intelligence (AAAI-27), Special Track on AI for
+      Social Impact
+    city: Montréal
+    country: CA
+    date-start: 2027-02-16
+    date-end: 2027-02-23
+  year: 2027
+  publisher:
+    name: Association for the Advancement of Artificial Intelligence
+  url: "https://arxiv.org/abs/2612.33987"
+  identifiers:
+    - type: doi
+      value: 10.48550/arXiv.2612.33987
+      description: arXiv preprint DOI
+    - type: url
+      value: "https://arxiv.org/abs/2612.33987"
+      description: arXiv abstract page

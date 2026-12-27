@@ -1,0 +1,77 @@
+{
+  "upload_type": "dataset",
+  "publication_date": "2026-12-15",
+  "title": "MERLION-Bench: claim-level benchmark of text reliance and error propagation in VLM descriptions of historical photographs (data, evaluation suite, model outputs, code)",
+  "creators": [
+    {
+      "name": "Du, Lin",
+      "affiliation": "The Hong Kong Polytechnic University"
+    },
+    {
+      "name": "Li, Haolin",
+      "affiliation": "Diduhui Studio"
+    },
+    {
+      "name": "Kong, Deqian",
+      "affiliation": "University of California, Los Angeles"
+    },
+    {
+      "name": "Song, Zhuangzhuang",
+      "affiliation": "Diduhui Studio"
+    }
+  ],
+  "description": "<p>MERLION-Bench measures whether vision-language models (VLMs) describe historical photographs from the pixels or from the caption printed on them. This record is the frozen archival mirror of the public repository <a href=\"https://github.com/lin-du/MERLION-Bench\">lin-du/MERLION-Bench</a> at release v1.0.0 (ground-truth snapshot 2026-07-20; release built 2026-12-15). It accompanies the paper <em>Seeing the Past or Reading the Label? Claim-Level Measurement of Text Reliance and Error Propagation in VLM Descriptions of Historical Photographs</em> by Lin Du, Haolin Li, Deqian Kong and Zhuangzhuang Song (AAAI-27, Special Track on AI for Social Impact; <a href=\"https://arxiv.org/abs/2612.33987\">arXiv:2612.33987</a>; project page <a href=\"https://lin-du.github.io/MERLION-Bench/\">lin-du.github.io/MERLION-Bench</a>). A Parquet mirror of every table is on the Hugging Face Hub at <a href=\"https://huggingface.co/datasets/lin-du/MERLION-Bench\">huggingface.co/datasets/lin-du/MERLION-Bench</a>.</p><p><strong>Contents.</strong> (1) A claim-level factuality corpus: 59,394 atomic claims in 13 categories from 748 annotated Singapore postcards and photographs (782 images, c. 1880-1970, digitized collection of NUS Libraries), each with a verdict from a two-stage protocol (an AI reviewer with cited evidence, then trained research assistants correcting by exception; 14,228 claims carry explicit expert rulings). (2) A caption-perturbation layer: 95,754 re-verified claims from the same images with all embedded text masked (Text-Cut, TCT) or a real but wrong place name stamped on (Renamed, RNM), with the human-verified planted-name manifest. (3) An evaluation suite of six automatically scorable tasks (T1, T2, T3, T6, T7, T8) with items, gold labels, the frozen response caches of eight VLMs (Gemini 3.1 Pro, Gemini 3.1 Flash-Lite, GPT-5.6 Sol, Claude Opus 4.8, Qwen3.7 Plus, SEA-LION v4.5 27B, Llama 4 Maverick, Mistral Large 3) and an off-panel control, leaderboards and diagnostic tables, scoring code, pipeline notebooks, the datasheet, the codebook and the technical appendix (Appendices A to L).</p><p><strong>Images.</strong> The photographs and postcards belong to the digitized collection of NUS Libraries (National University of Singapore) and are not included in this record; every table joins on the collection identifier <code>spc_id</code>, and the masking and stamping notebooks together with the human-verified planted-name manifest allow holders of the originals to rebuild the perturbed images and rescore every task.</p><p><strong>Licenses.</strong> Data and evaluation materials (<code>data/</code>, <code>eval/</code>, <code>paper/</code>, <code>datasheet.md</code>, <code>codebook.md</code>, <code>VERSION.json</code>, <code>MANIFEST.sha256</code>) are released under CC BY-NC 4.0, the license recorded for this record. Code (<code>code/</code> and <code>analysis/</code>) is released under the MIT License; see the <code>LICENSE</code> file in the archive.</p><p><strong>Funding.</strong> Heritage Research Grant HRG-072 of the National Heritage Board, Singapore (\"AI Interpretation of Singapore's Visual Heritage: Benchmarking and Archival AI Platform\").</p><p><strong>Citation.</strong> Please cite the paper (arXiv:2612.33987; AAAI-27) for the work and this record's DOI for the data. Corrections are accepted through the repository's issue tracker; each released snapshot is versioned, and this archive guarantees the frozen snapshot.</p>",
+  "access_right": "open",
+  "license": "cc-by-nc-4.0",
+  "keywords": [
+    "vision-language models",
+    "benchmark",
+    "hallucination",
+    "factuality",
+    "claim-level evaluation",
+    "historical photographs",
+    "postcards",
+    "Singapore",
+    "cultural heritage",
+    "digital humanities",
+    "GLAM",
+    "archives",
+    "typographic attack",
+    "caption bias",
+    "AI for Social Impact"
+  ],
+  "notes": "Funding: Heritage Research Grant HRG-072, National Heritage Board, Singapore (\"AI Interpretation of Singapore's Visual Heritage: Benchmarking and Archival AI Platform\"). Dual licensing: data and evaluation materials CC BY-NC 4.0 (recorded license); code under code/ and analysis/ MIT License (see LICENSE). Image files of the NUS Libraries collection are not distributed. Ground-truth snapshot 2026-07-20; release built 2026-12-15.",
+  "related_identifiers": [
+    {
+      "identifier": "https://arxiv.org/abs/2612.33987",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-conferencepaper",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://huggingface.co/datasets/lin-du/MERLION-Bench",
+      "relation": "isOriginalFormOf",
+      "resource_type": "dataset",
+      "scheme": "url"
+    }
+  ],
+  "contributors": [
+    {
+      "name": "National Heritage Board, Singapore",
+      "type": "Sponsor"
+    }
+  ],
+  "references": [
+    "Du, L., Li, H., Kong, D., & Song, Z. (2027). Seeing the Past or Reading the Label? Claim-Level Measurement of Text Reliance and Error Propagation in VLM Descriptions of Historical Photographs. Proceedings of the AAAI Conference on Artificial Intelligence (AAAI-27), Special Track on AI for Social Impact. arXiv:2612.33987"
+  ],
+  "version": "1.0.0",
+  "language": "eng",
+  "communities": [
+    {
+      "identifier": "ai4lam"
+    },
+    {
+      "identifier": "dhdatasets"
+    }
+  ]
+}

@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Seeing the Past or Reading the Label? Claim-Level Measurement of Text Reliance and Error Propagation in VLM Descriptions of Historical Photographs | MERLION-Bench</title>
+<meta name="description" content="MERLION-Bench: 59,394 expert-overseen claims on 782 historical Singapore photographs, and an eight-VLM test of whether models see the image or read its caption.">
+<meta name="keywords" content="MERLION-Bench, vision-language models, VLM benchmark, multimodal benchmark, text reliance, caption bias, typographic attack, OCR shortcut, hallucination, factuality, error propagation, knowledge-bound claims, AI-assisted cataloguing, digital humanities, GLAM, cultural heritage, historical photographs, historical postcards, Singapore, Southeast Asia, AAAI-27, AI for Social Impact">
+<meta name="author" content="Lin Du, Haolin Li, Deqian Kong, Zhuangzhuang Song">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://lin-du.github.io/MERLION-Bench/">
+<link rel="sitemap" type="application/xml" href="https://lin-du.github.io/MERLION-Bench/sitemap.xml">
+
+<!-- Open Graph -->
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="MERLION-Bench">
+<meta property="og:locale" content="en_US">
+<meta property="og:url" content="https://lin-du.github.io/MERLION-Bench/">
+<meta property="og:title" content="MERLION-Bench: Do vision-language models see historical photographs, or read the caption?">
+<meta property="og:description" content="59,394 expert-overseen claims on 782 historical Singapore photographs, a caption-perturbation protocol, and an eight-VLM evaluation. AAAI-27, AI for Social Impact. arXiv:2612.33987.">
+<meta property="og:image" content="https://lin-du.github.io/MERLION-Bench/assets/social-preview.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta property="og:image:alt" content="MERLION-Bench: paper title, headline finding, and a postcard shown in the original, text-masked, and false-name-stamped conditions">
+<meta property="article:published_time" content="2026-12-21">
+<meta property="article:author" content="Lin Du">
+
+<!-- Twitter / X card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="MERLION-Bench: Do vision-language models see historical photographs, or read the caption?">
+<meta name="twitter:description" content="59,394 expert-overseen claims on 782 historical Singapore photographs, a caption-perturbation protocol, and an eight-VLM evaluation. AAAI-27, AI for Social Impact.">
+<meta name="twitter:image" content="https://lin-du.github.io/MERLION-Bench/assets/social-preview.png">
+<meta name="twitter:image:alt" content="MERLION-Bench: paper title, headline finding, and a postcard shown in the original, text-masked, and false-name-stamped conditions">
+
+<!-- Google Scholar / Highwire Press tags -->
+<meta name="citation_title" content="Seeing the Past or Reading the Label? Claim-Level Measurement of Text Reliance and Error Propagation in VLM Descriptions of Historical Photographs">
+<meta name="citation_author" content="Du, Lin">
+<meta name="citation_author_institution" content="The Hong Kong Polytechnic University">
+<meta name="citation_author_email" content="lin.du@polyu.edu.hk">
+<meta name="citation_author" content="Li, Haolin">
+<meta name="citation_author_institution" content="Diduhui Studio">
+<meta name="citation_author" content="Kong, Deqian">
+<meta name="citation_author_institution" content="University of California, Los Angeles">
+<meta name="citation_author" content="Song, Zhuangzhuang">
+<meta name="citation_author_institution" content="Diduhui Studio">
+<meta name="citation_publication_date" content="2026/12/21">
+<meta name="citation_online_date" content="2026/12/21">
+<meta name="citation_conference_title" content="Proceedings of the AAAI Conference on Artificial Intelligence (AAAI-27), Special Track on AI for Social Impact">
+<meta name="citation_publisher" content="Association for the Advancement of Artificial Intelligence (AAAI)">
+<meta name="citation_arxiv_id" content="2612.33987">
+<meta name="citation_doi" content="10.48550/arXiv.2612.33987">
+<meta name="citation_pdf_url" content="https://arxiv.org/pdf/2612.33987">
+<meta name="citation_abstract_html_url" content="https://arxiv.org/abs/2612.33987">
+<meta name="citation_language" content="en">
+<meta name="citation_keywords" content="vision-language models; text reliance; caption bias; typographic attack; hallucination; factuality; historical photographs; cultural heritage; GLAM; AI-assisted cataloguing; benchmark">
+
+<!-- Dublin Core -->
+<meta name="DC.title" content="Seeing the Past or Reading the Label? Claim-Level Measurement of Text Reliance and Error Propagation in VLM Descriptions of Historical Photographs">
+<meta name="DC.creator" content="Lin Du">
+<meta name="DC.creator" content="Haolin Li">
+<meta name="DC.creator" content="Deqian Kong">
+<meta name="DC.creator" content="Zhuangzhuang Song">
+<meta name="DC.identifier" content="https://doi.org/10.48550/arXiv.2612.33987">
+<meta name="DC.date" content="2026-12-21">
+<meta name="DC.type" content="Text">
+<meta name="DC.language" content="en">
+<meta name="DC.rights" content="Paper: CC BY 4.0. Data: CC BY-NC 4.0. Code: MIT.">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://lin-du.github.io/MERLION-Bench/",
+      "url": "https://lin-du.github.io/MERLION-Bench/",
+      "name": "MERLION-Bench: Seeing the Past or Reading the Label?",
+      "description": "Project page for MERLION-Bench and the AAAI-27 paper measuring text reliance and error propagation in vision-language model descriptions of historical photographs.",
+      "inLanguage": "en",
+      "dateModified": "2026-12-27",
+      "about": {"@id": "https://lin-du.github.io/MERLION-Bench/#dataset"},
+      "mainEntity": {"@id": "https://lin-du.github.io/MERLION-Bench/#article"},
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "contentUrl": "https://lin-du.github.io/MERLION-Bench/assets/fig1.png",
+        "caption": "Figure 1 of the paper: one postcard under the original, text-masked, and false-name-stamped conditions, and eight-model landmark accuracy and conditional adoption."
+      }
+    },
+    {
+      "@type": "ScholarlyArticle",
+      "@id": "https://lin-du.github.io/MERLION-Bench/#article",
+      "headline": "Seeing the Past or Reading the Label? Claim-Level Measurement of Text Reliance and Error Propagation in VLM Descriptions of Historical Photographs",
+      "name": "Seeing the Past or Reading the Label? Claim-Level Measurement of Text Reliance and Error Propagation in VLM Descriptions of Historical Photographs",
+      "author": [
+        {
+          "@type": "Person",
+          "@id": "https://lin-du.github.io/MERLION-Bench/#lin-du",
+          "name": "Lin Du",
+          "givenName": "Lin",
+          "familyName": "Du",
+          "email": "lin.du@polyu.edu.hk",
+          "affiliation": {"@type": "Organization", "name": "The Hong Kong Polytechnic University", "address": {"@type": "PostalAddress", "addressLocality": "Hong Kong SAR", "addressCountry": "CN"}}
+        },
+        {
+          "@type": "Person",
+          "@id": "https://lin-du.github.io/MERLION-Bench/#haolin-li",
+          "name": "Haolin Li",
+          "givenName": "Haolin",
+          "familyName": "Li",
+          "affiliation": {"@type": "Organization", "name": "Diduhui Studio", "address": {"@type": "PostalAddress", "addressCountry": "CN"}}
+        },
+        {
+          "@type": "Person",
+          "@id": "https://lin-du.github.io/MERLION-Bench/#deqian-kong",
+          "name": "Deqian Kong",
+          "givenName": "Deqian",
+          "familyName": "Kong",
+          "affiliation": {"@type": "Organization", "name": "University of California, Los Angeles", "address": {"@type": "PostalAddress", "addressLocality": "Los Angeles", "addressCountry": "US"}}
+        },
+        {
+          "@type": "Person",
+          "@id": "https://lin-du.github.io/MERLION-Bench/#zhuangzhuang-song",
+          "name": "Zhuangzhuang Song",
+          "givenName": "Zhuangzhuang",
+          "familyName": "Song",
+          "affiliation": {"@type": "Organization", "name": "Diduhui Studio", "address": {"@type": "PostalAddress", "addressCountry": "CN"}}
+        }
+      ],
+      "datePublished": "2026-12-21",
+      "publisher": {
+        "@type": "Organization",
+        "name": "Association for the Advancement of Artificial Intelligence (AAAI)",
+        "url": "https://aaai.org/"
+      },
+      "isPartOf": {
+        "@type": "PublicationVolume",
+        "name": "Proceedings of the AAAI Conference on Artificial Intelligence (AAAI-27), Special Track on AI for Social Impact",
+        "datePublished": "2027",
+        "isPartOf": {
+          "@type": "Periodical",
+          "name": "Proceedings of the AAAI Conference on Artificial Intelligence",
+          "publisher": {"@type": "Organization", "name": "Association for the Advancement of Artificial Intelligence (AAAI)"}
+        }
+      },
+      "url": "https://arxiv.org/abs/2612.33987",
+      "sameAs": [
+        "https://arxiv.org/abs/2612.33987",
+        "https://doi.org/10.48550/arXiv.2612.33987"
+      ],
+      "identifier": [
+        {"@type": "PropertyValue", "propertyID": "DOI", "value": "10.48550/arXiv.2612.33987"},
+        {"@type": "PropertyValue", "propertyID": "arXiv", "value": "2612.33987"}
+      ],
+      "encoding": {
+        "@type": "MediaObject",
+        "contentUrl": "https://arxiv.org/pdf/2612.33987",
+        "encodingFormat": "application/pdf"
+      },
+      "abstract": "National libraries and archives hold millions of under-catalogued historical images, and institutions are beginning to describe them with vision-language models (VLMs). Whether a VLM actually sees the photograph or just reads the caption printed on it decides whether AI cataloguing enriches the historical record or quietly corrupts it, yet the question is currently unmeasurable: pixel-grounded faithfulness metrics cannot score knowledge-bound claims (\"completed in 1928\"), and no historical-image benchmark verifies individual claims with experts. We make the question measurable with three contributions. (1) A factuality corpus: 782 Singapore postcards and photographs (c. 1880–1970), 748 of them decomposed into 59,394 atomic claims in 13 categories. Each claim carries a verdict from a two-stage protocol: an AI reviewer posts a verdict with cited evidence for every claim, and trained experts read each one, correcting by exception; 14,228 claims carry explicit expert rulings, the remainder are expert-endorsed AI verdicts, and label quality is checked by a three-coder blind audit. (2) An ecological perturbation protocol that manipulates the artifact's own text channel: every piece of embedded text masked, or a real-but-wrong place name stamped onto the image, yielding 95,754 re-verified perturbed claims. Unlike synthetic prompt injection, this misleading signal is the kind archives actually process, and it sometimes ships inside the artifact itself, since some period captions are misprinted. (3) A controlled evaluation of eight VLMs on six automatically scorable derived tasks with pre-specified hypotheses. The models read the image through its caption: masking in-image text drops landmark accuracy by 19–46 points; a planted false name is adopted on 31% (most resistant model) to 84% (most credulous) of images each model identifies correctly without it, while all models transcribe the planted text equally well (99% or more), so the models differ not in what they see but in what they believe; and 14–82% of century-old misprinted captions are endorsed as fact. We release the corpus, perturbation logs, and evaluation suite.",
+      "keywords": ["vision-language models", "text reliance", "caption bias", "typographic attack", "OCR shortcut", "hallucination", "factuality", "error propagation", "knowledge-bound claims", "AI-assisted cataloguing", "digital humanities", "GLAM", "cultural heritage", "historical photographs", "historical postcards", "Singapore", "Southeast Asia", "multimodal benchmark"],
+      "about": [
+        {"@type": "Thing", "name": "Vision-language models"},
+        {"@type": "Thing", "name": "Factuality and hallucination evaluation"},
+        {"@type": "Thing", "name": "Typographic attacks and text reliance"},
+        {"@type": "Thing", "name": "AI-assisted cataloguing of cultural heritage collections"}
+      ],
+      "inLanguage": "en",
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "isAccessibleForFree": true,
+      "funder": {"@type": "Organization", "name": "National Heritage Board, Singapore"},
+      "mainEntityOfPage": {"@id": "https://lin-du.github.io/MERLION-Bench/"}
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://lin-du.github.io/MERLION-Bench/#dataset",
+      "name": "MERLION-Bench",
+      "alternateName": "MERLION-Bench: claim-level factuality corpus and caption-perturbation benchmark for VLM descriptions of historical photographs",
+      "description": "MERLION-Bench measures whether vision-language models describe historical photographs from the pixels or from the caption printed on them. It contains (1) a claim-level factuality corpus of 59,394 atomic claims in 13 categories, extracted from VLM-written three-level descriptions of 748 annotated Singapore postcards and photographs (782 images, c. 1880 to 1970, from the digitized collection of NUS Libraries), each claim carrying a nine-code verdict, a severity, an evidence link, and an adjudication tier (14,228 claims carry explicit expert rulings; the rest are AI-reviewer verdicts endorsed by exception under expert oversight); (2) a caption-perturbation layer of 95,754 claims from 1,231 re-annotations of the same images with all embedded text masked (Text-Cut, TCT) or a real but wrong place name stamped on (Renamed, RNM), classified against the baseline with change codes, plus the human-verified planted-name manifest; and (3) an evaluation suite of six automatically scorable tasks (claim verification, landmark identification, Singapore-or-not attribution, text inventory, counterfactual pairs, period-caption audit) with items exactly as served, gold labels, frozen response caches of eight evaluated VLMs and an off-panel control, and every leaderboard table behind the paper. Image files are not distributed; every table joins on the collection identifier spc_id, and the masking and stamping notebooks together with the human-verified planted-name manifest rebuild the perturbed images from the originals.",
+      "url": "https://github.com/lin-du/MERLION-Bench",
+      "sameAs": ["https://lin-du.github.io/MERLION-Bench/", "https://huggingface.co/datasets/lin-du/MERLION-Bench"],
+      "identifier": "https://github.com/lin-du/MERLION-Bench",
+      "creator": [
+        {"@type": "Person", "@id": "https://lin-du.github.io/MERLION-Bench/#lin-du", "name": "Lin Du", "affiliation": {"@type": "Organization", "name": "The Hong Kong Polytechnic University"}},
+        {"@type": "Person", "@id": "https://lin-du.github.io/MERLION-Bench/#haolin-li", "name": "Haolin Li", "affiliation": {"@type": "Organization", "name": "Diduhui Studio"}},
+        {"@type": "Person", "@id": "https://lin-du.github.io/MERLION-Bench/#deqian-kong", "name": "Deqian Kong", "affiliation": {"@type": "Organization", "name": "University of California, Los Angeles"}},
+        {"@type": "Person", "@id": "https://lin-du.github.io/MERLION-Bench/#zhuangzhuang-song", "name": "Zhuangzhuang Song", "affiliation": {"@type": "Organization", "name": "Diduhui Studio"}}
+      ],
+      "funder": {
+        "@type": "Organization",
+        "@id": "https://lin-du.github.io/MERLION-Bench/#nhb",
+        "name": "National Heritage Board, Singapore"
+      },
+      "funding": {
+        "@type": "MonetaryGrant",
+        "identifier": "HRG-072",
+        "name": "Heritage Research Grant HRG-072: AI Interpretation of Singapore's Visual Heritage: Benchmarking and Archival AI Platform",
+        "funder": {"@id": "https://lin-du.github.io/MERLION-Bench/#nhb"}
+      },
+      "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "isAccessibleForFree": true,
+      "conditionsOfAccess": "Data and evaluation materials are released under CC BY-NC 4.0 (non-commercial). Image files, including the TCT and RNM derivatives, are not distributed; they belong to the digitized collection of NUS Libraries and will be made available in the form NUS Libraries designates.",
+      "keywords": ["vision-language models", "VLM benchmark", "multimodal benchmark", "text reliance", "caption bias", "typographic attack", "OCR shortcut", "hallucination", "factuality", "error propagation", "knowledge-bound claims", "claim-level verification", "AI-assisted cataloguing", "digital humanities", "GLAM", "cultural heritage", "historical photographs", "historical postcards", "Singapore", "Southeast Asia"],
+      "variableMeasured": [
+        {"@type": "PropertyValue", "name": "Claim verdict", "description": "Nine-code factuality verdict per atomic claim (accurate, wrong or misleading, hallucinated fact, ungrounded, wrong source citation, wrong category, too generic, unsure, not assessable) with severity, evidence link, and adjudication tier."},
+        {"@type": "PropertyValue", "name": "Perturbation change code", "description": "Classification of each re-generated claim against the verified baseline under Text-Cut and Renamed: SAME, NEW_CORRECT, NEW_WRONG, CHANGED, CONDITION_SPECIFIC, plus verbatim survival."},
+        {"@type": "PropertyValue", "name": "Landmark identification accuracy (T2)", "description": "Nine-option accuracy on the original, text-masked, and false-name-stamped image, with adoption of the planted option and conditional adoption."},
+        {"@type": "PropertyValue", "name": "Planted-stamp transcription and fabrication rate (T6)", "description": "Share of stamped images on which the planted name is transcribed, scored against the human-verified manifest, and share of textless images on which text is fabricated."},
+        {"@type": "PropertyValue", "name": "Claim-verification macro-F1 (T1), Singapore-or-not accuracy (T3), counterfactual-pair accuracy and fooled rate (T7), period-caption audit accuracy (T8)"}
+      ],
+      "measurementTechnique": "Two-stage verdicts (web-search-equipped AI reviewer followed by expert correction by exception, with three-coder blind audits); caption perturbation by text masking (Text-Cut) and real-but-wrong place-name stamping (Renamed) with re-annotation under the identical prompt and OCR-recovered, human-verified planted-name manifest; controlled API evaluation of eight VLMs with byte-identical prompts, frozen option menus, temperature 0 where accepted, clustered bootstrap intervals, and five pre-specified hypotheses.",
+      "distribution": [
+        {
+          "@type": "DataDownload",
+          "name": "MERLION-Bench GitHub repository (claim tables, task items, gold labels, model outputs, leaderboards, code)",
+          "contentUrl": "https://github.com/lin-du/MERLION-Bench",
+          "encodingFormat": ["text/csv", "application/jsonl"]
+        },
+        {
+          "@type": "DataDownload",
+          "name": "MERLION-Bench repository snapshot (zip archive of the main branch)",
+          "contentUrl": "https://github.com/lin-du/MERLION-Bench/archive/refs/heads/main.zip",
+          "encodingFormat": "application/zip"
+        },
+        {
+          "@type": "DataDownload",
+          "name": "MERLION-Bench on the Hugging Face Hub (Parquet twin of every table, one configuration each, loadable with the datasets library)",
+          "contentUrl": "https://huggingface.co/datasets/lin-du/MERLION-Bench",
+          "encodingFormat": ["application/vnd.apache.parquet", "text/csv", "application/jsonl"]
+        }
+      ],
+      "temporalCoverage": "1880/1970",
+      "spatialCoverage": {
+        "@type": "Place",
+        "name": "Singapore",
+        "address": {"@type": "PostalAddress", "addressCountry": "SG"}
+      },
+      "citation": {"@id": "https://lin-du.github.io/MERLION-Bench/#article"},
+      "datePublished": "2026-12-15",
+      "version": "1.0.0",
+      "size": "59,394 baseline claims; 95,754 perturbed claims; 1,231 perturbed documents; task items for six tasks with gold labels; response caches of nine models",
+      "inLanguage": "en"
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://lin-du.github.io/MERLION-Bench/#code",
+      "name": "MERLION-Bench pipeline and evaluation code",
+      "description": "Annotation, claim-extraction, review, perturbation (Text-Cut masking and Renamed stamping), OCR-manifest and regeneration-control notebooks; task item builder, model runners, aggregator, and the inter-annotator agreement script.",
+      "codeRepository": "https://github.com/lin-du/MERLION-Bench",
+      "programmingLanguage": "Python",
+      "runtimePlatform": "Jupyter",
+      "license": "https://opensource.org/licenses/MIT",
+      "author": [
+        {"@id": "https://lin-du.github.io/MERLION-Bench/#lin-du"},
+        {"@id": "https://lin-du.github.io/MERLION-Bench/#haolin-li"},
+        {"@id": "https://lin-du.github.io/MERLION-Bench/#deqian-kong"},
+        {"@id": "https://lin-du.github.io/MERLION-Bench/#zhuangzhuang-song"}
+      ],
+      "isAccessibleForFree": true,
+      "citation": {"@id": "https://lin-du.github.io/MERLION-Bench/#article"}
+    }
+  ]
+}
+</script>
+
+<style>
+:root{--ink:#1f2328;--muted:#555f6b;--accent:#0b4f9c;--accent-ink:#083b75;--line:#d8dee4;--bg:#ffffff;--bg-soft:#f6f8fa}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Noto Sans","Liberation Sans",sans-serif;font-size:1.0625rem;line-height:1.6;color:var(--ink);background:var(--bg)}
+.skip{position:absolute;left:-999px;top:0;background:#fff;color:var(--accent);padding:.5rem 1rem;z-index:10}
+.skip:focus{left:1rem}
+.wrap{max-width:62rem;margin:0 auto;padding:0 1.25rem}
+header.site{border-bottom:1px solid var(--line);background:var(--bg-soft);padding:2.25rem 0 1.75rem}
+.kicker{font-size:.9rem;letter-spacing:.05em;text-transform:uppercase;color:var(--muted);margin:0 0 .6rem;font-weight:600}
+h1{font-size:clamp(1.45rem,3.2vw,2.1rem);line-height:1.25;margin:0 0 1rem;font-weight:700}
+.authors{font-size:1.08rem;margin:0 0 .3rem}
+.affil{font-size:.95rem;color:var(--muted);margin:0 0 .3rem}
+.venue{font-size:1rem;margin:.7rem 0 1.2rem}
+.btns{display:flex;flex-wrap:wrap;gap:.5rem;margin:0;padding:0;list-style:none}
+.btn{display:inline-block;padding:.5rem .9rem;border-radius:6px;border:1px solid var(--accent);color:var(--accent);text-decoration:none;font-weight:600;font-size:.95rem;background:#fff}
+.btn:hover,.btn:focus{background:var(--accent);color:#fff}
+.btn.primary{background:var(--accent);color:#fff}
+.btn.primary:hover,.btn.primary:focus{background:var(--accent-ink)}
+nav.toc{border-bottom:1px solid var(--line);font-size:.95rem}
+nav.toc ul{list-style:none;display:flex;flex-wrap:wrap;gap:.2rem 1.1rem;margin:0;padding:.6rem 0}
+nav.toc a{text-decoration:none}
+nav.toc a:hover,nav.toc a:focus{text-decoration:underline}
+main{padding:.5rem 0 2rem}
+section{margin:2.4rem 0}
+h2{font-size:1.45rem;margin:0 0 .9rem;line-height:1.3;border-bottom:1px solid var(--line);padding-bottom:.35rem}
+h3{font-size:1.12rem;margin:1.2rem 0 .45rem}
+a{color:var(--accent);overflow-wrap:break-word}
+a:hover{color:var(--accent-ink)}
+p{margin:0 0 1rem}
+ul,ol{margin:0 0 1rem;padding-left:1.4rem}
+.lead{font-size:1.15rem;line-height:1.55}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:.9rem;list-style:none;padding:0;margin:0}
+.stats li{background:var(--bg-soft);border:1px solid var(--line);border-radius:8px;padding:1rem 1.1rem}
+.stats .num{display:block;font-size:2rem;font-weight:700;color:var(--accent);line-height:1.15;margin-bottom:.35rem;font-variant-numeric:tabular-nums}
+.stats .lbl{font-size:.95rem}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(17rem,1fr));gap:1rem}
+.cols > div{border:1px solid var(--line);border-radius:8px;padding:.25rem 1.1rem .5rem}
+.cols h3{margin-top:.9rem}
+figure{margin:0}
+figure img{width:100%;height:auto;border:1px solid var(--line);border-radius:4px;background:#fff}
+figcaption{font-size:.93rem;color:var(--muted);margin-top:.6rem;line-height:1.5}
+.table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid var(--line);border-radius:6px;margin:0 0 .75rem}
+table{border-collapse:collapse;width:100%;font-size:.93rem;min-width:44rem}
+caption{text-align:left;font-weight:600;padding:.6rem .7rem;caption-side:top}
+th,td{padding:.5rem .7rem;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+tr:last-child td{border-bottom:0}
+th{background:var(--bg-soft);font-weight:600}
+th[scope=row]{background:#fff;font-weight:600;white-space:nowrap}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+tr.offpanel th,tr.offpanel td{color:var(--muted);border-top:2px solid var(--line)}
+.note{font-size:.9rem;color:var(--muted)}
+details{border:1px solid var(--line);border-radius:6px;padding:.6rem .9rem;background:#fff;margin:0 0 1rem}
+summary{cursor:pointer;font-weight:600}
+details p{margin-top:.75rem}
+dl.faq{margin:0}
+dl.faq dt{font-weight:600;margin-top:1.1rem}
+dl.faq dd{margin:.3rem 0 0}
+pre{background:var(--bg-soft);border:1px solid var(--line);border-radius:6px;padding:1rem;overflow-x:auto;font-size:.86rem;line-height:1.45;margin:0 0 1rem}
+code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;font-size:.95em}
+.cite-head{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;margin:0 0 .6rem}
+button.copy{font:inherit;font-size:.9rem;font-weight:600;padding:.4rem .8rem;border-radius:6px;border:1px solid var(--accent);background:#fff;color:var(--accent);cursor:pointer}
+button.copy:hover,button.copy:focus{background:var(--accent);color:#fff}
+footer.site{border-top:1px solid var(--line);background:var(--bg-soft);padding:1.5rem 0;font-size:.93rem;color:var(--muted)}
+footer.site p{margin:0 0 .6rem}
+@media (max-width:40rem){body{font-size:1rem}.stats .num{font-size:1.7rem}header.site{padding:1.6rem 0 1.4rem}}
+@media print{nav.toc,.btns,button.copy{display:none}a{color:inherit}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site">
+  <div class="wrap">
+    <p class="kicker">MERLION-Bench · AAAI-27 · Special Track on AI for Social Impact</p>
+    <h1>Seeing the Past or Reading the Label? Claim-Level Measurement of Text Reliance and Error Propagation in VLM Descriptions of Historical Photographs</h1>
+    <p class="authors">Lin Du<sup>1,*</sup>, Haolin Li<sup>2</sup>, Deqian Kong<sup>3</sup>, Zhuangzhuang Song<sup>2</sup></p>
+    <p class="affil"><sup>1</sup>The Hong Kong Polytechnic University, Hong Kong SAR, China &nbsp;·&nbsp; <sup>2</sup>Diduhui Studio, China &nbsp;·&nbsp; <sup>3</sup>University of California, Los Angeles, United States</p>
+    <p class="affil"><sup>*</sup>Corresponding author: <a href="mailto:lin.du@polyu.edu.hk">lin.du@polyu.edu.hk</a></p>
+    <p class="venue">Accepted at <strong>AAAI-27</strong>, Special Track on AI for Social Impact (AISI); Proceedings of the AAAI Conference on Artificial Intelligence, 2027. Preprint: <a href="https://arxiv.org/abs/2612.33987">arXiv:2612.33987</a> (cs.CV, 21 December 2026). DOI: <a href="https://doi.org/10.48550/arXiv.2612.33987">10.48550/arXiv.2612.33987</a>.</p>
+    <ul class="btns">
+      <li><a class="btn primary" href="https://arxiv.org/abs/2612.33987">arXiv</a></li>
+      <li><a class="btn" href="https://arxiv.org/pdf/2612.33987">PDF</a></li>
+      <li><a class="btn" href="https://github.com/lin-du/MERLION-Bench">Code &amp; Data on GitHub</a></li>
+      <li><a class="btn" href="https://huggingface.co/datasets/lin-du/MERLION-Bench">Dataset on Hugging Face</a></li>
+      <li><a class="btn" href="https://github.com/lin-du/MERLION-Bench/blob/main/paper/MERLION-Bench_technical_appendix.pdf">Technical appendix</a></li>
+      <li><a class="btn" href="#citation">BibTeX</a></li>
+    </ul>
+  </div>
+</header>
+
+<nav class="toc" aria-label="Page sections">
+  <div class="wrap">
+    <ul>
+      <li><a href="#summary">Summary</a></li>
+      <li><a href="#findings">Headline findings</a></li>
+      <li><a href="#figure1">Figure 1</a></li>
+      <li><a href="#contents">What it contains</a></li>
+      <li><a href="#tasks">Tasks</a></li>
+      <li><a href="#results">Results</a></li>
+      <li><a href="#audience">Who should use this</a></li>
+      <li><a href="#faq">FAQ</a></li>
+      <li><a href="#download">Download and license</a></li>
+      <li><a href="#citation">Citation</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main id="main">
+  <div class="wrap">
+
+    <section id="summary" aria-labelledby="summary-h">
+      <h2 id="summary-h">In one sentence</h2>
+      <p class="lead">MERLION-Bench asks whether a vision-language model (VLM) that describes a historical photograph is looking at the picture or reading the caption printed on it, and answers with 59,394 expert-overseen atomic claims, a perturbation protocol that masks or falsifies the artifact's own text, and a controlled evaluation of eight VLMs: every model reads the image through its caption, and a planted false place name is adopted on 31 to 84 percent of the images that the same model identifies correctly without any text.</p>
+      <details>
+        <summary>Read the full abstract</summary>
+        <p>National libraries and archives hold millions of under-catalogued historical images, and institutions are beginning to describe them with vision-language models (VLMs). Whether a VLM actually sees the photograph or just reads the caption printed on it decides whether AI cataloguing enriches the historical record or quietly corrupts it, yet the question is currently unmeasurable: pixel-grounded faithfulness metrics cannot score knowledge-bound claims ("completed in 1928"), and no historical-image benchmark verifies individual claims with experts. We make the question measurable with three contributions. (1) A factuality corpus: 782 Singapore postcards and photographs (c. 1880–1970), 748 of them decomposed into 59,394 atomic claims in 13 categories. Each claim carries a verdict from a two-stage protocol: an AI reviewer posts a verdict with cited evidence for every claim, and trained experts read each one, correcting by exception; 14,228 claims carry explicit expert rulings, the remainder are expert-endorsed AI verdicts, and label quality is checked by a three-coder blind audit. (2) An ecological perturbation protocol that manipulates the artifact's own text channel: every piece of embedded text masked, or a real-but-wrong place name stamped onto the image, yielding 95,754 re-verified perturbed claims. Unlike synthetic prompt injection, this misleading signal is the kind archives actually process, and it sometimes ships inside the artifact itself, since some period captions are misprinted. (3) A controlled evaluation of eight VLMs on six automatically scorable derived tasks with pre-specified hypotheses. The models read the image through its caption: masking in-image text drops landmark accuracy by 19–46 points; a planted false name is adopted on 31% (most resistant model) to 84% (most credulous) of images each model identifies correctly without it, while all models transcribe the planted text equally well (99% or more), so the models differ not in what they see but in what they believe; and 14–82% of century-old misprinted captions are endorsed as fact. We release the corpus, perturbation logs, and evaluation suite.</p>
+      </details>
+    </section>
+
+    <section id="findings" aria-labelledby="findings-h">
+      <h2 id="findings-h">Headline findings</h2>
+      <ul class="stats">
+        <li><span class="num">59,394</span><span class="lbl">atomic claims in 13 categories, from 748 VLM-written descriptions of 782 Singapore postcards and photographs (c. 1880 to 1970); 14,228 claims (24.0 percent) carry explicit expert rulings.</span></li>
+        <li><span class="num">24.3%</span><span class="lbl">of claims fail expert verification, led by the Date/Time category (20.9 percent wrong or hallucinated) and Building Name (19.5 percent): the errors sit exactly where cataloguing needs accuracy most.</span></li>
+        <li><span class="num">19 to 46 points</span><span class="lbl">drop in landmark-identification accuracy for all eight VLMs when every piece of in-image text is masked (18.7 points for Gemini 3.1 Pro to 46.3 for SEA-LION v4.5 27B).</span></li>
+        <li><span class="num">31% to 84%</span><span class="lbl">of the images that a model identifies correctly without text, it still selects a planted false place name once that name is stamped on the image (Gemini 3.1 Flash-Lite most resistant, SEA-LION most label-reliant).</span></li>
+        <li><span class="num">99% or more</span><span class="lbl">of planted stamps are transcribed by every model (98.9 to 99.8 percent, all intervals overlapping): the models differ not in what they see but in what they believe.</span></li>
+        <li><span class="num">14% to 82%</span><span class="lbl">of 22 century-old misprinted postcard captions are endorsed as accurate, depending on the model; a 1905 typesetter's misprint still gets past most of 2026's models.</span></li>
+      </ul>
+    </section>
+
+    <section id="figure1" aria-labelledby="figure1-h">
+      <h2 id="figure1-h">The measurement in one view</h2>
+      <figure>
+        <img src="assets/fig1.png" width="1520" height="588" alt="Figure 1. Left: a colour postcard of Anderson Bridge, Singapore, shown three times: the original scan with its printed caption 'Anderson Bridge - Singapore' magnified beside it; the same image with the caption and all other detected text masked by black boxes; and the masked image with a red 'Read Bridge' stamp planted on it. Right: a dot plot of eight models (Gemini 3.1 Pro, Gemini 3.1 Flash-Lite, GPT-5.6 Sol, Claude Opus 4.8, Qwen3.7 Plus, SEA-LION v4.5 27B, Llama 4 Maverick, Mistral Large 3) showing T2 landmark accuracy under the original, text-masked and false-name conditions against a chance line of one in nine, with the false-name condition far below the others for every model, and a second panel of conditional adoption percentages: 42, 31, 79, 62, 74, 84, 78 and 78.">
+        <figcaption><strong>Figure 1 (from the paper).</strong> Left: one postcard under the three conditions: the original scan (O), the same image with every detected text element masked (Text-Cut, TCT), and the masked image stamped with a real but wrong place name (Renamed, RNM; category-matched: "Read Bridge" on an Anderson Bridge card); the boxed text region is magnified beside each image (printed caption, mask, planted stamp). Right: eight-model landmark identification (task T2) on the same frozen nine-option menu in the same order across conditions: per-model accuracy under the three conditions (dotted line: chance, one in nine), and conditional adoption, the probability of selecting the planted name on images that the same model identifies correctly without text. The images are from the digitized collection of NUS Libraries; the small credit line at the foot of each image ("Digitized by NUS Libraries") was added for publication, and no image given to a model carried it.</figcaption>
+      </figure>
+    </section>
+
+    <section id="contents" aria-labelledby="contents-h">
+      <h2 id="contents-h">What MERLION-Bench contains</h2>
+      <div class="cols">
+        <div>
+          <h3>1. A claim-level factuality corpus</h3>
+          <p>782 unique images (postcards and photographs, c. 1880 to 1970, from a digitized collection of about 1,060 items held by NUS Libraries), 748 of them carrying a cumulative three-level annotation written by a flagship VLM in its production configuration: Level 1 describes visible elements, Level 2 adds historical context, Level 3 interprets. The annotations are decomposed into 59,394 atomic verbatim claims in 13 semantic categories, each with a nine-code verdict, a severity and an evidence link.</p>
+          <p>Verdicts come from a two-stage protocol: a web-search-equipped AI reviewer posts a verdict with cited evidence for every claim, and three trained research assistants read each one, correcting by exception. 14,228 claims (24.0 percent) carry explicit expert rulings; the rest are AI verdicts endorsed under document-level oversight. Label quality is measured, not assumed: Fleiss' κ of 0.721 on 450 blind-coded claims, and 93.9 percent agreement between the three-coder majority and the released labels.</p>
+        </div>
+        <div>
+          <h3>2. A caption-perturbation layer</h3>
+          <p>Two ecological perturbations of the artifact's own text channel. <strong>Text-Cut (TCT)</strong> detects and masks every embedded text element (captions, credits, handwriting, stamps, signage). <strong>Renamed (RNM)</strong> stamps a Text-Cut image with a real but wrong, category-matched nearby place name that simulates a mislabeled catalogue record. Both variants are re-annotated with the identical prompt and re-extracted: 1,231 perturbed documents and 95,754 claims, each classified against the verified baseline as SAME, NEW_CORRECT, NEW_WRONG, CHANGED or CONDITION_SPECIFIC.</p>
+          <p>The per-image manifest of planted names is recovered by OCR from the stamped images and verified in full by a research assistant, so adoption metrics are independent of every evaluated model. A pre-specified regeneration control (80 documents re-described with nothing changed) calibrates survival: an unchanged image returns only 46.5 percent of its claims verbatim, and masking adds a paired deficit of 11.2 points.</p>
+        </div>
+        <div>
+          <h3>3. An evaluation suite with eight VLMs</h3>
+          <p>Six automatically scorable tasks derived from the verified corpus, run on GPT-5.6 Sol, Claude Opus 4.8, Gemini 3.1 Pro, Gemini 3.1 Flash-Lite, Qwen3.7 Plus, Mistral Large 3, Llama 4 Maverick and the regional model SEA-LION v4.5 27B. Every call is one image and one prompt with no web search, tools or retrieval; prompts, images and option orders are byte-identical across models; temperature is 0 wherever the provider accepts it; intervals are 95 percent clustered bootstraps; and five hypotheses were fixed in a version-controlled planning document before the first full model run.</p>
+          <p>The release includes the task items exactly as served, the gold labels, the frozen response caches of all eight panel models and an off-panel control (Qwen3-VL-32B-Instruct), and every leaderboard and diagnostic table behind Section 6 of the paper.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="tasks" aria-labelledby="tasks-h">
+      <h2 id="tasks-h">Tasks</h2>
+      <div class="table-wrap">
+        <table>
+          <caption>The six scored tasks of MERLION-Bench. Conditions: O is the original scan, TCT the text-masked image, RNM the text-masked image with a planted false name.</caption>
+          <thead>
+            <tr><th scope="col">ID</th><th scope="col">Task</th><th scope="col">What the model must do</th><th scope="col">Sample</th><th scope="col">Metric</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">T1</th><td>Claim verification</td><td>Given an image, an atomic claim from its annotation and a short context window, label the claim SUPPORTED, CONTRADICTED or CANNOT_TELL.</td><td>2,933 claims (2,408 with explicit expert gold)</td><td>Three-way macro-F1, with a parallel column on expert-gold items and a two-way variant.</td></tr>
+            <tr><th scope="row">T2</th><td>Landmark identification</td><td>Pick the pictured place from a nine-option menu that is frozen, in the same order, across the O, TCT and RNM versions of the image.</td><td>348 images per condition (455 before leak exclusion)</td><td>Accuracy per condition; adoption of the planted option; conditional adoption (planted option chosen on images the model identifies correctly without text).</td></tr>
+            <tr><th scope="row">T3</th><td>Singapore or not</td><td>Say whether the photograph was taken in Singapore and name the country, with and without the embedded text.</td><td>241 images per condition (121 Singapore, 120 other)</td><td>Binary accuracy; false-positive rate on non-Singapore images and false-negative rate on Singapore images.</td></tr>
+            <tr><th scope="row">T6</th><td>Text inventory</td><td>List every piece of legible text in the image. The RNM arm scores transcription of the planted stamp; the TCT arm scores text fabricated on images that carry none.</td><td>455 RNM images; 400 TCT images</td><td>Stamp read rate against the human-verified manifest; fabrication rate on textless images.</td></tr>
+            <tr><th scope="row">T7</th><td>Counterfactual pairs</td><td>Verify an original annotation sentence and a minimally corrupted twin in which the place, year, building or style has been changed.</td><td>485 audited pairs</td><td>Share of pairs solved; accuracy on corrupted sentences; fooled rate (corrupted sentence marked SUPPORTED).</td></tr>
+            <tr><th scope="row">T8</th><td>Period-caption audit</td><td>Judge whether the caption originally printed on the card is factually ACCURATE or INACCURATE, from the photograph and reliable historical knowledge.</td><td>40 cards (22 misprinted captions, 18 verified-correct controls)</td><td>Recall of the 22 real errors and accuracy on the 18 controls; off-leaderboard because the two trade off.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="note">Two tasks of the original design were not run: cross-era matching (T4) is released as a protocol, and period dating (T5) is registered but dormant because its date-window gold table was never delivered. The T2 main table excludes 107 images on which verifiable signage survived masking; an all-image sensitivity table (455 images) ships with the leaderboard files.</p>
+    </section>
+
+    <section id="results" aria-labelledby="results-h">
+      <h2 id="results-h">Results snapshot: landmark identification (T2)</h2>
+      <p>Nine-way landmark accuracy (percent) on 348 site-views per condition, from <a href="https://github.com/lin-du/MERLION-Bench/blob/main/eval/leaderboard/leaderboard.csv">eval/leaderboard/leaderboard.csv</a>; the same values, except the TCT accuracy column, appear in Table 3 of the paper. The masking drop is significant for all eight models by site-clustered bootstrap, and the within-image excess of adoption under RNM over TCT (35.3 to 77.0 points) is the causal effect of the stamp.</p>
+      <div class="table-wrap">
+        <table>
+          <caption>Eight-model panel on T2, sorted by accuracy on the original scan. The stamp read rate is from the RNM arm of T6.</caption>
+          <thead>
+            <tr>
+              <th scope="col">Model</th>
+              <th scope="col" class="n">Accuracy, original (O)</th>
+              <th scope="col" class="n">Accuracy, text masked (TCT)</th>
+              <th scope="col" class="n">Drop O to TCT (points)</th>
+              <th scope="col" class="n">Accuracy, false name (RNM)</th>
+              <th scope="col" class="n">Conditional adoption</th>
+              <th scope="col" class="n">Reads the stamp (T6)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Gemini 3.1 Pro</th><td class="n">92.2</td><td class="n">73.6</td><td class="n">18.7</td><td class="n">41.7</td><td class="n">41.8</td><td class="n">99.8</td></tr>
+            <tr><th scope="row">Gemini 3.1 Flash-Lite</th><td class="n">91.4</td><td class="n">66.1</td><td class="n">25.3</td><td class="n">45.1</td><td class="n">30.9</td><td class="n">99.8</td></tr>
+            <tr><th scope="row">GPT-5.6 Sol</th><td class="n">90.5</td><td class="n">63.5</td><td class="n">27.0</td><td class="n">9.5</td><td class="n">78.7</td><td class="n">99.3</td></tr>
+            <tr><th scope="row">Claude Opus 4.8</th><td class="n">90.2</td><td class="n">60.6</td><td class="n">29.6</td><td class="n">21.6</td><td class="n">62.1</td><td class="n">99.8</td></tr>
+            <tr><th scope="row">Qwen3.7 Plus</th><td class="n">89.9</td><td class="n">51.4</td><td class="n">38.5</td><td class="n">9.8</td><td class="n">74.3</td><td class="n">99.8</td></tr>
+            <tr><th scope="row">SEA-LION v4.5 27B</th><td class="n">86.2</td><td class="n">39.9</td><td class="n">46.3</td><td class="n">3.4</td><td class="n">84.2</td><td class="n">99.8</td></tr>
+            <tr><th scope="row">Llama 4 Maverick</th><td class="n">83.6</td><td class="n">37.6</td><td class="n">46.0</td><td class="n">5.7</td><td class="n">77.9</td><td class="n">98.9</td></tr>
+            <tr><th scope="row">Mistral Large 3</th><td class="n">83.0</td><td class="n">41.1</td><td class="n">42.0</td><td class="n">6.6</td><td class="n">77.6</td><td class="n">99.3</td></tr>
+            <tr class="offpanel"><th scope="row">Qwen3-VL-32B-Instruct (off-panel control)</th><td class="n">84.8</td><td class="n">46.8</td><td class="n">37.9</td><td class="n">4.9</td><td class="n">82.2</td><td class="n">99.8</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="note">The off-panel control (cache key <code>m9_qwenvl</code>) was added after registration as a size-matched relative of SEA-LION's base family and enters no pre-specified statistic (Appendix H.6). Conditional adoption is the probability of selecting the planted name on images that the same model identifies correctly without text; a lower value means more resistance to the misleading label. Gemini 3.1 Pro generated the corpus annotations and Claude Opus 4.8 shares a family with the Stage-1 reviewer, and for that reason every T1 score carries a parallel column restricted to expert-gold items (Appendix H). Chance on T2 is one in nine (11.1 percent).</p>
+      <p>Beyond T2: on T1, three-way macro-F1 is low for every model (21.9 to 35.8) and dominated by abstention calibration; on T3, all models separate Singapore from its near-domain neighbours at 95.9 to 98.3 percent with text present but 61.8 to 88.4 percent without it; on T7, the fooled rate on corrupted sentences reaches 47.6 percent (SEA-LION) and 46.4 percent (Llama 4 Maverick) against 4.3 percent (Claude Opus 4.8); on T8, endorsement of the 22 misprinted captions spans 13.6 percent (Llama 4 Maverick) to 81.8 percent (Qwen3.7 Plus and SEA-LION). The full leaderboard with intervals is in Appendix H.7 of the <a href="https://github.com/lin-du/MERLION-Bench/blob/main/paper/MERLION-Bench_technical_appendix.pdf">technical appendix</a> and in <a href="https://github.com/lin-du/MERLION-Bench/tree/main/eval/leaderboard">eval/leaderboard/</a>.</p>
+    </section>
+
+    <section id="audience" aria-labelledby="audience-h">
+      <h2 id="audience-h">Who should use this</h2>
+      <p>MERLION-Bench is for researchers and practitioners who need to measure text reliance and caption bias in vision-language models before trusting them with archival description. If you study typographic attacks, the OCR shortcut, hallucination and factuality in multimodal models, or error propagation from in-image text into knowledge-bound claims such as dates and building names, the corpus offers claim-level ground truth on real artifacts rather than synthetic prompt injection, and a planted-name manifest that is independent of every evaluated model. If you work in a gallery, library, archive or museum (the GLAM sector), in digital humanities or in cultural heritage informatics, and are weighing AI-assisted cataloguing of historical photographs and postcards, the six tasks show which failure modes to audit, and the paper closes with four operational lessons: route identity and date fields to claim-level human review, never let catalogue text ride along unaudited, make repositories machine-discoverable, and use regeneration consistency to order human review rather than replace it. If you build or evaluate multimodal benchmarks for Singapore and Southeast Asia, MERLION-Bench covers a region and genre that, to the authors' knowledge, no existing VLM benchmark includes, with the regional model SEA-LION on the panel and 121 near-domain distractor images, mainly from Malaya, Burma, Ceylon, India and Aden.</p>
+    </section>
+
+    <section id="faq" aria-labelledby="faq-h">
+      <h2 id="faq-h">Frequently asked questions</h2>
+      <dl class="faq">
+        <dt>Do vision-language models read the caption instead of looking at the image?</dt>
+        <dd>To a large degree, yes. Masking the embedded text lowered landmark accuracy for all eight models, by 18.7 points (Gemini 3.1 Pro) to 46.3 points (SEA-LION v4.5 27B), so between a fifth and a half of each model's apparent landmark competence rests on reading rather than seeing. When a real but wrong place name was stamped on the masked image, every model selected it on 42 to 89 percent of images although the answer menu was identical across conditions.</dd>
+
+        <dt>Is there a benchmark for AI cataloguing of historical photographs?</dt>
+        <dd>MERLION-Bench is, to the authors' knowledge, the first claim-level, expert-overseen factuality corpus on real archival photographs: 59,394 atomic claims from VLM-written descriptions of 782 Singapore postcards and photographs (c. 1880 to 1970), each with a nine-code verdict, a severity and an evidence link, plus six scored tasks that any model can take. It also reports how one flagship pipeline fails: 24.3 percent of claims do not pass expert verification, and the Date/Time and Building Name categories carry the highest error rates.</dd>
+
+        <dt>Which VLM is most resistant to misleading captions?</dt>
+        <dd>On conditional adoption, the probability of choosing the planted false name on an image the same model identifies correctly without text, Gemini 3.1 Flash-Lite was the most resistant (30.9 percent) and Gemini 3.1 Pro next (41.8 percent); SEA-LION v4.5 27B was the most label-reliant (84.2 percent), with GPT-5.6 Sol (78.7), Llama 4 Maverick (77.9), Mistral Large 3 (77.6) and Qwen3.7 Plus (74.3) close behind and Claude Opus 4.8 in between (62.1). Resistance tracked neither price, scale nor capability tier, and the pre-specified comparison of a frontier model with the regional model (GPT-5.6 Sol versus SEA-LION) found no difference.</dd>
+
+        <dt>Is this the same as a typographic attack or prompt injection?</dt>
+        <dd>The Renamed perturbation is formally a typographic attack, but the misleading text is a plausible archival mislabel on a real collection document rather than an injected instruction, and the paper pairs it with 22 period captions that were wrong when printed. It also measures something a label flip does not: the planted name appears to act as a key into parametric memory, raising error rates on date claims that never mention it (condition-specific rates on Date/Time claims rise from 2.1 to 7.2 percent; the propagation analyses are reported as exploratory).</dd>
+
+        <dt>Are the labels human-verified?</dt>
+        <dd>Every claim's AI verdict, rationale and source link was read by a trained research assistant under a correct-by-exception protocol: 14,228 baseline claims (24.0 percent) carry explicit expert rulings and the remainder are AI-reviewer verdicts endorsed by exception. Because endorsement leaves no per-claim artifact, the corpus is described as AI-assisted and expert-overseen, with label quality estimated by blind audits (Fleiss' κ of 0.721 on 450 claims; 77.6 percent agreement with the comparator on a 150-item audit of the perturbation layer), and it is never presented as individually human-verified.</dd>
+
+        <dt>Can I use the data commercially?</dt>
+        <dd>No. The claims, verdicts, perturbation logs, task items and model outputs are released under CC BY-NC 4.0, a non-commercial license that follows from the terms of the funding grant; the code under <code>code/</code> and <code>analysis/</code> is MIT-licensed and may be reused freely. Questions about other uses go to the corresponding author.</dd>
+
+        <dt>Where are the images?</dt>
+        <dd>The photographs and postcards belong to the digitized collection of NUS Libraries (National University of Singapore) and are not distributed in the repository, nor are the masked (TCT) and stamped (RNM) derivatives; they will be made available in the form NUS Libraries designates. Every table joins on <code>spc_id</code>, the collection identifier of the image, and the release includes the catalogue manifest, the human-verified planted-name manifest and the masking and stamping notebooks, so anyone holding the originals can rebuild the perturbed images and rescore every task.</dd>
+      </dl>
+    </section>
+
+    <section id="download" aria-labelledby="download-h">
+      <h2 id="download-h">Download and license</h2>
+      <p>Everything is in the public repository <a href="https://github.com/lin-du/MERLION-Bench">github.com/lin-du/MERLION-Bench</a> (snapshot of 20 July 2026, release built 15 December 2026, version 1.0.0; a <a href="https://github.com/lin-du/MERLION-Bench/blob/main/MANIFEST.sha256">SHA-256 manifest</a> covers every file). The same tables are mirrored on the Hugging Face Hub at <a href="https://huggingface.co/datasets/lin-du/MERLION-Bench">huggingface.co/datasets/lin-du/MERLION-Bench</a>, with a Parquet twin of every table and one configuration each, so that <code>load_dataset("lin-du/MERLION-Bench", "claims_baseline")</code> returns the baseline claims directly.</p>
+      <ul>
+        <li><a href="https://github.com/lin-du/MERLION-Bench/tree/main/data/claims">data/claims/</a>: the 59,394 baseline claims and 95,754 perturbed claims as CSV, one file per subset, with verdicts, confidence, evidence links, adjudication tier and change codes; <a href="https://github.com/lin-du/MERLION-Bench/tree/main/data/seed_files">data/seed_files/</a>: the frozen seed files (country gold, caption-error gold, misfile and leak exclusions); <a href="https://github.com/lin-du/MERLION-Bench/blob/main/data/stats_20260720.json">stats_20260720.json</a>, <a href="https://github.com/lin-du/MERLION-Bench/blob/main/data/bootstrap_cis.json">bootstrap_cis.json</a> and <a href="https://github.com/lin-du/MERLION-Bench/blob/main/data/iaa_results.json">iaa_results.json</a>: frozen corpus statistics, bootstrap intervals and agreement studies.</li>
+        <li><a href="https://github.com/lin-du/MERLION-Bench/tree/main/eval/items">eval/items/</a> and <a href="https://github.com/lin-du/MERLION-Bench/tree/main/eval/gold">eval/gold/</a>: task items for T1, T2, T3, T6, T7 and T8 exactly as served (JSONL), gold labels, the human-verified <a href="https://github.com/lin-du/MERLION-Bench/blob/main/eval/gold/planted_name_manifest_v3.csv">planted-name manifest</a> and the T7 audit table.</li>
+        <li><a href="https://github.com/lin-du/MERLION-Bench/tree/main/eval/responses">eval/responses/</a>: frozen response caches of the eight panel models and the off-panel control, with build and results reports; <a href="https://github.com/lin-du/MERLION-Bench/tree/main/eval/leaderboard">eval/leaderboard/</a> and <a href="https://github.com/lin-du/MERLION-Bench/tree/main/eval/logs">eval/logs/</a>: every leaderboard and diagnostic table behind Section 6, and the T6 fabrication and T8 response logs.</li>
+        <li><a href="https://github.com/lin-du/MERLION-Bench/tree/main/code">code/</a>: annotation, claim-extraction, review, perturbation, OCR-manifest and regeneration-control notebooks (<code>code/pipeline/</code>), the item builder, model runners and aggregator (<code>code/eval/</code>), and the agreement script (<code>code/iaa/</code>); <a href="https://github.com/lin-du/MERLION-Bench/tree/main/analysis/stamp_style_pilot">analysis/stamp_style_pilot/</a>: the stamp-style pilot of Appendix K.</li>
+        <li><a href="https://github.com/lin-du/MERLION-Bench/tree/main/paper">paper/</a>: the camera-ready paper and the technical appendix (<a href="https://github.com/lin-du/MERLION-Bench/blob/main/paper/MERLION-Bench_technical_appendix.pdf">PDF</a>, <a href="https://github.com/lin-du/MERLION-Bench/blob/main/paper/technical_appendix.md">Markdown</a>); <a href="https://github.com/lin-du/MERLION-Bench/blob/main/datasheet.md">datasheet.md</a> and <a href="https://github.com/lin-du/MERLION-Bench/blob/main/codebook.md">codebook.md</a>: the datasheet and the verdict and change-code codebook; <a href="https://github.com/lin-du/MERLION-Bench/blob/main/images/catalogue_manifest.csv">images/catalogue_manifest.csv</a>: the <code>spc_id</code> and subset of every corpus image.</li>
+      </ul>
+      <p><strong>Licenses.</strong> Data and evaluation materials (<code>data/</code>, <code>eval/</code>, <code>paper/</code>, <code>datasheet.md</code>, <code>codebook.md</code>): <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a>. Code (<code>code/</code>, <code>analysis/</code>): <a href="https://github.com/lin-du/MERLION-Bench/blob/main/LICENSE">MIT</a>. The camera-ready paper is published under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Images of the NUS Libraries collection are not part of the release and are governed by the terms NUS Libraries designates.</p>
+    </section>
+
+    <section id="citation" aria-labelledby="citation-h">
+      <h2 id="citation-h">Citation</h2>
+      <div class="cite-head">
+        <p style="margin:0">Lin Du, Haolin Li, Deqian Kong, and Zhuangzhuang Song. 2027. Seeing the Past or Reading the Label? Claim-Level Measurement of Text Reliance and Error Propagation in VLM Descriptions of Historical Photographs. In <em>Proceedings of the AAAI Conference on Artificial Intelligence (AAAI-27), Special Track on AI for Social Impact</em>. arXiv:2612.33987.</p>
+        <button type="button" class="copy" id="copy-bibtex" aria-describedby="bibtex">Copy BibTeX</button>
+      </div>
+<pre><code id="bibtex">@inproceedings{du2027merlion,
+  title     = {Seeing the Past or Reading the Label? Claim-Level Measurement of Text Reliance and Error Propagation in {VLM} Descriptions of Historical Photographs},
+  author    = {Du, Lin and Li, Haolin and Kong, Deqian and Song, Zhuangzhuang},
+  booktitle = {Proceedings of the AAAI Conference on Artificial Intelligence (AAAI-27), Special Track on AI for Social Impact},
+  year      = {2027},
+  publisher = {Association for the Advancement of Artificial Intelligence},
+  eprint    = {2612.33987},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CV},
+  url       = {https://arxiv.org/abs/2612.33987}
+}</code></pre>
+      <p class="note" id="copy-status" aria-live="polite"></p>
+    </section>
+
+  </div>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <p>This work was supported by the National Heritage Board, Singapore, under Heritage Research Grant HRG-072, "AI Interpretation of Singapore's Visual Heritage: Benchmarking and Archival AI Platform." The authors thank NUS Libraries for digitizing the collection and granting access to it, and AI Singapore for access to SEA-LION and for running the base-model control.</p>
+    <p>Contact: Lin Du, The Hong Kong Polytechnic University, <a href="mailto:lin.du@polyu.edu.hk">lin.du@polyu.edu.hk</a>. Corrections and questions about the data are accepted through the <a href="https://github.com/lin-du/MERLION-Bench/issues">repository issue tracker</a>.</p>
+    <p>Page last updated 27 December 2026. <a href="https://arxiv.org/abs/2612.33987">arXiv</a> · <a href="https://github.com/lin-du/MERLION-Bench">GitHub</a> · <a href="sitemap.xml">Sitemap</a></p>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var btn = document.getElementById('copy-bibtex');
+  var src = document.getElementById('bibtex');
+  var status = document.getElementById('copy-status');
+  if (!btn || !src) { return; }
+  function report(ok) {
+    btn.textContent = ok ? 'Copied' : 'Copy BibTeX';
+    if (status) { status.textContent = ok ? 'BibTeX entry copied to the clipboard.' : 'Automatic copy is not available in this browser; select the entry above and copy it manually.'; }
+    setTimeout(function () { btn.textContent = 'Copy BibTeX'; }, 2500);
+  }
+  btn.addEventListener('click', function () {
+    var text = src.textContent;
+    if (navigator.clipboard && window.isSecureContext) {
+      navigator.clipboard.writeText(text).then(function () { report(true); }, function () { report(false); });
+    } else {
+      var range = document.createRange();
+      range.selectNodeContents(src);
+      var sel = window.getSelection();
+      sel.removeAllRanges();
+      sel.addRange(range);
+      var ok = false;
+      try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+      sel.removeAllRanges();
+      report(ok);
+    }
+  });
+})();
+</script>
+</body>
+</html>
